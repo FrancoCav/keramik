@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ton und Glasur bei 1250 °C</title>
+<meta name="description" content="Experiment 1 Schaffhausen: 43 Proben aus wildem Ton, Holzasche und Rheinschlamm, gebrannt bei 1250 °C im Elektroofen">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ton und Glasur bei 1250 °C">
+<meta property="og:description" content="43 Proben aus wildem Ton, Holzasche und Rheinschlamm, mit Bildern und Resultaten">
+<meta property="og:url" content="https://francocav.github.io/keramik/">
+<meta property="og:image" content="https://francocav.github.io/keramik/bilder/uebersicht.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2333221a'/%3E%3Cpath d='M9 7h14v18H9z' fill='%23e9dfd0'/%3E%3Cpath d='M9 7h14v7c-3 3-5-1-8 2-2 2-4 1-6 0z' fill='%23b9812f'/%3E%3C/svg%3E">
+<style>
+/* Farben aus dem Brand: Eisenbraun, Scherbenorange, Asche */
+:root{
+  --grund:#ffffff;--flaeche:#f5f2ee;--ink:#211b17;--ink2:#61574f;--ink3:#93877d;--linie:#e3dcd4;--feld:#ffffff;
+  --kopf:#33221a;--kopf2:#443026;--kopftext:#ffffff;--kopfleise:#d6c6ba;--akzent:#8f4a22;--akzenttext:#ffffff;
+  --bogen:#b8421a;--bogengrund:#fdeee7;--bogentext:#ffffff;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --grund:#1a1512;--flaeche:#251e1a;--ink:#f3eeea;--ink2:#bbaea4;--ink3:#8b7e74;--linie:#3c322b;--feld:#201a16;
+  --kopf:#241812;--kopf2:#33241b;--kopfleise:#c9b7aa;--akzent:#e8a274;--akzenttext:#241812;
+  --bogen:#ff8f61;--bogengrund:#3a2218;--bogentext:#241812;
+  color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --grund:#1a1512;--flaeche:#251e1a;--ink:#f3eeea;--ink2:#bbaea4;--ink3:#8b7e74;--linie:#3c322b;--feld:#201a16;
+  --kopf:#241812;--kopf2:#33241b;--kopfleise:#c9b7aa;--akzent:#e8a274;--akzenttext:#241812;
+  --bogen:#ff8f61;--bogengrund:#3a2218;--bogentext:#241812;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--grund);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit}
+a{color:var(--akzent);text-underline-offset:3px}
+img{max-width:100%}
+:focus-visible{outline:3px solid #e59b5f;outline-offset:2px;border-radius:3px}
+.innen{max-width:1320px;margin:0 auto;padding:0 28px}
+h1,h2,h3{line-height:1.2;margin:0;font-weight:650;letter-spacing:-.008em;text-wrap:balance}
+h2{font-size:27px;margin-bottom:8px}
+h3{font-size:20px;margin:42px 0 6px}
+h2+h3{margin-top:20px}
+p{margin:0 0 12px;max-width:76ch}
+sub,sup{line-height:0;font-size:.72em}
+
+/* Kopf mit Reitern */
+header{background:var(--kopf);color:var(--kopftext)}
+.kopfzeile{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;padding-top:20px}
+.kopfzeile h1{font-size:30px}
+.kopfzeile p{color:var(--kopfleise);margin:3px 0 0;max-width:70ch}
+.wahl{display:inline-flex;flex:none;border:1px solid rgba(255,255,255,.32);border-radius:6px;overflow:hidden}
+.wahl button{border:0;background:none;padding:7px 13px;cursor:pointer;color:#fff;font-size:14px}
+.wahl button+button{border-left:1px solid rgba(255,255,255,.32)}
+.wahl button[aria-pressed="true"]{background:#fff;color:#33221a}
+nav{display:flex;gap:2px 22px;overflow-x:auto;margin-top:14px;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.3) transparent}
+nav button{border:0;background:none;color:var(--kopfleise);padding:11px 0 12px;white-space:nowrap;cursor:pointer;border-bottom:3px solid transparent}
+nav button:hover{color:#fff}
+nav button[aria-current="page"]{color:#fff;border-bottom-color:#fff;font-weight:600}
+main.innen{padding-top:28px;padding-bottom:64px;min-height:60vh}
+
+/* Übersichtsfoto mit anklickbaren Proben */
+.karte{background:var(--kopf2);margin:20px 0 10px;overflow-x:auto;border-radius:6px;scrollbar-width:thin}
+.karte .flaeche{position:relative;min-width:880px}
+.karte img{display:block;width:100%;height:auto}
+.punkt{position:absolute;border-radius:3px;border:0;padding:0;background:none;cursor:zoom-in}
+.punkt:hover,.punkt:focus-visible{outline:3px solid #fff;outline-offset:0;box-shadow:0 0 0 6px rgba(30,18,10,.55);z-index:2}
+.punkt span{position:absolute;left:50%;bottom:calc(100% + 9px);transform:translateX(-50%);background:#33221a;color:#fff;font-size:14px;font-weight:600;padding:3px 9px;border-radius:4px;white-space:nowrap;opacity:0;pointer-events:none}
+.punkt.oben span{bottom:auto;top:calc(100% + 9px)}
+.punkt:hover span,.punkt:focus-visible span{opacity:1}
+.leise{font-size:14.5px;color:var(--ink2);max-width:84ch}
+.wichtig{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 40px}
+.wichtig li{border-top:2px solid var(--akzent);padding-top:10px}
+.wichtig b{display:block;font-size:17px;margin-bottom:3px}
+
+/* Proben */
+.proben{display:grid;gap:30px 26px;margin:18px 0 8px}
+.proben.fuenf{grid-template-columns:repeat(5,minmax(0,1fr))}
+.proben.zwei{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 40px}
+.proben.h70{grid-template-columns:repeat(2,minmax(0,1fr));max-width:560px}
+.probe{margin:0;min-width:0}
+.bild{position:relative;display:block;width:100%;padding:0;border:0;background:var(--flaeche);border-radius:5px;overflow:hidden;cursor:zoom-in}
+.bild img{display:block;width:100%;height:auto;transition:transform .25s}
+.bild:hover img{transform:scale(1.025)}
+.schild{position:absolute;left:0;top:0;background:#33221a;color:#fff;font-weight:650;font-size:16px;line-height:1;padding:8px 11px 9px;border-radius:0 0 5px 0}
+/* Bei H70 steht oben die Handschrift, darum das Schild unten */
+.h70 .schild{top:auto;bottom:0;border-radius:0 5px 0 0}
+.schild.lose{position:static;display:inline-block;border-radius:4px;font-size:15px;padding:5px 8px 6px;margin-right:4px}
+.probe figcaption{padding-top:9px;font-size:15.5px;line-height:1.5}
+.probe figcaption p{margin:0;max-width:62ch}
+.probe .aus{font-weight:600;margin-bottom:3px}
+.gebogen{display:inline-flex;align-items:center;gap:8px;font-weight:650;font-size:14.5px;line-height:1.3;border-radius:4px;padding:4px 10px 5px;margin:3px 0 6px;border:1.5px solid var(--bogen);color:var(--ink);background:var(--bogengrund)}
+.gebogen.deutlich{background:var(--bogen);color:var(--bogentext)}
+.gebogen svg{width:30px;height:11px;flex:none;overflow:visible}
+.gebogen path{fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round}
+.gebogen:not(.deutlich) path{stroke:var(--bogen)}
+.paare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:column;gap:30px 40px;margin-top:26px}
+.paare h3{margin-top:0}
+
+/* Verbogene Plättchen: Seitenansicht und Profil */
+.profile{list-style:none;padding:0;margin:20px 0 10px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 24px}
+.profile .bild{aspect-ratio:5/2}
+.profile .bild img{height:100%;object-fit:cover}
+.profile svg{display:block;width:100%;height:auto;margin-top:8px}
+.profil-tisch{stroke:var(--ink3);stroke-width:.6}
+.profil-form{fill:var(--bogen)}
+.profil-form.leicht,.profil-form.hohl{fill:none;stroke:var(--bogen);stroke-width:1.1}
+.profile p{margin:8px 0 0;font-size:15px;line-height:1.45}
+.profile p b{font-size:17px}
+
+/* Tabelle und Listen */
+.tabelle{overflow-x:auto;margin:14px 0 20px}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+th{font-weight:600;color:var(--ink2);text-align:left;vertical-align:bottom;padding:8px 24px 8px 0;border-bottom:1.5px solid var(--linie)}
+td{text-align:left;padding:11px 24px 12px 0;border-bottom:1px solid var(--linie);vertical-align:top}
+td:first-child{width:38%;font-weight:600}
+.schritte{margin:12px 0 0;padding-left:26px;max-width:82ch}
+.schritte li{margin-bottom:11px;padding-left:5px}
+.quellen{margin:10px 0 0;padding-left:20px}
+.quellen li{margin-bottom:6px;max-width:90ch}
+footer{border-top:1px solid var(--linie);padding:18px 0 34px;color:var(--ink2);font-size:14px}
+footer p{max-width:100ch;margin:0}
+
+/* Grossansicht */
+dialog.gross{position:fixed;inset:0;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#1b120d;color:#f6efe9}
+dialog.gross[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+dialog.gross::backdrop{background:#1b120d}
+.gross button{cursor:pointer}
+.g-kopf{display:flex;align-items:center;gap:14px;padding:10px 14px 10px 20px}
+.g-kopf h2{font-size:22px;margin:0;white-space:nowrap}
+.g-kopf p{margin:0;color:#d6c6ba;min-width:0;max-width:none;flex:1;line-height:1.3}
+.g-knopf{border:1px solid rgba(255,255,255,.3);background:rgba(27,18,13,.55);color:#fff;border-radius:6px;min-width:44px;height:44px;font-size:22px;line-height:1;padding:0 10px;flex:none}
+.g-knopf:hover{background:rgba(255,255,255,.16)}
+.g-buehne{position:relative;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;cursor:zoom-in;background:#120b07}
+.g-buehne:focus,.g-buehne:focus-visible{outline:none}
+.g-buehne.nah{cursor:grab}
+.g-buehne.zieht{cursor:grabbing}
+.g-buehne img{position:absolute;max-width:none;transform-origin:50% 50%;will-change:transform;-webkit-user-drag:none}
+.g-pfeil{position:absolute;top:50%;margin-top:-34px;height:68px;font-size:34px;z-index:2;min-width:48px}
+.g-pfeil.links{left:12px}
+.g-pfeil.rechts{right:12px}
+.g-lupe{position:absolute;right:12px;bottom:12px;display:flex;gap:8px;z-index:2}
+.g-fuss{padding:12px 20px 16px;padding-bottom:max(16px,env(safe-area-inset-bottom,0px));max-height:38vh;overflow-y:auto;display:flex;flex-wrap:wrap;gap:10px 28px;align-items:flex-start}
+.g-ansichten{display:flex;flex-wrap:wrap;gap:8px;flex:0 1 auto}
+.g-ansichten button{border:1px solid rgba(255,255,255,.3);background:none;color:#f6efe9;border-radius:6px;padding:9px 14px;min-height:42px;font-size:15px}
+.g-ansichten button[aria-selected="true"]{background:#f6efe9;color:#1b120d;font-weight:600}
+.g-text{flex:1 1 360px;min-width:0;font-size:16px;line-height:1.5}
+.g-text p{margin:0;max-width:90ch}
+.g-text .gebogen{margin:0 0 6px;border-color:#ff8f61;background:#3a2218;color:#fff}
+.g-text .gebogen.deutlich{background:#ff8f61;color:#241812}
+.g-text .gebogen:not(.deutlich) path{stroke:#ff8f61}
+.g-foto{font-size:13.5px;color:#bba99c;margin-top:4px!important}
+
+@media (max-width:1080px){
+  .proben.fuenf{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .wichtig{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .profile{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:760px){
+  .innen{padding:0 16px}
+  .kopfzeile h1{font-size:25px}
+  h2{font-size:23px}h3{margin-top:34px}
+  .proben.fuenf,.profile{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 16px}
+  .proben.zwei{grid-template-columns:minmax(0,1fr)}
+  .proben.h70{gap:16px}
+  .paare{grid-template-columns:minmax(0,1fr);grid-auto-flow:row;grid-template-rows:none!important}
+  .paare .hb-anfang{margin-top:26px}
+  .wichtig{grid-template-columns:minmax(0,1fr);gap:16px}
+  td,th{padding-right:0}
+  .tabelle thead{display:none}
+  .tabelle tr{display:block;border-bottom:1px solid var(--linie);padding:12px 0}
+  .tabelle td{display:block;width:auto!important;border:0;padding:0 0 4px}
+  .schild{font-size:14px;padding:5px 8px 6px}
+  .g-kopf{flex-wrap:wrap;gap:2px 12px;padding-left:16px}
+  .g-kopf h2{flex:1}
+  .g-kopf p{order:3;flex-basis:100%;font-size:15px}
+  .g-fuss{padding:12px 16px 14px;max-height:42vh}
+  .g-ansichten button{font-size:14px;padding:8px 9px}
+  .g-pfeil{min-width:44px;font-size:28px}
+  .g-pfeil.links{left:6px}.g-pfeil.rechts{right:6px}
+}
+@media (max-width:520px){.kopfzeile{flex-direction:column;gap:12px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}.bild:hover img{transform:none}}
+@media print{nav,.wahl,dialog{display:none!important}.probe,.profile li{break-inside:avoid}header{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+
+</style>
+</head>
+<body>
+<header><div class="innen">
+  <div class="kopfzeile"><div><h1>Ton und Glasur bei 1250 °C</h1><p>Experiment 1 Schaffhausen: wilde Tone, Holzaschen und Rheinschlamm im Elektroofen</p></div><div id="schalter"></div></div>
+  <nav id="nav" aria-label="Seiten"></nav>
+</div></header>
+<main class="innen" id="inhalt"></main>
+<footer><div class="innen"><p id="stand"></p></div></footer>
+<dialog id="gross" class="gross" aria-labelledby="g-code">
+  <div class="g-kopf"><h2 id="g-code"></h2><p id="g-aus"></p><button type="button" class="g-knopf" id="g-zu" aria-label="Schliessen">×</button></div>
+  <div class="g-buehne" id="g-buehne" tabindex="-1"><img id="g-bild" alt="" draggable="false">
+    <button type="button" class="g-knopf g-pfeil links" id="g-vor" aria-label="Vorherige Probe">‹</button><button type="button" class="g-knopf g-pfeil rechts" id="g-nach" aria-label="Nächste Probe">›</button>
+    <div class="g-lupe"><button type="button" class="g-knopf" id="g-minus" aria-label="Verkleinern">−</button><button type="button" class="g-knopf" id="g-plus" aria-label="Vergrössern">+</button></div></div>
+  <div class="g-fuss"><div class="g-ansichten" id="g-ansichten" role="tablist" aria-label="Ansichten"></div><div class="g-text" id="g-text"></div></div>
+</dialog>
+<noscript><p style="padding:20px">Diese Seite braucht JavaScript.</p></noscript>
+
+<script>
+const INHALT={"titel":"Ton und Glasur bei 1250 °C","untertitel":"Experiment 1 Schaffhausen: wilde Tone, Holzaschen und Rheinschlamm im Elektroofen","stand":"26.12.2026","ueberblick":{"absatz":"43 Proben vom 22.11.2026, gebrannt im Elektroofen bei 1250 °C, fotografiert am 08.12.2026. Getestet wurden wilde Tone, rein und in Bodmer gemischt, reine Holzaschen als Glasur und zwei Tone mit Rosenasche.","bild":"Ein Klick auf eine Probe öffnet sie gross. Oben links liegen die Mischungen mit Rosenasche, in der Mitte die reinen Aschen von A1 (oben) bis A18 (unten), rechts die Tonproben. Die acht Plättchen mit Blütenstempel gehören nicht zu dieser Auswertung.","wichtig":[["Ton gemischt.","Bodmer verträgt 20 % wilden Ton: Alle neun Mischungen bleiben formstabil. Am dunkelsten wird B10 T20."],["Ton rein.","Nur T11 (Lehmgrubenweg Höngg) hält bei 1250 °C die Form. T8 und T4 blähen, T10 verglast, T12 (Heiliger Berg) schmilzt zu einer Scheibe."],["Heiliger Berg mit 30 % Zuschlag.","Der Zuschlag verhindert das Zerfliessen, aber nicht das Blähen. Für 1250 °C reicht er nicht."],["Reine Asche.","Alle 18 Aschen schmelzen mindestens teilweise. Am gleichmässigsten sind A13 Stechpalme, A15 Magnolie (Anna) und A16 Baumnuss."],["Verbogene Plättchen.","Sechs Ascheplättchen haben sich im Brand deutlich gewölbt: A4, A5, A6, A10, A11 und A17. Leicht gebogen sind A3, A7 und A8. Bei den Mischungen mit Rosenasche ist Pa60 Ro40 deutlich gebogen."],["Ton mit Rosenasche.","Beim Paradieston ist 10 % Asche die beste Stufe. Beim Heiligerberg-Ton sind es 20 %: schwarzbraun, glänzend, nahe an Tenmoku."]],"bedienung":"Jedes Bild lässt sich anklicken und wird dann gross. Dort gibt es weitere Ansichten derselben Probe. Mit den Pfeiltasten oder durch Wischen geht es zur nächsten Probe, mit dem Mausrad oder zwei Fingern wird vergrössert, ein Klick ins Bild vergrössert ebenfalls."},"gruppen":{"BH":{"titel":"Bodmer mit Heiligerberg-Ton (BH)","seite":"ton","absaetze":["Die Zahl ist der Anteil Heiligerberg-Ton (Nr. 12, Uetliberg) in Prozent. Bis 20 % bleiben alle Würfel formstabil. Bis 15 % wird der Scherben nur wenig dunkler, bei 20 % kippt er ins Braune."]},"B#":{"titel":"Bodmer mit wildem Ton (B# T%)","seite":"ton","absaetze":["B nennt die Nummer des wilden Tons, T seinen Anteil in Prozent. Alle Mischungen bleiben formstabil. Zusammen mit BH 20 lassen sich fünf wilde Tone bei 20 % vergleichen: Nr. 10 wird am dunkelsten, dann folgt Nr. 12 (Heiliger Berg). Nr. 4, 8 und 11 liegen fast gleichauf.","Nr. 10 färbt am stärksten, obwohl er rein olivgrün brennt. Vermutung: Im reinen Ton bindet Kalk das Eisen in ein grünliches Glas, im Bodmer verdünnt färbt das Eisen wieder braun. Prüfen lässt sich das mit einem Tropfen Essig auf dem trockenen Rohton: Kalk schäumt."]},"T":{"titel":"Reine wilde Tone (T#)","seite":"ton","absaetze":["Die Nummern stammen aus den Workshop-Notizen, Nr. 12 ist der Heiligerberg-Ton. Die Reihenfolge geht von formstabil bis geschmolzen. T10 und T12 taugen bei 1250 °C nicht als Scherben, aber als Glasurton: Bei T12 zeigt das die Reihe Hb Ro, T10 ist noch zu testen.","Grundflächen im Foto gemessen, auf gleich grosse Rohwürfel (Foto vom 22.11.) umgerechnet."]},"H70":{"titel":"Heiliger Berg mit Kaolin und Quarz oder Feldspat (H70)","seite":"ton","absaetze":["H70 heisst 70 % Heiliger Berg (Nr. 12). Ohne Zuschlag zerfliesst dieser Ton zur Scheibe (T12), mit 30 % Zuschlag bleibt er ein Klumpen, bläht aber stark. Ob Quarzmehl oder Feldspat, macht kaum einen Unterschied. Ton bläht, wenn die Oberfläche schon dicht ist und innen noch Gas frei wird ({{bloat}})."]},"A":{"titel":"Reine Asche (A1 bis A18)","seite":"asche","absaetze":["Angesetzt mit 3 g Asche auf etwa 4 g Wasser. Dünn aufgetragen bleibt eine helle Haut, wo es dick liegt, sammelt sich gelbes bis olivgrünes Glas in Tropfen. Holzasche liefert vor allem Kalk, Kali und Magnesia, aber wenig Silizium ({{ash}}: im Schnitt 37 % CaO, 16 % K₂O, 11 % MgO, 7 % SiO₂). Das fehlende Silizium holt sie sich vermutlich aus dem Scherben.","Helle Haut und Glastropfen zeigt auch die Arbeit von Dominik Laspeyres (TU Darmstadt, 2025) mit reiner Lindenasche bei 1240 °C. Er wertet die Tropfen als gutes Zeichen und mischt die Asche danach mit Ton und Nephelinsyenit.","Die Plättchen lagen im Ofen flach (Ofenfoto vom 22.11.), darum bleiben die Tropfen liegen. Wie stark eine Glasur läuft, zeigt dieser Brand also nicht.","Waschen wirkt nicht bei jeder Asche gleich. Bei der Kirsche wird die Fläche deutlich ruhiger (A3 gegen A4), beim Holunder ändert sich das Bild, bei Ahorn und Esche kaum.","Beim Brand sind sechs dieser Plättchen deutlich gebogen worden, drei leicht. Sie sind unten markiert. Mehr dazu steht auf der Seite [[bogen|Verbogene Plättchen]]."]},"Pa":{"titel":"Paradieston mit Rosenasche (Pa Ro)","seite":"mischung","absaetze":["Paradieston (Rheinschlamm) schmilzt schon ohne Asche zu einer gelben bis orangen Glasur. Mit 10 % Rosenasche wird sie am gleichmässigsten und deckt auch dünn. Mit mehr Asche wird die Farbe stumpfer, bei 40 % matt und khaki. Bei 40 % hat sich auch das Plättchen deutlich gebogen."]},"Hb":{"titel":"Heiligerberg-Ton mit Rosenasche (Hb Ro)","seite":"mischung","absaetze":["Es ist derselbe Ton wie T12. Als Würfel schmilzt er glänzend, als dünne Schicht bleibt er ohne Asche matt wie eine Engobe. Mit 10 % Asche beginnt er zu glänzen, mit 20 % wird er schwarzbraun und glasig, mit 40 % kippt er in Rostbraun mit gelbgrünen Kristallen.","Der traditionelle Bezug ist nah: Die Jian-Schalen der Song-Zeit, das Vorbild für Tenmoku, trugen eine Glasur aus Ton, Kalkstein und Holzasche auf eisenreichem Scherben ({{jian}})."]}},"proben":[{"code":"BH 00","gruppe":"BH","aus":["100 % Bodmer"],"resultat":"Formstabil. Hell graubeige, kleine Poren und dunkle Punkte."},{"code":"BH 05","gruppe":"BH","aus":["95 % Bodmer","5 % Nr. 12 Heiliger Berg"],"resultat":"Formstabil, scharfe Kanten. Hell graubeige, glatt."},{"code":"BH 10","gruppe":"BH","aus":["90 % Bodmer","10 % Nr. 12 Heiliger Berg"],"resultat":"Formstabil. Kaum dunkler als BH 05."},{"code":"BH 15","gruppe":"BH","aus":["85 % Bodmer","15 % Nr. 12 Heiliger Berg"],"resultat":"Formstabil. Etwas dunkler, graubeige."},{"code":"BH 20","gruppe":"BH","aus":["80 % Bodmer","20 % Nr. 12 Heiliger Berg"],"resultat":"Formstabil. Deutlich braun, wolkig gefleckt."},{"code":"B11 T20","gruppe":"B#","aus":["80 % Bodmer","20 % Nr. 11 Lehmgrubenweg Höngg"],"resultat":"Formstabil, scharfe Kanten. Graubeige, sehr glatt."},{"code":"B8 T20","gruppe":"B#","aus":["80 % Bodmer","20 % Nr. 8 Kammelenberg dunkel"],"resultat":"Formstabil. Graubeige, fast gleich wie B11 T20."},{"code":"B4 T05","gruppe":"B#","aus":["95 % Bodmer","5 % Nr. 4 Kammelenberg hell"],"resultat":"Formstabil. So hell wie BH 05."},{"code":"B4 T20","gruppe":"B#","aus":["80 % Bodmer","20 % Nr. 4 Kammelenberg hell"],"resultat":"Formstabil. Deutlich dunkler als mit 5 %, graubraun."},{"code":"B10 T20","gruppe":"B#","aus":["80 % Bodmer","20 % Nr. 10 Pfannenstiel Baugrube, Meilen"],"resultat":"Formstabil. Dunkel graubraun, mit Abstand die dunkelste Mischung."},{"code":"T11","gruppe":"T","aus":["100 % Nr. 11 Lehmgrubenweg Höngg"],"resultat":"Form hält, Kanten scharf. Dunkel violettbraun, seidiger Glanz, feine Risse an der Seite."},{"code":"T8","gruppe":"T","aus":["100 % Nr. 8 Kammelenberg dunkel"],"resultat":"Form noch da, Kanten gerundet. Oberfläche blasig, dunkelbraun, glänzend: leicht überbrannt."},{"code":"T4","gruppe":"T","aus":["100 % Nr. 4 Kammelenberg hell"],"resultat":"Stark aufgebläht, grobblasig, schwarzbraun, glänzend. Rund 40 % mehr Grundfläche als T11."},{"code":"T10","gruppe":"T","aus":["100 % Nr. 10 Pfannenstiel Baugrube, Meilen"],"resultat":"Würfel noch erkennbar, aber rundum verglast, Kanten weich. Olivgrün. Oranger Hof auf der Platte."},{"code":"T12","gruppe":"T","aus":["100 % Nr. 12 Uetliberg Simon (Heiliger Berg)"],"resultat":"Ganz geschmolzen zu einer flachen Scheibe, rund 2,3-fache Grundfläche von T11. Dunkelbraun, glänzend, feine nadelartige Struktur."},{"code":"H70 K20 Q10","gruppe":"H70","aus":["70 % Nr. 12 Heiliger Berg","20 % Kaolin","10 % Quarzmehl"],"resultat":"Stark aufgebläht, offene Blasen. Dunkel graubraun, stellenweise glänzend."},{"code":"H70 K20 F10","gruppe":"H70","aus":["70 % Nr. 12 Heiliger Berg","20 % Kaolin","10 % Feldspat"],"resultat":"Ebenso aufgebläht, Oberfläche etwas feiner und matter."},{"code":"A1","gruppe":"A","aus":["Ahorn, gewaschen"],"resultat":"Cremeweiss. Am dicken Ende streifig aufgerissen, der Scherben liegt frei. Ein gelber Tropfen, gelbes Glas im Stempel."},{"code":"A2","gruppe":"A","aus":["Ahorn, ungewaschen"],"resultat":"Cremeweiss, geschlossener als A1. Zwei gelbe und mehrere blassgrüne Tropfen mit feinen Haarrissen."},{"code":"A3","gruppe":"A","aus":["Kirsche, gewaschen"],"resultat":"Cremeweiss, sehr ruhige Fläche. Ein ockerfarbener Tropfen, am Stempel dünn und bräunlich.","bogen":{"grad":"leicht","wert":3}},{"code":"A4","gruppe":"A","aus":["Kirsche, ungewaschen"],"resultat":"Graubeige bis violettbraun, unruhig. Gelbe Ringe und Linien, dünne Stellen dunkel.","bogen":{"grad":"deutlich","wert":6}},{"code":"A5","gruppe":"A","aus":["Holunder, gewaschen"],"resultat":"Beigegrau mit vielen gelbgrünen Glasflecken, auch im Stempel. Pinselspuren, dunkle Punkte.","bogen":{"grad":"deutlich","wert":8}},{"code":"A6","gruppe":"A","aus":["Holunder, ungewaschen"],"resultat":"Graubeige, fein gesprenkelt, mit ockerfarbenen Wolken statt klaren Tropfen.","bogen":{"grad":"deutlich","wert":6}},{"code":"A7","gruppe":"A","aus":["Esche, gewaschen"],"resultat":"Hell graucreme. Drei bernsteinfarbene Tropfen, am dicken Ende ein grosser, blassgelb kristalliner Fleck.","bogen":{"grad":"leicht","wert":4}},{"code":"A8","gruppe":"A","aus":["Esche, ungewaschen"],"resultat":"Sehr ähnlich wie A7, Grund etwas wärmer. Zwei grosse, blassgelb kristalline Tropfen.","bogen":{"grad":"leicht","wert":4}},{"code":"A9","gruppe":"A","aus":["Arve, ungewaschen","nur 1,6 g Asche"],"resultat":"Karamellbraun, dünn verglast, Schichtkanten als cremegelbe Linien. Wegen der halben Menge nicht direkt vergleichbar."},{"code":"A10","gruppe":"A","aus":["Rose, ungewaschen"],"resultat":"Weissgelbe, matt kristalline Kruste über dunkelbraunem Grund, nach Schichtdicke klar gestuft.","bogen":{"grad":"deutlich","wert":8}},{"code":"A11","gruppe":"A","aus":["Jungfernrebe, ungewaschen"],"resultat":"Silbergrau bis weiss, matt kristallin, drei klare Stufen. Ein gelber Fleck am dicken Ende.","bogen":{"grad":"deutlich","wert":9}},{"code":"A12","gruppe":"A","aus":["Buche, gewaschen"],"resultat":"Warmes Beige, glatt, glänzend. Tropfen braun statt gelb, braunes Glas im Stempel."},{"code":"A13","gruppe":"A","aus":["Stechpalme, gewaschen"],"resultat":"Creme, glatt, sehr gleichmässig. Feine dunkle Punkte, dünne Stellen bräunlich."},{"code":"A14","gruppe":"A","aus":["Rosskastanie, ungewaschen"],"resultat":"Blass grünlich-creme. Ein grosser goldgelber Tropfen, mehrere olivgrüne Flecken, eine Kahlstelle. Höchstens leicht gebogen."},{"code":"A15","gruppe":"A","aus":["Magnolie (Anna), ungewaschen"],"resultat":"Blassgrün, gleichmässig, mit olivgrünen Wolken. Dünne Stellen bräunlich."},{"code":"A16","gruppe":"A","aus":["Baumnuss (Blätter und Stiel), ungewaschen"],"resultat":"Blass graugrün, sehr gleichmässig. Zwei klare, bernstein- bis olivfarbene Glastropfen."},{"code":"A17","gruppe":"A","aus":["Efeu, ungewaschen"],"resultat":"Milchig rosagrau mit ockergelben Schlieren. Ränder dünn und dunkel.","bogen":{"grad":"deutlich","wert":8}},{"code":"A18","gruppe":"A","aus":["Magnolie Rietberg (Franco), ungewaschen"],"resultat":"Blassgrün. In der Mitte hat sich eine Schichtkante quer abgehoben, daneben Kahlstellen."},{"code":"Pa100","gruppe":"Pa","aus":["5 g Paradieston","ohne Asche"],"resultat":"Gelb bis orange. Dünn braun, am dicken Ende dunkel olivgrün."},{"code":"Pa90 Ro10","gruppe":"Pa","aus":["4,5 g Paradieston","0,5 g Rosenasche (10 %)"],"resultat":"Gelbgrün, die gleichmässigste Fläche der Reihe: deckt auch am Stempel. Grün, wo es dick liegt."},{"code":"Pa80 Ro20","gruppe":"Pa","aus":["4 g Paradieston","1 g Rosenasche (20 %)"],"resultat":"Warmes Gelb, an den Schichtkanten graugrün. Dünn braun, Pinselstriche sichtbar."},{"code":"Pa60 Ro40","gruppe":"Pa","aus":["3 g Paradieston","2 g Rosenasche (40 %)"],"resultat":"Stumpfes Khaki, matt. Dünn braun gefleckt, am Rand olivbraunes Glas.","bogen":{"grad":"deutlich","wert":7}},{"code":"Hb100","gruppe":"Hb","aus":["5 g Heiligerberg-Ton (Nr. 12)","ohne Asche"],"resultat":"Matt, violettbraun, sehr gleichmässig. Wirkt wie eine Engobe, nicht wie eine Glasur."},{"code":"Hb90 Ro10","gruppe":"Hb","aus":["4,5 g Heiligerberg-Ton (Nr. 12)","0,5 g Rosenasche (10 %)"],"resultat":"Dunkelbraun, seidenglänzend, dick fast schwarz.","bogen":{"grad":"hohl","wert":3}},{"code":"Hb80 Ro20","gruppe":"Hb","aus":["4 g Heiligerberg-Ton (Nr. 12)","1 g Rosenasche (20 %)"],"resultat":"Schwarzbraun, glänzend, dünn warm braun. Einzelne helle Kristallflecken. Am nächsten an Tenmoku."},{"code":"Hb60 Ro40","gruppe":"Hb","aus":["3 g Heiligerberg-Ton (Nr. 12)","2 g Rosenasche (40 %)"],"resultat":"Dünn rostbraun und glänzend, dick stumpfer mit gelbgrünen Kristallfeldern."}],"bogen":{"absaetze":["Alle lagen flach und mit der Glasur nach oben im Ofen. Sechs kamen deutlich gewölbt heraus, die Mitte hoch, die Enden unten: A4, A5, A6, A10, A11 und A17. Der Bogen ist 6 bis 9 % der Länge hoch. A3, A7 und A8 sind leicht gebogen (3 bis 4 %), bei A14 sind die Fotos nicht eindeutig. Gemessen ist das auf den Fotos, auf etwa 1 bis 2 Prozentpunkte genau.","Fünf der sechs tragen ungewaschene Asche. Waschen allein entscheidet aber nicht: Holunder biegt sich auch gewaschen (A5), Ahorn, Magnolie und Baumnuss bleiben ungewaschen gerade. Zur Asche als Ursache passt Pa60 Ro40: 40 % Rosenasche im Paradieston biegen das Plättchen fast so stark wie reine Rosenasche (A10), 10 % gar nicht.","Vermutung: Lösliche Stoffe aus der Asche ziehen mit dem Wasser in die Oberseite des Scherbens. Dort sinkt die Temperatur, die der Ton aushält, so beschreibt es auch Lo. Die Oberseite ist dann überbrannt und bläht leicht, während die Unterseite noch schwindet. So wölbt sich das Plättchen nach oben."],"bild":"Oben die Probe von der Seite gesehen, Ausschnitt aus dem Übersichtsfoto. Darunter das Profil mit der gemessenen Wölbung, Länge und Höhe im richtigen Verhältnis.","rest":"Alle übrigen Plättchen sind gerade oder fast gerade, ihr Bogen liegt unter 3 % der Länge. Bei A14 und Hb60 Ro40 geben die Fotos kein einheitliches Bild, dort sind bis etwa 4 % möglich."},"lo":[["Uetliberg-Ton wird bei 1100 °C zu Mochi.","Passt: T12 (Heiliger Berg) ist bei 1250 °C ganz geschmolzen."],["30 % Zuschlag (Kaolin 2 : Silizium 1) und 70 % Ton ergeben eine schöne Mischung für 1260 °C.","Reicht hier nicht: H70 K20 Q10 hat genau dieses Verhältnis und bläht. Das zweite Verhältnis aus dem Workshop, 40 zu 60, ist noch nicht getestet."],["8 % Kiefernasche in 92 % Rheinschlamm.","Passt: Pa90 Ro10 liegt diesem Verhältnis am nächsten und ist die gleichmässigste Paradies-Probe."],["Waschen stabilisiert eine Glasur aus Asche und Schlamm.","Hier nur an reiner Asche geprüft, mit gemischtem Resultat. Bei der Kirsche wird die Fläche klar ruhiger und das Plättchen biegt sich weniger (A3 gegen A4). Beim Holunder biegt es sich auch gewaschen, bei Ahorn und Esche macht Waschen kaum einen Unterschied."],["Lösliche Stoffe aus Schlamm und Asche ziehen in den Ton und senken seine Temperatur.","Passt vermutlich: Neben der Glasur ist der nackte Scherben oft orange, bei fast allen A-Proben, beim Paradieston ab 10 % Asche, beim Heiligerberg-Ton erst bei 40 %. Ohne Asche (Pa100, Hb100) bleibt er hell. T10 hat einen ähnlichen orangen Hof. Auch die gebogenen Plättchen passen dazu."]],"naechste":[["Verbiegung klären:","Rose, Jungfernrebe und Efeu auch gewaschen brennen, hier waren sie nur ungewaschen dabei. Bleiben sie gerade, kommt die Verbiegung von den löslichen Stoffen. Dazu A10 oder A11 durchbrechen: Ist der Scherben oben poriger als unten, hat die Oberseite gebläht."],["Nr. 10 als Glasur testen,","pur und mit 10 und 20 % Asche, wie beim Heiligerberg-Ton. Als Würfel verglast er bei 1250 °C."],["Heiligerberg-Ton feiner abstufen,","mit 15, 25, 30 und 35 % Rosenasche. Zwischen 20 und 40 % liegt der Wechsel von glasig schwarz zu kristallin rostbraun."],["Die besten Glasuren stehend brennen,","zuerst Hb80 Ro20, Pa90 Ro10 und A16. Erst dann zeigt sich, ob sie an einem Gefäss laufen."],["Mehr wilden Ton in den Scherben geben:","Heiligerberg-Ton mit 30, 40 und 50 % in Bodmer, T11 mit 40, 60 und 80 %."],["H70 mit 40 % Zuschlag wiederholen,","dazu eine Haltezeit unter 1040 °C. Dort nimmt Uetliberg-Ton laut Lo noch Wasser auf, die Poren sind also offen und Gas kann entweichen."],["Asche mit Ton und Feldspat mischen,","als Dreiecksversuch wie in der Darmstädter Arbeit, mit A13, A15 oder A16."],["Schwindung und Wasseraufnahme messen,","wie von Lo beschrieben (Platte 10 × 3 × 1 cm mit Lineal), zuerst bei T11, BH 20 und B10 T20."]],"bilder":["Alle Bilder sind direkt aus den Originalfotos vom 08.12.2026 geschnitten. Die Farben sind unverändert. Das Licht war künstlich und warm, bei Tageslicht können sie etwas anders wirken. Farbe und Glanz sind nach Foto beschrieben, nicht am Objekt.","Die Hauptbilder der Plättchen sind entzerrt, damit sie sich vergleichen lassen. Das Stempelende liegt immer rechts, nach links wird die Schicht dicker. Bei A16 und A17 ist kein Stempel sichtbar. Die weiteren Ansichten in der Grossansicht sind unveränderte Ausschnitte der Fotos.","Ein Plättchen ist auf den Fotos 600 bis 1000 Bildpunkte lang, ein Würfel nur rund 140 breit. Mehr Einzelheiten geben diese Fotos nicht her. T11 wurde zusätzlich mit dem Teleobjektiv aufgenommen und ist deshalb viel schärfer."],"messung":"Für die Wölbung wurde jedes Plättchen in zwei bis vier Fotos aus verschiedenen Richtungen verglichen. Ein gewölbtes Plättchen verschiebt sich dabei anders als ein ebenes, daraus lässt sich die Höhe des Bogens berechnen. Die Werte sind auf etwa 1 bis 2 Prozentpunkte genau.","offen":[["Wölbung am Objekt nachmessen.","Die Werte stammen aus den Fotos. Plättchen auf den Tisch legen und den Spalt unter der Mitte messen, vor allem bei A3, A7, A8 und A14."],["Excel-Plan und Zettel weichen ab.","Der Plan nennt für die Mischglasuren Magnolie Rietberg, der Zettel Rosenasche: Hier gilt der Zettel. Die Kürzel folgen dem Schema im Plan, aus Pa90Mr10 wird Pa90 Ro10. Für die Tonmischung steht im Plan Hb95Ba5, also 95 % Heiliger Berg. Hier gilt die umgekehrte Lesart, Bodmer mit einem Anteil Heiligerberg-Ton; die hellen, festen Würfel passen dazu."],["Brennkurve fehlt.","Aufheizen, Haltezeit und Abkühlung sind nicht notiert. Auf der Ascheliste steht nur «Chaleur intense»."]],"quellen":[["Workshop-Notizen und Bericht zum 2. Workshop mit Lo Senhao und Meng-Lin Chou (Nummern der Tone, Angaben von Lo)",null],["Dominik Laspeyres: Keramische Glasuren aus Holzasche, TU Darmstadt 2025",null],["Digitalfire: Wood Ash","https://digitalfire.com/material/wood%2Bash"],["Digitalfire: Bloating","https://digitalfire.com/trouble/bloating"],["Berkeley Lab, 2014: Rare Form of Iron Oxide in Ancient Chinese Pottery","https://newscenter.lbl.gov/2014/05/14/rare-iron-oxide-in-chinese-pottery/"]],"verweise":{"bloat":["Digitalfire","https://digitalfire.com/trouble/bloating"],"ash":["Digitalfire","https://digitalfire.com/material/wood%2Bash"],"jian":["Berkeley Lab","https://newscenter.lbl.gov/2014/05/14/rare-iron-oxide-in-chinese-pottery/"]}};
+const BILDER={"uebersicht":{"pfad":"uebersicht.jpg","foto":"20261208_150441125","b":2600,"h":1900,"felder":{"Pa100":[6.61,4.11,8.12,3.54],"Pa90 Ro10":[6.37,8.64,8.21,3.87],"Pa80 Ro20":[5.39,12.95,8.33,3.87],"Pa60 Ro40":[4.73,17.39,8.93,3.58],"Hb100":[17.11,3.38,8.21,3.22],"Hb90 Ro10":[16.9,7.66,8.18,3.34],"Hb80 Ro20":[16.7,12.46,8.39,3.42],"Hb60 Ro40":[16.22,16.82,8.48,3.83],"A1":[29.79,2.81,7.83,3.18],"A2":[29.79,6.19,7.77,3.22],"A3":[29.32,9.69,8.07,3.3],"A4":[29.14,13.28,8.27,3.87],"A5":[29.26,17.03,8.39,4.11],"A6":[29.2,20.86,8.48,4.24],"A7":[29.4,25.34,8.48,4.15],"A8":[28.99,29.9,8.99,3.75],"A9":[29.02,34.09,8.87,4.2],"A10":[28.72,38.33,9.29,4.11],"A11":[28.48,42.69,9.43,4.32],"A12":[28.3,47.74,9.46,4.89],"A13":[28.07,52.51,9.64,4.97],"A14":[27.83,58.17,10.03,4.97],"A15":[27.56,63.83,10.18,5.54],"A16":[27.5,69.78,10.18,5.42],"A17":[26.67,76.54,10.8,5.17],"A18":[25.92,84.36,10.98,5.74],"BH 20":[42.38,2.93,8.75,10.47],"BH 15":[51.85,2.93,8.87,9.57],"BH 10":[60.48,2.61,9.23,9.78],"BH 05":[71.01,2.69,9.32,9.69],"BH 00":[81.93,2.16,10.15,9.45],"B11 T20":[41.64,13.73,9.91,10.75],"B8 T20":[52.11,13.73,9.4,10.75],"B10 T20":[63.21,13.28,9.88,10.55],"B4 T20":[74.29,13.28,10.0,10.47],"B4 T05":[84.35,12.63,9.97,10.43],"T11":[41.82,26.35,9.73,11.69],"T8":[52.74,26.27,9.97,11.65],"T4":[64.4,25.62,10.77,11.53],"T10":[75.51,25.38,11.1,11.69],"T12":[86.28,25.62,10.95,11.65],"H70 K20 Q10":[42.53,47.29,11.25,13.77],"H70 K20 F10":[54.2,47.17,11.34,13.65]}},"proben":{"BH 00":{"gross":{"pfad":"gross/BH00_Bodmer100.jpg","foto":"20261208_143219453","b":353,"h":352},"schraeg":{"pfad":"schraeg/BH00_Bodmer100.jpg","foto":"20261208_143219453","b":747,"h":635},"oben":{"pfad":"oben/BH00_Bodmer100.jpg","foto":"20261208_154138624","b":751,"h":737}},"BH 05":{"gross":{"pfad":"gross/BH05_Bodmer95_HeiligerBerg05.jpg","foto":"20261208_143219453","b":325,"h":325},"schraeg":{"pfad":"schraeg/BH05_Bodmer95_HeiligerBerg05.jpg","foto":"20261208_143219453","b":689,"h":622},"oben":{"pfad":"oben/BH05_Bodmer95_HeiligerBerg05.jpg","foto":"20261208_154138624","b":725,"h":730}},"BH 10":{"gross":{"pfad":"gross/BH10_Bodmer90_HeiligerBerg10.jpg","foto":"20261208_143219453","b":324,"h":324},"schraeg":{"pfad":"schraeg/BH10_Bodmer90_HeiligerBerg10.jpg","foto":"20261208_143219453","b":686,"h":634},"oben":{"pfad":"oben/BH10_Bodmer90_HeiligerBerg10.jpg","foto":"20261208_154138624","b":714,"h":742}},"BH 15":{"gross":{"pfad":"gross/BH15_Bodmer85_HeiligerBerg15.jpg","foto":"20261208_143219453","b":316,"h":317},"schraeg":{"pfad":"schraeg/BH15_Bodmer85_HeiligerBerg15.jpg","foto":"20261208_143219453","b":671,"h":626},"oben":{"pfad":"oben/BH15_Bodmer85_HeiligerBerg15.jpg","foto":"20261208_154138624","b":698,"h":720}},"BH 20":{"gross":{"pfad":"gross/BH20_Bodmer80_HeiligerBerg20.jpg","foto":"20261208_143219453","b":343,"h":343},"schraeg":{"pfad":"schraeg/BH20_Bodmer80_HeiligerBerg20.jpg","foto":"20261208_143219453","b":727,"h":627},"oben":{"pfad":"oben/BH20_Bodmer80_HeiligerBerg20.jpg","foto":"20261208_154138624","b":704,"h":694}},"B11 T20":{"gross":{"pfad":"gross/B11T20_Bodmer80_Lehmgrubenweg20.jpg","foto":"20261208_143219453","b":363,"h":363},"schraeg":{"pfad":"schraeg/B11T20_Bodmer80_Lehmgrubenweg20.jpg","foto":"20261208_143219453","b":769,"h":677},"oben":{"pfad":"oben/B11T20_Bodmer80_Lehmgrubenweg20.jpg","foto":"20261208_154138624","b":694,"h":701}},"B8 T20":{"gross":{"pfad":"gross/B08T20_Bodmer80_KammelenbergDunkel20.jpg","foto":"20261208_143219453","b":336,"h":335},"schraeg":{"pfad":"schraeg/B08T20_Bodmer80_KammelenbergDunkel20.jpg","foto":"20261208_143219453","b":711,"h":700},"oben":{"pfad":"oben/B08T20_Bodmer80_KammelenbergDunkel20.jpg","foto":"20261208_154138624","b":716,"h":714}},"B4 T05":{"gross":{"pfad":"gross/B04T05_Bodmer95_KammelenbergHell05.jpg","foto":"20261208_143219453","b":375,"h":375},"schraeg":{"pfad":"schraeg/B04T05_Bodmer95_KammelenbergHell05.jpg","foto":"20261208_143219453","b":795,"h":674},"oben":{"pfad":"oben/B04T05_Bodmer95_KammelenbergHell05.jpg","foto":"20261208_154138624","b":756,"h":740}},"B4 T20":{"gross":{"pfad":"gross/B04T20_Bodmer80_KammelenbergHell20.jpg","foto":"20261208_143219453","b":350,"h":350},"schraeg":{"pfad":"schraeg/B04T20_Bodmer80_KammelenbergHell20.jpg","foto":"20261208_143219453","b":742,"h":685},"oben":{"pfad":"oben/B04T20_Bodmer80_KammelenbergHell20.jpg","foto":"20261208_154138624","b":746,"h":732}},"B10 T20":{"gross":{"pfad":"gross/B10T20_Bodmer80_Pfannenstiel20.jpg","foto":"20261208_143219453","b":340,"h":339},"schraeg":{"pfad":"schraeg/B10T20_Bodmer80_Pfannenstiel20.jpg","foto":"20261208_143219453","b":720,"h":670},"oben":{"pfad":"oben/B10T20_Bodmer80_Pfannenstiel20.jpg","foto":"20261208_154138624","b":711,"h":694}},"T11":{"gross":{"pfad":"gross/T11_Lehmgrubenweg_rein.jpg","foto":"20261208_143132318","b":1949,"h":1948},"schraeg":{"pfad":"schraeg/T11_Lehmgrubenweg_rein.jpg","foto":"20261208_143219453","b":736,"h":774},"oben":{"pfad":"oben/T11_Lehmgrubenweg_rein.jpg","foto":"20261208_154138624","b":697,"h":704}},"T8":{"gross":{"pfad":"gross/T08_KammelenbergDunkel_rein.jpg","foto":"20261208_143219453","b":355,"h":355},"schraeg":{"pfad":"schraeg/T08_KammelenbergDunkel_rein.jpg","foto":"20261208_143219453","b":752,"h":740},"oben":{"pfad":"oben/T08_KammelenbergDunkel_rein.jpg","foto":"20261208_154138624","b":712,"h":722}},"T4":{"gross":{"pfad":"gross/T04_KammelenbergHell_rein.jpg","foto":"20261208_143219453","b":368,"h":368},"schraeg":{"pfad":"schraeg/T04_KammelenbergHell_rein.jpg","foto":"20261208_143219453","b":780,"h":766},"oben":{"pfad":"oben/T04_KammelenbergHell_rein.jpg","foto":"20261208_154138624","b":712,"h":717}},"T10":{"gross":{"pfad":"gross/T10_Pfannenstiel_rein.jpg","foto":"20261208_143219453","b":374,"h":374},"schraeg":{"pfad":"schraeg/T10_Pfannenstiel_rein.jpg","foto":"20261208_143219453","b":792,"h":729},"oben":{"pfad":"oben/T10_Pfannenstiel_rein.jpg","foto":"20261208_154138624","b":747,"h":739}},"T12":{"gross":{"pfad":"gross/T12_UetlibergSimon_rein.jpg","foto":"20261208_143219453","b":383,"h":384},"schraeg":{"pfad":"schraeg/T12_UetlibergSimon_rein.jpg","foto":"20261208_143219453","b":812,"h":742},"oben":{"pfad":"oben/T12_UetlibergSimon_rein.jpg","foto":"20261208_154138624","b":771,"h":752}},"H70 K20 Q10":{"gross":{"pfad":"gross/H70_Kaolin20_Quarzmehl10.jpg","foto":"20261208_150441125","b":336,"h":336},"schraeg":{"pfad":"schraeg/H70_Kaolin20_Quarzmehl10.jpg","foto":"20261208_150441125","b":411,"h":368}},"H70 K20 F10":{"gross":{"pfad":"gross/H70_Kaolin20_Feldspat10.jpg","foto":"20261208_150441125","b":336,"h":336},"schraeg":{"pfad":"schraeg/H70_Kaolin20_Feldspat10.jpg","foto":"20261208_150441125","b":413,"h":368}},"A1":{"gross":{"pfad":"gross/A01_Ahorn_gewaschen.jpg","foto":"20261208_153905463","b":1540,"h":656},"schraeg":{"pfad":"schraeg/A01_Ahorn_gewaschen.jpg","foto":"20261208_153905463","b":654,"h":786},"oben":{"pfad":"oben/A01_Ahorn_gewaschen.jpg","foto":"20261208_154158077","b":497,"h":245}},"A2":{"gross":{"pfad":"gross/A02_Ahorn_ungewaschen.jpg","foto":"20261208_153905463","b":1540,"h":636},"schraeg":{"pfad":"schraeg/A02_Ahorn_ungewaschen.jpg","foto":"20261208_153905463","b":553,"h":786},"oben":{"pfad":"oben/A02_Ahorn_ungewaschen.jpg","foto":"20261208_154158077","b":492,"h":235}},"A3":{"gross":{"pfad":"gross/A03_Kirsche_gewaschen.jpg","foto":"20261208_153905463","b":1540,"h":636},"schraeg":{"pfad":"schraeg/A03_Kirsche_gewaschen.jpg","foto":"20261208_153905463","b":497,"h":798},"oben":{"pfad":"oben/A03_Kirsche_gewaschen.jpg","foto":"20261208_154158077","b":500,"h":228},"seite":{"pfad":"seite/A03_Kirsche_gewaschen.jpg","foto":"20261208_150441125","b":287,"h":114}},"A4":{"gross":{"pfad":"gross/A04_Kirsche_ungewaschen.jpg","foto":"20261208_153905463","b":1540,"h":673},"schraeg":{"pfad":"schraeg/A04_Kirsche_ungewaschen.jpg","foto":"20261208_153905463","b":462,"h":826},"oben":{"pfad":"oben/A04_Kirsche_ungewaschen.jpg","foto":"20261208_154158077","b":504,"h":260},"seite":{"pfad":"seite/A04_Kirsche_ungewaschen.jpg","foto":"20261208_150441125","b":296,"h":118}},"A5":{"gross":{"pfad":"gross/A05_Holunder_gewaschen.jpg","foto":"20261208_153905463","b":1540,"h":646},"schraeg":{"pfad":"schraeg/A05_Holunder_gewaschen.jpg","foto":"20261208_153905463","b":536,"h":804},"oben":{"pfad":"oben/A05_Holunder_gewaschen.jpg","foto":"20261208_154158077","b":502,"h":258},"seite":{"pfad":"seite/A05_Holunder_gewaschen.jpg","foto":"20261208_150441125","b":310,"h":124}},"A6":{"gross":{"pfad":"gross/A06_Holunder_ungewaschen.jpg","foto":"20261208_153905463","b":1540,"h":667},"schraeg":{"pfad":"schraeg/A06_Holunder_ungewaschen.jpg","foto":"20261208_153905463","b":633,"h":828},"oben":{"pfad":"oben/A06_Holunder_ungewaschen.jpg","foto":"20261208_154158077","b":515,"h":260},"seite":{"pfad":"seite/A06_Holunder_ungewaschen.jpg","foto":"20261208_150441125","b":317,"h":127}},"A7":{"gross":{"pfad":"gross/A07_Esche_gewaschen.jpg","foto":"20261208_153910860","b":1540,"h":663},"schraeg":{"pfad":"schraeg/A07_Esche_gewaschen.jpg","foto":"20261208_153910860","b":695,"h":843},"oben":{"pfad":"oben/A07_Esche_gewaschen.jpg","foto":"20261208_154158077","b":504,"h":244},"seite":{"pfad":"seite/A07_Esche_gewaschen.jpg","foto":"20261208_150441125","b":313,"h":125}},"A8":{"gross":{"pfad":"gross/A08_Esche_ungewaschen.jpg","foto":"20261208_153910860","b":1540,"h":592},"schraeg":{"pfad":"schraeg/A08_Esche_ungewaschen.jpg","foto":"20261208_153910860","b":566,"h":840},"oben":{"pfad":"oben/A08_Esche_ungewaschen.jpg","foto":"20261208_154158077","b":518,"h":220},"seite":{"pfad":"seite/A08_Esche_ungewaschen.jpg","foto":"20261208_150441125","b":318,"h":127}},"A9":{"gross":{"pfad":"gross/A09_Arve_ungewaschen.jpg","foto":"20261208_153910860","b":1540,"h":655},"schraeg":{"pfad":"schraeg/A09_Arve_ungewaschen.jpg","foto":"20261208_153910860","b":512,"h":788},"oben":{"pfad":"oben/A09_Arve_ungewaschen.jpg","foto":"20261208_154158077","b":504,"h":222}},"A10":{"gross":{"pfad":"gross/A10_Rose_ungewaschen.jpg","foto":"20261208_153910860","b":1540,"h":645},"schraeg":{"pfad":"schraeg/A10_Rose_ungewaschen.jpg","foto":"20261208_153910860","b":448,"h":804},"oben":{"pfad":"oben/A10_Rose_ungewaschen.jpg","foto":"20261208_154158077","b":510,"h":218},"seite":{"pfad":"seite/A10_Rose_ungewaschen.jpg","foto":"20261208_150441125","b":328,"h":132}},"A11":{"gross":{"pfad":"gross/A11_Jungfernrebe_ungewaschen.jpg","foto":"20261208_153910860","b":1540,"h":635},"schraeg":{"pfad":"schraeg/A11_Jungfernrebe_ungewaschen.jpg","foto":"20261208_153910860","b":482,"h":795},"oben":{"pfad":"oben/A11_Jungfernrebe_ungewaschen.jpg","foto":"20261208_154158077","b":512,"h":222},"seite":{"pfad":"seite/A11_Jungfernrebe_ungewaschen.jpg","foto":"20261208_150441125","b":333,"h":133}},"A12":{"gross":{"pfad":"gross/A12_Buche_gewaschen.jpg","foto":"20261208_153917281","b":1540,"h":643},"schraeg":{"pfad":"schraeg/A12_Buche_gewaschen.jpg","foto":"20261208_153917281","b":548,"h":721},"oben":{"pfad":"oben/A12_Buche_gewaschen.jpg","foto":"20261208_154158077","b":514,"h":228}},"A13":{"gross":{"pfad":"gross/A13_Stechpalme_gewaschen.jpg","foto":"20261208_153917281","b":1540,"h":629},"schraeg":{"pfad":"schraeg/A13_Stechpalme_gewaschen.jpg","foto":"20261208_153917281","b":456,"h":688},"oben":{"pfad":"oben/A13_Stechpalme_gewaschen.jpg","foto":"20261208_154158077","b":508,"h":222}},"A14":{"gross":{"pfad":"gross/A14_Rosskastanie_ungewaschen.jpg","foto":"20261208_153910860","b":1540,"h":610},"schraeg":{"pfad":"schraeg/A14_Rosskastanie_ungewaschen.jpg","foto":"20261208_153910860","b":725,"h":782},"oben":{"pfad":"oben/A14_Rosskastanie_ungewaschen.jpg","foto":"20261208_154158077","b":510,"h":210}},"A15":{"gross":{"pfad":"gross/A15_Magnolie_Anna_ungewaschen.jpg","foto":"20261208_153917281","b":1540,"h":636},"schraeg":{"pfad":"schraeg/A15_Magnolie_Anna_ungewaschen.jpg","foto":"20261208_153917281","b":472,"h":688},"oben":{"pfad":"oben/A15_Magnolie_Anna_ungewaschen.jpg","foto":"20261208_154158077","b":512,"h":226}},"A16":{"gross":{"pfad":"gross/A16_Baumnuss_ungewaschen.jpg","foto":"20261208_153917281","b":1540,"h":680},"schraeg":{"pfad":"schraeg/A16_Baumnuss_ungewaschen.jpg","foto":"20261208_153917281","b":502,"h":653},"oben":{"pfad":"oben/A16_Baumnuss_ungewaschen.jpg","foto":"20261208_154158077","b":492,"h":229}},"A17":{"gross":{"pfad":"gross/A17_Efeu_ungewaschen.jpg","foto":"20261208_153917281","b":1540,"h":622},"schraeg":{"pfad":"schraeg/A17_Efeu_ungewaschen.jpg","foto":"20261208_153917281","b":562,"h":692},"oben":{"pfad":"oben/A17_Efeu_ungewaschen.jpg","foto":"20261208_154158077","b":509,"h":226},"seite":{"pfad":"seite/A17_Efeu_ungewaschen.jpg","foto":"20261208_150441125","b":379,"h":152}},"A18":{"gross":{"pfad":"gross/A18_Magnolie_Rietberg.jpg","foto":"20261208_153917281","b":1540,"h":625},"schraeg":{"pfad":"schraeg/A18_Magnolie_Rietberg.jpg","foto":"20261208_153917281","b":663,"h":686},"oben":{"pfad":"oben/A18_Magnolie_Rietberg.jpg","foto":"20261208_154158077","b":506,"h":216}},"Pa100":{"gross":{"pfad":"gross/Pa100_Paradies_rein.jpg","foto":"20261208_154158077","b":1540,"h":618},"schraeg":{"pfad":"schraeg/Pa100_Paradies_rein.jpg","foto":"20261208_153943377","b":878,"h":302},"oben":{"pfad":"oben/Pa100_Paradies_rein.jpg","foto":"20261208_154158077","b":466,"h":243}},"Pa90 Ro10":{"gross":{"pfad":"gross/Pa90Ro10_Paradies90_Rosenasche10.jpg","foto":"20261208_153943377","b":1540,"h":674},"schraeg":{"pfad":"schraeg/Pa90Ro10_Paradies90_Rosenasche10.jpg","foto":"20261208_153943377","b":922,"h":364},"oben":{"pfad":"oben/Pa90Ro10_Paradies90_Rosenasche10.jpg","foto":"20261208_154158077","b":472,"h":247}},"Pa80 Ro20":{"gross":{"pfad":"gross/Pa80Ro20_Paradies80_Rosenasche20.jpg","foto":"20261208_153943377","b":1540,"h":656},"schraeg":{"pfad":"schraeg/Pa80Ro20_Paradies80_Rosenasche20.jpg","foto":"20261208_153943377","b":1014,"h":412},"oben":{"pfad":"oben/Pa80Ro20_Paradies80_Rosenasche20.jpg","foto":"20261208_154158077","b":472,"h":241}},"Pa60 Ro40":{"gross":{"pfad":"gross/Pa60Ro40_Paradies60_Rosenasche40.jpg","foto":"20261208_153943377","b":1540,"h":614},"schraeg":{"pfad":"schraeg/Pa60Ro40_Paradies60_Rosenasche40.jpg","foto":"20261208_153943377","b":1129,"h":454},"oben":{"pfad":"oben/Pa60Ro40_Paradies60_Rosenasche40.jpg","foto":"20261208_154158077","b":478,"h":224},"seite":{"pfad":"seite/Pa60Ro40_Paradies60_Rosenasche40.jpg","foto":"20261208_150441125","b":316,"h":127}},"Hb100":{"gross":{"pfad":"gross/Hb100_HeiligerBerg_rein.jpg","foto":"20261208_153938101","b":1540,"h":590},"schraeg":{"pfad":"schraeg/Hb100_HeiligerBerg_rein.jpg","foto":"20261208_153938101","b":888,"h":498},"oben":{"pfad":"oben/Hb100_HeiligerBerg_rein.jpg","foto":"20261208_154158077","b":505,"h":232}},"Hb90 Ro10":{"gross":{"pfad":"gross/Hb90Ro10_HeiligerBerg90_Rosenasche10.jpg","foto":"20261208_153938101","b":1540,"h":632},"schraeg":{"pfad":"schraeg/Hb90Ro10_HeiligerBerg90_Rosenasche10.jpg","foto":"20261208_153938101","b":872,"h":430},"oben":{"pfad":"oben/Hb90Ro10_HeiligerBerg90_Rosenasche10.jpg","foto":"20261208_154158077","b":492,"h":222},"seite":{"pfad":"seite/Hb90Ro10_HeiligerBerg90_Rosenasche10.jpg","foto":"20261208_150441125","b":291,"h":117}},"Hb80 Ro20":{"gross":{"pfad":"gross/Hb80Ro20_HeiligerBerg80_Rosenasche20.jpg","foto":"20261208_153943377","b":1540,"h":634},"schraeg":{"pfad":"schraeg/Hb80Ro20_HeiligerBerg80_Rosenasche20.jpg","foto":"20261208_153943377","b":1000,"h":347},"oben":{"pfad":"oben/Hb80Ro20_HeiligerBerg80_Rosenasche20.jpg","foto":"20261208_154158077","b":493,"h":231}},"Hb60 Ro40":{"gross":{"pfad":"gross/Hb60Ro40_HeiligerBerg60_Rosenasche40.jpg","foto":"20261208_153943377","b":1540,"h":634},"schraeg":{"pfad":"schraeg/Hb60Ro40_HeiligerBerg60_Rosenasche40.jpg","foto":"20261208_153943377","b":1093,"h":454},"oben":{"pfad":"oben/Hb60Ro40_HeiligerBerg60_Rosenasche40.jpg","foto":"20261208_154158077","b":489,"h":236}}}};
+const BILDORDNER="bilder/", OFFLINE="offline/Experiment_1_Ton_und_Glasur_1250C.html";
+/* ==================================================================================================================
+   Seiten, Navigation und Grossansicht. INHALT, BILDER, BILDORDNER und OFFLINE setzt bauen.py davor.
+   ================================================================================================================== */
+const $ = id => document.getElementById(id);
+const PROBEN = INHALT.proben, PROBE = Object.fromEntries(PROBEN.map(p => [p.code, p])), BILD = BILDER.proben;
+const kennung = code => code.replace(/ /g, '-');
+const esc = t => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+// ------------------------------------------------ Bilder ------------------------------------------------
+/** Adresse eines Bildes: aus dieser Datei, falls es hier eingebettet ist, sonst aus dem Bilderordner */
+const adressen = new Map();
+function bildUrl(pfad) {
+  if (!adressen.has(pfad)) {
+    const q = $('bild-' + pfad); let u = BILDORDNER + pfad;
+    if (q) { const t = atob(q.textContent.trim()), a = new Uint8Array(t.length); for (let i = 0; i < t.length; i++) a[i] = t.charCodeAt(i); u = URL.createObjectURL(new Blob([a], { type: 'image/jpeg' })); }
+    adressen.set(pfad, u);
+  }
+  return adressen.get(pfad);
+}
+
+// ------------------------------------------------ Text ------------------------------------------------
+const CODES = new RegExp('(^|[^\\w#-])(' + PROBEN.map(p => p.code).sort((a, b) => b.length - a.length).join('|') + ')(?!\\w)', 'g');
+/** Text aus inhalt.json: Kürzel werden zu Verweisen auf die Probe, {{x}} zu Quellen, [[seite|Text]] zu Seiten */
+function text(t, ohneVerweise) {
+  t = esc(t).replace(/(\d) (°C|%|g\b|cm\b)/g, '$1\u00a0$2').replace(/Nr\. (\d)/g, 'Nr.\u00a0$1');
+  if (!ohneVerweise) t = t.replace(CODES, (m, vor, c) => `${vor}<a href="#${kennung(c)}" data-probe="${c}">${c.replace(/ /g, '\u00a0')}</a>`);
+  return t.replace(/\{\{(\w+)\}\}/g, (m, k) => { const [n, u] = INHALT.verweise[k]; return `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`; })
+    .replace(/\[\[(\w+)\|([^\]]+)\]\]/g, (m, s, n) => `<a href="#${s}" data-seite="${s}">${n}</a>`);
+}
+const absaetze = l => l.map(t => `<p>${text(t)}</p>`).join('');
+const punkte = l => l.map(([b, t]) => `<li><b>${text(b)}</b> ${text(t)}</li>`).join('');
+const zusammensetzung = p => p.aus.join(', ');
+
+const GEBOGEN = { deutlich: 'Deutlich gebogen', leicht: 'Leicht gebogen', hohl: 'Leicht hohl gebogen, Enden hoch' };
+function gebogenHtml(p) {
+  if (!p.bogen) return ''; const { grad, wert } = p.bogen;
+  return `<span class="gebogen ${grad}"><svg viewBox="0 0 30 11" aria-hidden="true"><path d="${grad === 'hohl' ? 'M2 2Q15 15 28 2' : 'M2 9.5Q15 -4 28 9.5'}"/></svg>${GEBOGEN[grad]}, ca. ${wert}\u00a0%</span>`;
+}
+
+// ------------------------------------------------ Bausteine ------------------------------------------------
+function bildKnopf(p, ansicht, ohneSchild) {
+  const g = BILD[p.code][ansicht];
+  return `<button type="button" class="bild" data-probe="${p.code}" data-ansicht="${ansicht}" aria-label="${esc(p.code + ', ' + zusammensetzung(p))}: gross zeigen"><img src="${bildUrl(g.pfad)}" width="${g.b}" height="${g.h}" alt="" loading="lazy" decoding="async">${ohneSchild ? '' : `<span class="schild">${p.code}</span>`}</button>`;
+}
+const probeHtml = p => `<figure class="probe" id="${kennung(p.code)}">${bildKnopf(p, 'gross')}<figcaption><p class="aus">${p.aus.map(t => text(t, true)).join('<br>')}</p>${gebogenHtml(p)}<p>${text(p.resultat)}</p></figcaption></figure>`;
+const vonGruppe = g => PROBEN.filter(p => p.gruppe === g);
+const reihe = (g, form) => `<div class="proben ${form}">${vonGruppe(g).map(probeHtml).join('')}</div>`;
+const abschnitt = (g, form) => `<h3>${text(INHALT.gruppen[g].titel, true)}</h3>${absaetze(INHALT.gruppen[g].absaetze)}${reihe(g, form)}`;
+
+/** Seitenprofil: Länge 100, Wölbung im gleichen Massstab. Dicke 8 ist ein Richtwert. */
+function profil({ grad, wert }) {
+  const unten = 23, d = 8, hohl = grad === 'hohl', rand = hohl ? unten - wert : unten, mitte = hohl ? unten + wert : unten - 2 * wert;
+  return `<svg viewBox="0 0 108 25" role="img" aria-label="Profil, Wölbung ${wert} % der Länge"><path class="profil-tisch" d="M0 ${unten + .4}H108"/><path class="profil-form ${grad}" d="M4 ${rand}Q54 ${mitte} 104 ${rand}V${rand - d}Q54 ${mitte - d} 4 ${rand - d}Z"/></svg>`;
+}
+function uebersichtsbild() {
+  const u = BILDER.uebersicht;
+  return `<div class="karte"><div class="flaeche"><img src="${bildUrl(u.pfad)}" width="${u.b}" height="${u.h}" alt="Alle Proben auf dem Tisch, von schräg oben">${PROBEN.map(p => {
+    const [l, o, b, h] = u.felder[p.code];
+    return `<button type="button" class="punkt${o < 9 ? ' oben' : ''}" style="left:${l}%;top:${o}%;width:${b}%;height:${h}%" data-probe="${p.code}" aria-label="${esc(p.code + ', ' + zusammensetzung(p))}"><span>${p.code}</span></button>`;
+  }).join('')}</div></div>`;
+}
+
+// ------------------------------------------------ Seiten ------------------------------------------------
+const SEITEN = [
+  { id: 'ueberblick', name: 'Überblick', html: () => `<p>${text(INHALT.ueberblick.absatz)}</p>${uebersichtsbild()}<p class="leise">${text(INHALT.ueberblick.bild)}</p>
+    <h3>Das Wichtigste</h3><ul class="wichtig">${punkte(INHALT.ueberblick.wichtig)}</ul><h3>Bedienung</h3><p>${text(INHALT.ueberblick.bedienung)}</p>` },
+  { id: 'ton', name: 'Ton', html: () => abschnitt('BH', 'fuenf') + abschnitt('B#', 'fuenf') + abschnitt('T', 'fuenf') + abschnitt('H70', 'h70') },
+  { id: 'asche', name: 'Reine Asche', titel: INHALT.gruppen.A.titel, html: () => absaetze(INHALT.gruppen.A.absaetze) + reihe('A', 'zwei') },
+  { id: 'mischung', name: 'Ton mit Rosenasche', html: () => {
+    const teil = (g, k) => `<div class="${k}"><h3>${text(INHALT.gruppen[g].titel, true)}</h3>${absaetze(INHALT.gruppen[g].absaetze)}</div>${vonGruppe(g).map(probeHtml).join('')}`;
+    return `<div class="paare" style="grid-template-rows:repeat(${vonGruppe('Pa').length + 1},auto)">${teil('Pa', 'pa-anfang')}${teil('Hb', 'hb-anfang')}</div>`;
+  } },
+  { id: 'bogen', name: 'Verbogene Plättchen', html: () => {
+    const [was, ursache, vermutung] = INHALT.bogen.absaetze, l = PROBEN.filter(p => p.bogen).sort((a, b) => (a.bogen.grad === 'hohl') - (b.bogen.grad === 'hohl') || b.bogen.wert - a.bogen.wert);
+    return `<p>${text(was)}</p><ul class="profile">${l.map(p => `<li>${bildKnopf(p, 'seite', true)}${profil(p.bogen)}<p><span class="schild lose">${p.code}</span> <b>${p.bogen.wert}\u00a0%</b>${p.bogen.grad === 'hohl' ? ' hohl, Enden hoch' : ''}<br>${text(zusammensetzung(p), true)}</p></li>`).join('')}</ul>
+    <p class="leise">${text(INHALT.bogen.bild)}</p><p>${text(INHALT.bogen.rest)}</p><h3>Was sagt das über die Asche?</h3><p>${text(ursache)}</p><p>${text(vermutung)}</p><p>Wie sich das prüfen lässt, steht unter <a href="#vergleich" data-seite="vergleich">nächste Tests</a>.</p>`;
+  } },
+  { id: 'vergleich', name: 'Vergleich und nächste Tests', html: () => `<h3>Aussagen von Lo\u00a0Senhao und dieser Brand</h3><div class="tabelle"><table><thead><tr><th>Aussage aus dem Workshop</th><th>Was dieser Brand zeigt</th></tr></thead><tbody>${INHALT.lo.map(([a, b]) => `<tr><td>${text(a)}</td><td>${text(b)}</td></tr>`).join('')}</tbody></table></div>
+    <h3>Vorschläge für die nächsten Tests</h3><ol class="schritte">${punkte(INHALT.naechste)}</ol>` },
+  { id: 'grundlagen', name: 'Grundlagen', html: () => `<h3>Bilder</h3>${absaetze(INHALT.bilder)}<h3>Messung der Wölbung</h3><p>${text(INHALT.messung)}</p><h3>Offene Punkte</h3><ul class="schritte">${punkte(INHALT.offen)}</ul>
+    <h3>Quellen</h3><ul class="quellen">${INHALT.quellen.map(([t, u]) => `<li>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${text(t, true)}</a>` : text(t, true)}</li>`).join('')}</ul>` },
+];
+const SEITE_VON = Object.fromEntries(PROBEN.map(p => [p.code, INHALT.gruppen[p.gruppe].seite]));
+let aktuell = 'ueberblick';
+
+const hell = () => { const t = document.documentElement.dataset.theme; return t ? t === 'light' : !matchMedia('(prefers-color-scheme: dark)').matches; };
+function zeigeRahmen() {
+  $('nav').innerHTML = SEITEN.map(s => `<button type="button" data-seite="${s.id}"${s.id === aktuell ? ' aria-current="page"' : ''}>${s.name}</button>`).join('');
+  $('schalter').innerHTML = `<div class="wahl" role="group" aria-label="Darstellung"><button type="button" data-thema="light" aria-pressed="${hell()}">Hell</button><button type="button" data-thema="dark" aria-pressed="${!hell()}">Dunkel</button></div>`;
+  const b = document.querySelector('nav [aria-current]'), n = $('nav'); if (b && n.scrollWidth > n.clientWidth) n.scrollLeft = b.offsetLeft - n.offsetLeft - (n.clientWidth - b.offsetWidth) / 2;
+}
+function zeige() { const s = SEITEN.find(q => q.id === aktuell); $('inhalt').innerHTML = `<h2>${s.titel ? text(s.titel, true) : s.name}</h2>` + s.html(); }
+function adresse(h) { try { history.replaceState(null, '', h && h !== 'ueberblick' ? '#' + h : location.pathname + location.search); } catch (x) { /* lokale Datei */ } }
+function geheZu(id) { aktuell = id; zeigeRahmen(); zeige(); adresse(id); scrollTo({ top: 0 }); }
+
+// ------------------------------------------------ Grossansicht ------------------------------------------------
+const Gross = (() => {
+  const NAMEN = { gross: ['Entzerrt', 'Probe'], schraeg: ['Schräg', 'Ganze Platte'], seite: ['Von der Seite', ''], oben: ['Von oben', 'Von oben'] };
+  let nr = 0, ansicht = 'gross', bild = null;           // was gezeigt wird
+  let s = 1, x = 0, y = 0, passt = 1, dreh = 0;         // Massstab, Verschiebung, Drehung
+  const zeiger = new Map(); let anfang = null, weg = 0, tipp = 0;
+  const probe = () => PROBEN[nr], plaettchen = p => ['A', 'Pa', 'Hb'].includes(p.gruppe);
+
+  function setze(frei) {
+    const r = $('g-buehne').getBoundingClientRect(), b = (dreh ? bild.h : bild.b) * s, h = (dreh ? bild.b : bild.h) * s;
+    if (!frei) { const mx = Math.max(0, (b - r.width) / 2), my = Math.max(0, (h - r.height) / 2); x = Math.min(mx, Math.max(-mx, x)); y = Math.min(my, Math.max(-my, y)); }
+    $('g-bild').style.transform = `translate(${x}px,${y}px) rotate(${dreh}deg) scale(${s})`;
+    $('g-buehne').classList.toggle('nah', s > passt * 1.02);
+  }
+  function einpassen() {
+    const r = $('g-buehne').getBoundingClientRect(), rand = r.width > 760 ? 72 : 0, im = $('g-bild');       // neben dem Bild Platz für die Pfeile
+    const m = (b, h) => Math.min((r.width - 2 * rand) / b, (r.height - (rand ? 20 : 0)) / h, 4);
+    dreh = bild.b > bild.h * 1.5 && m(bild.h, bild.b) > m(bild.b, bild.h) * 1.12 ? 90 : 0;   // hochkant liegt ein Plättchen besser senkrecht
+    passt = dreh ? m(bild.h, bild.b) : m(bild.b, bild.h); s = passt; x = y = 0;
+    Object.assign(im.style, { width: bild.b + 'px', height: bild.h + 'px', left: (r.width - bild.b) / 2 + 'px', top: (r.height - bild.h) / 2 + 'px' });
+    setze();
+  }
+  const ort = e => { const r = $('g-buehne').getBoundingClientRect(); return { x: e.clientX - r.left - r.width / 2, y: e.clientY - r.top - r.height / 2 }; };
+  function zoome(n, p = { x: 0, y: 0 }) { n = Math.min(Math.max(n, passt), Math.max(passt * 8, 4)); x = p.x - (p.x - x) * n / s; y = p.y - (p.y - y) * n / s; s = n; setze(); }
+  const wechsle = p => (s > passt * 1.02 ? einpassen() : zoome(Math.max(passt * 2.6, 1), p));
+
+  function zeigeProbe() {
+    const p = probe(), alle = BILD[p.code]; if (!alle[ansicht]) ansicht = 'gross'; bild = alle[ansicht];
+    $('g-code').textContent = p.code; $('g-aus').innerHTML = text(zusammensetzung(p), true);
+    $('g-text').innerHTML = `${gebogenHtml(p)}<p>${text(p.resultat, true)}</p><p class="g-foto">Foto ${bild.foto.slice(6, 8)}.${bild.foto.slice(4, 6)}.${bild.foto.slice(0, 4)}, Nummer ${bild.foto.slice(9)}, ${bild.b} × ${bild.h} Bildpunkte${ansicht === 'gross' && plaettchen(p) ? ', entzerrt' : ', unverändert'}</p>`;
+    $('g-ansichten').innerHTML = Object.keys(NAMEN).filter(a => alle[a]).map(a => `<button type="button" role="tab" data-gross="${a}" aria-selected="${a === ansicht}">${NAMEN[a][plaettchen(p) ? 0 : 1]}</button>`).join('');
+    const im = $('g-bild'); im.src = bildUrl(bild.pfad); im.alt = `${p.code}, ${zusammensetzung(p)}`; einpassen(); adresse(kennung(p.code));
+    if (!$('bild-' + bild.pfad)) for (const d of [1, -1]) new Image().src = bildUrl(BILD[PROBEN[(nr + d + PROBEN.length) % PROBEN.length].code].gross.pfad);
+  }
+  function oeffne(code, a) {
+    nr = PROBEN.findIndex(p => p.code === code); if (nr < 0) return; ansicht = a || 'gross'; const d = $('gross');
+    if (!d.open) { d.showModal(); document.documentElement.style.overflow = 'hidden'; } zeigeProbe(); $('g-buehne').focus({ preventScroll: true });
+  }
+  const schliesse = () => $('gross').close();
+  function blaettern(n) { nr = (nr + n + PROBEN.length) % PROBEN.length; ansicht = 'gross'; zeigeProbe(); }
+  function naechsteAnsicht(n) { const l = Object.keys(NAMEN).filter(a => BILD[probe().code][a]); ansicht = l[(l.indexOf(ansicht) + n + l.length) % l.length]; zeigeProbe(); }
+
+  function starte() {
+    const d = $('gross'), b = $('g-buehne');
+    d.addEventListener('close', () => { document.documentElement.style.overflow = ''; adresse(aktuell); });
+    d.addEventListener('click', e => {
+      const q = e.target.closest('button'); if (!q) return;
+      if (q.dataset.gross) { ansicht = q.dataset.gross; zeigeProbe(); const n = $('g-ansichten').querySelector('[aria-selected="true"]'); if (n) n.focus(); }
+      else if (q.id === 'g-zu') schliesse(); else if (q.id === 'g-vor') blaettern(-1); else if (q.id === 'g-nach') blaettern(1);
+      else if (q.id === 'g-plus') zoome(s * 1.6); else if (q.id === 'g-minus') zoome(s / 1.6);
+    });
+    d.addEventListener('keydown', e => {
+      const t = { ArrowLeft: () => blaettern(-1), ArrowRight: () => blaettern(1), ArrowUp: () => naechsteAnsicht(-1), ArrowDown: () => naechsteAnsicht(1), '+': () => zoome(s * 1.6), '-': () => zoome(s / 1.6), 0: einpassen }[e.key];
+      if (t && !e.ctrlKey && !e.metaKey && !e.altKey) { e.preventDefault(); t(); }
+    });
+    b.addEventListener('wheel', e => { e.preventDefault(); zoome(s * Math.exp(-e.deltaY * (e.ctrlKey ? .01 : .0016)), ort(e)); }, { passive: false });
+    b.addEventListener('pointerdown', e => {
+      if (e.target.closest('button') || e.button > 0) return;
+      try { b.setPointerCapture(e.pointerId); } catch (f) { /* Zeiger schon weg */ } zeiger.set(e.pointerId, ort(e));
+      const p = [...zeiger.values()]; if (p.length === 1) { anfang = { p: p[0], x, y }; weg = 0; } else if (p.length === 2) anfang = { d: Math.hypot(p[0].x - p[1].x, p[0].y - p[1].y), m: { x: (p[0].x + p[1].x) / 2, y: (p[0].y + p[1].y) / 2 }, s }, weg = 99;
+    });
+    b.addEventListener('pointermove', e => {
+      if (!zeiger.has(e.pointerId) || !anfang) return; zeiger.set(e.pointerId, ort(e)); const p = [...zeiger.values()];
+      if (p.length === 1 && anfang.p) {
+        const dx = p[0].x - anfang.p.x, dy = p[0].y - anfang.p.y; weg = Math.max(weg, Math.hypot(dx, dy)); if (weg < 5) return;
+        if (s > passt * 1.02) { x = anfang.x + dx; y = anfang.y + dy; b.classList.add('zieht'); setze(); } else if (e.pointerType === 'touch') { x = dx; setze(true); }
+      } else if (p.length === 2 && anfang.d) {
+        const m = { x: (p[0].x + p[1].x) / 2, y: (p[0].y + p[1].y) / 2 }; x += m.x - anfang.m.x; y += m.y - anfang.m.y; anfang.m = m; zoome(anfang.s * Math.hypot(p[0].x - p[1].x, p[0].y - p[1].y) / anfang.d, m);
+      }
+    });
+    const ende = e => {
+      if (!zeiger.has(e.pointerId)) return; const p = ort(e), a = anfang; zeiger.delete(e.pointerId); b.classList.remove('zieht'); if (zeiger.size) { anfang = null; return; } anfang = null;
+      if (!a || !a.p || e.type === 'pointercancel') { setze(); return; }
+      const dx = p.x - a.p.x, dy = p.y - a.p.y;
+      if (weg < 6) {
+        const r = $('g-bild').getBoundingClientRect(), drauf = e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom;
+        if (e.pointerType === 'touch') { const t = Date.now(); if (t - tipp < 320) { tipp = 0; wechsle(p); } else tipp = t; } else if (drauf) wechsle(p); else schliesse();
+      } else if (s <= passt * 1.02 && e.pointerType === 'touch') { if (Math.abs(dx) > 55 && Math.abs(dx) > 1.4 * Math.abs(dy)) blaettern(dx < 0 ? 1 : -1); else { x = y = 0; setze(); } }
+    };
+    b.addEventListener('pointerup', ende); b.addEventListener('pointercancel', ende);
+    addEventListener('resize', () => { if (d.open) einpassen(); });
+  }
+  return { starte, oeffne, schliesse };
+})();
+
+// ------------------------------------------------ Start ------------------------------------------------
+function ausAdresse() {
+  const h = decodeURIComponent(location.hash.slice(1)), p = PROBEN.find(q => kennung(q.code) === h);
+  if (p) aktuell = SEITE_VON[p.code]; else if (SEITEN.some(q => q.id === h)) aktuell = h; else if (!h) aktuell = 'ueberblick';
+  zeigeRahmen(); zeige(); if (p) Gross.oeffne(p.code); else if ($('gross').open) Gross.schliesse();
+}
+function starte() {
+  $('stand').innerHTML = `Stand ${INHALT.stand}. Wie Bilder und Messwerte entstanden sind, steht unter <a href="#grundlagen" data-seite="grundlagen">Grundlagen</a>.${OFFLINE ? ` <a href="${esc(OFFLINE)}" download>Seite als Datei herunterladen</a> (33 MB, läuft ohne Internet).` : ''}`;
+  Gross.starte(); ausAdresse();
+  document.addEventListener('click', e => {
+    if (e.target.closest('dialog')) return; const q = e.target.closest('[data-seite],[data-thema],[data-probe]'); if (!q) return; e.preventDefault();
+    if (q.dataset.probe) Gross.oeffne(q.dataset.probe, q.dataset.ansicht);
+    else if (q.dataset.seite) geheZu(q.dataset.seite);
+    else { document.documentElement.dataset.theme = q.dataset.thema; zeigeRahmen(); }
+  });
+  addEventListener('hashchange', ausAdresse);
+}
+
+starte();
+</script>
+</body>
+</html>

@@ -1,0 +1,1184 @@
+{
+ "uebersicht": {
+  "pfad": "uebersicht.jpg",
+  "foto": "20261208_150441125",
+  "b": 2600,
+  "h": 1900,
+  "felder": {
+   "Pa100": [
+    6.61,
+    4.11,
+    8.12,
+    3.54
+   ],
+   "Pa90 Ro10": [
+    6.37,
+    8.64,
+    8.21,
+    3.87
+   ],
+   "Pa80 Ro20": [
+    5.39,
+    12.95,
+    8.33,
+    3.87
+   ],
+   "Pa60 Ro40": [
+    4.73,
+    17.39,
+    8.93,
+    3.58
+   ],
+   "Hb100": [
+    17.11,
+    3.38,
+    8.21,
+    3.22
+   ],
+   "Hb90 Ro10": [
+    16.9,
+    7.66,
+    8.18,
+    3.34
+   ],
+   "Hb80 Ro20": [
+    16.7,
+    12.46,
+    8.39,
+    3.42
+   ],
+   "Hb60 Ro40": [
+    16.22,
+    16.82,
+    8.48,
+    3.83
+   ],
+   "A1": [
+    29.79,
+    2.81,
+    7.83,
+    3.18
+   ],
+   "A2": [
+    29.79,
+    6.19,
+    7.77,
+    3.22
+   ],
+   "A3": [
+    29.32,
+    9.69,
+    8.07,
+    3.3
+   ],
+   "A4": [
+    29.14,
+    13.28,
+    8.27,
+    3.87
+   ],
+   "A5": [
+    29.26,
+    17.03,
+    8.39,
+    4.11
+   ],
+   "A6": [
+    29.2,
+    20.86,
+    8.48,
+    4.24
+   ],
+   "A7": [
+    29.4,
+    25.34,
+    8.48,
+    4.15
+   ],
+   "A8": [
+    28.99,
+    29.9,
+    8.99,
+    3.75
+   ],
+   "A9": [
+    29.02,
+    34.09,
+    8.87,
+    4.2
+   ],
+   "A10": [
+    28.72,
+    38.33,
+    9.29,
+    4.11
+   ],
+   "A11": [
+    28.48,
+    42.69,
+    9.43,
+    4.32
+   ],
+   "A12": [
+    28.3,
+    47.74,
+    9.46,
+    4.89
+   ],
+   "A13": [
+    28.07,
+    52.51,
+    9.64,
+    4.97
+   ],
+   "A14": [
+    27.83,
+    58.17,
+    10.03,
+    4.97
+   ],
+   "A15": [
+    27.56,
+    63.83,
+    10.18,
+    5.54
+   ],
+   "A16": [
+    27.5,
+    69.78,
+    10.18,
+    5.42
+   ],
+   "A17": [
+    26.67,
+    76.54,
+    10.8,
+    5.17
+   ],
+   "A18": [
+    25.92,
+    84.36,
+    10.98,
+    5.74
+   ],
+   "BH 20": [
+    42.38,
+    2.93,
+    8.75,
+    10.47
+   ],
+   "BH 15": [
+    51.85,
+    2.93,
+    8.87,
+    9.57
+   ],
+   "BH 10": [
+    60.48,
+    2.61,
+    9.23,
+    9.78
+   ],
+   "BH 05": [
+    71.01,
+    2.69,
+    9.32,
+    9.69
+   ],
+   "BH 00": [
+    81.93,
+    2.16,
+    10.15,
+    9.45
+   ],
+   "B11 T20": [
+    41.64,
+    13.73,
+    9.91,
+    10.75
+   ],
+   "B8 T20": [
+    52.11,
+    13.73,
+    9.4,
+    10.75
+   ],
+   "B10 T20": [
+    63.21,
+    13.28,
+    9.88,
+    10.55
+   ],
+   "B4 T20": [
+    74.29,
+    13.28,
+    10.0,
+    10.47
+   ],
+   "B4 T05": [
+    84.35,
+    12.63,
+    9.97,
+    10.43
+   ],
+   "T11": [
+    41.82,
+    26.35,
+    9.73,
+    11.69
+   ],
+   "T8": [
+    52.74,
+    26.27,
+    9.97,
+    11.65
+   ],
+   "T4": [
+    64.4,
+    25.62,
+    10.77,
+    11.53
+   ],
+   "T10": [
+    75.51,
+    25.38,
+    11.1,
+    11.69
+   ],
+   "T12": [
+    86.28,
+    25.62,
+    10.95,
+    11.65
+   ],
+   "H70 K20 Q10": [
+    42.53,
+    47.29,
+    11.25,
+    13.77
+   ],
+   "H70 K20 F10": [
+    54.2,
+    47.17,
+    11.34,
+    13.65
+   ]
+  }
+ },
+ "proben": {
+  "BH 00": {
+   "gross": {
+    "pfad": "gross/BH00_Bodmer100.jpg",
+    "foto": "20261208_143219453",
+    "b": 353,
+    "h": 352
+   },
+   "schraeg": {
+    "pfad": "schraeg/BH00_Bodmer100.jpg",
+    "foto": "20261208_143219453",
+    "b": 747,
+    "h": 635
+   },
+   "oben": {
+    "pfad": "oben/BH00_Bodmer100.jpg",
+    "foto": "20261208_154138624",
+    "b": 751,
+    "h": 737
+   }
+  },
+  "BH 05": {
+   "gross": {
+    "pfad": "gross/BH05_Bodmer95_HeiligerBerg05.jpg",
+    "foto": "20261208_143219453",
+    "b": 325,
+    "h": 325
+   },
+   "schraeg": {
+    "pfad": "schraeg/BH05_Bodmer95_HeiligerBerg05.jpg",
+    "foto": "20261208_143219453",
+    "b": 689,
+    "h": 622
+   },
+   "oben": {
+    "pfad": "oben/BH05_Bodmer95_HeiligerBerg05.jpg",
+    "foto": "20261208_154138624",
+    "b": 725,
+    "h": 730
+   }
+  },
+  "BH 10": {
+   "gross": {
+    "pfad": "gross/BH10_Bodmer90_HeiligerBerg10.jpg",
+    "foto": "20261208_143219453",
+    "b": 324,
+    "h": 324
+   },
+   "schraeg": {
+    "pfad": "schraeg/BH10_Bodmer90_HeiligerBerg10.jpg",
+    "foto": "20261208_143219453",
+    "b": 686,
+    "h": 634
+   },
+   "oben": {
+    "pfad": "oben/BH10_Bodmer90_HeiligerBerg10.jpg",
+    "foto": "20261208_154138624",
+    "b": 714,
+    "h": 742
+   }
+  },
+  "BH 15": {
+   "gross": {
+    "pfad": "gross/BH15_Bodmer85_HeiligerBerg15.jpg",
+    "foto": "20261208_143219453",
+    "b": 316,
+    "h": 317
+   },
+   "schraeg": {
+    "pfad": "schraeg/BH15_Bodmer85_HeiligerBerg15.jpg",
+    "foto": "20261208_143219453",
+    "b": 671,
+    "h": 626
+   },
+   "oben": {
+    "pfad": "oben/BH15_Bodmer85_HeiligerBerg15.jpg",
+    "foto": "20261208_154138624",
+    "b": 698,
+    "h": 720
+   }
+  },
+  "BH 20": {
+   "gross": {
+    "pfad": "gross/BH20_Bodmer80_HeiligerBerg20.jpg",
+    "foto": "20261208_143219453",
+    "b": 343,
+    "h": 343
+   },
+   "schraeg": {
+    "pfad": "schraeg/BH20_Bodmer80_HeiligerBerg20.jpg",
+    "foto": "20261208_143219453",
+    "b": 727,
+    "h": 627
+   },
+   "oben": {
+    "pfad": "oben/BH20_Bodmer80_HeiligerBerg20.jpg",
+    "foto": "20261208_154138624",
+    "b": 704,
+    "h": 694
+   }
+  },
+  "B11 T20": {
+   "gross": {
+    "pfad": "gross/B11T20_Bodmer80_Lehmgrubenweg20.jpg",
+    "foto": "20261208_143219453",
+    "b": 363,
+    "h": 363
+   },
+   "schraeg": {
+    "pfad": "schraeg/B11T20_Bodmer80_Lehmgrubenweg20.jpg",
+    "foto": "20261208_143219453",
+    "b": 769,
+    "h": 677
+   },
+   "oben": {
+    "pfad": "oben/B11T20_Bodmer80_Lehmgrubenweg20.jpg",
+    "foto": "20261208_154138624",
+    "b": 694,
+    "h": 701
+   }
+  },
+  "B8 T20": {
+   "gross": {
+    "pfad": "gross/B08T20_Bodmer80_KammelenbergDunkel20.jpg",
+    "foto": "20261208_143219453",
+    "b": 336,
+    "h": 335
+   },
+   "schraeg": {
+    "pfad": "schraeg/B08T20_Bodmer80_KammelenbergDunkel20.jpg",
+    "foto": "20261208_143219453",
+    "b": 711,
+    "h": 700
+   },
+   "oben": {
+    "pfad": "oben/B08T20_Bodmer80_KammelenbergDunkel20.jpg",
+    "foto": "20261208_154138624",
+    "b": 716,
+    "h": 714
+   }
+  },
+  "B4 T05": {
+   "gross": {
+    "pfad": "gross/B04T05_Bodmer95_KammelenbergHell05.jpg",
+    "foto": "20261208_143219453",
+    "b": 375,
+    "h": 375
+   },
+   "schraeg": {
+    "pfad": "schraeg/B04T05_Bodmer95_KammelenbergHell05.jpg",
+    "foto": "20261208_143219453",
+    "b": 795,
+    "h": 674
+   },
+   "oben": {
+    "pfad": "oben/B04T05_Bodmer95_KammelenbergHell05.jpg",
+    "foto": "20261208_154138624",
+    "b": 756,
+    "h": 740
+   }
+  },
+  "B4 T20": {
+   "gross": {
+    "pfad": "gross/B04T20_Bodmer80_KammelenbergHell20.jpg",
+    "foto": "20261208_143219453",
+    "b": 350,
+    "h": 350
+   },
+   "schraeg": {
+    "pfad": "schraeg/B04T20_Bodmer80_KammelenbergHell20.jpg",
+    "foto": "20261208_143219453",
+    "b": 742,
+    "h": 685
+   },
+   "oben": {
+    "pfad": "oben/B04T20_Bodmer80_KammelenbergHell20.jpg",
+    "foto": "20261208_154138624",
+    "b": 746,
+    "h": 732
+   }
+  },
+  "B10 T20": {
+   "gross": {
+    "pfad": "gross/B10T20_Bodmer80_Pfannenstiel20.jpg",
+    "foto": "20261208_143219453",
+    "b": 340,
+    "h": 339
+   },
+   "schraeg": {
+    "pfad": "schraeg/B10T20_Bodmer80_Pfannenstiel20.jpg",
+    "foto": "20261208_143219453",
+    "b": 720,
+    "h": 670
+   },
+   "oben": {
+    "pfad": "oben/B10T20_Bodmer80_Pfannenstiel20.jpg",
+    "foto": "20261208_154138624",
+    "b": 711,
+    "h": 694
+   }
+  },
+  "T11": {
+   "gross": {
+    "pfad": "gross/T11_Lehmgrubenweg_rein.jpg",
+    "foto": "20261208_143132318",
+    "b": 1949,
+    "h": 1948
+   },
+   "schraeg": {
+    "pfad": "schraeg/T11_Lehmgrubenweg_rein.jpg",
+    "foto": "20261208_143219453",
+    "b": 736,
+    "h": 774
+   },
+   "oben": {
+    "pfad": "oben/T11_Lehmgrubenweg_rein.jpg",
+    "foto": "20261208_154138624",
+    "b": 697,
+    "h": 704
+   }
+  },
+  "T8": {
+   "gross": {
+    "pfad": "gross/T08_KammelenbergDunkel_rein.jpg",
+    "foto": "20261208_143219453",
+    "b": 355,
+    "h": 355
+   },
+   "schraeg": {
+    "pfad": "schraeg/T08_KammelenbergDunkel_rein.jpg",
+    "foto": "20261208_143219453",
+    "b": 752,
+    "h": 740
+   },
+   "oben": {
+    "pfad": "oben/T08_KammelenbergDunkel_rein.jpg",
+    "foto": "20261208_154138624",
+    "b": 712,
+    "h": 722
+   }
+  },
+  "T4": {
+   "gross": {
+    "pfad": "gross/T04_KammelenbergHell_rein.jpg",
+    "foto": "20261208_143219453",
+    "b": 368,
+    "h": 368
+   },
+   "schraeg": {
+    "pfad": "schraeg/T04_KammelenbergHell_rein.jpg",
+    "foto": "20261208_143219453",
+    "b": 780,
+    "h": 766
+   },
+   "oben": {
+    "pfad": "oben/T04_KammelenbergHell_rein.jpg",
+    "foto": "20261208_154138624",
+    "b": 712,
+    "h": 717
+   }
+  },
+  "T10": {
+   "gross": {
+    "pfad": "gross/T10_Pfannenstiel_rein.jpg",
+    "foto": "20261208_143219453",
+    "b": 374,
+    "h": 374
+   },
+   "schraeg": {
+    "pfad": "schraeg/T10_Pfannenstiel_rein.jpg",
+    "foto": "20261208_143219453",
+    "b": 792,
+    "h": 729
+   },
+   "oben": {
+    "pfad": "oben/T10_Pfannenstiel_rein.jpg",
+    "foto": "20261208_154138624",
+    "b": 747,
+    "h": 739
+   }
+  },
+  "T12": {
+   "gross": {
+    "pfad": "gross/T12_UetlibergSimon_rein.jpg",
+    "foto": "20261208_143219453",
+    "b": 383,
+    "h": 384
+   },
+   "schraeg": {
+    "pfad": "schraeg/T12_UetlibergSimon_rein.jpg",
+    "foto": "20261208_143219453",
+    "b": 812,
+    "h": 742
+   },
+   "oben": {
+    "pfad": "oben/T12_UetlibergSimon_rein.jpg",
+    "foto": "20261208_154138624",
+    "b": 771,
+    "h": 752
+   }
+  },
+  "H70 K20 Q10": {
+   "gross": {
+    "pfad": "gross/H70_Kaolin20_Quarzmehl10.jpg",
+    "foto": "20261208_150441125",
+    "b": 336,
+    "h": 336
+   },
+   "schraeg": {
+    "pfad": "schraeg/H70_Kaolin20_Quarzmehl10.jpg",
+    "foto": "20261208_150441125",
+    "b": 411,
+    "h": 368
+   }
+  },
+  "H70 K20 F10": {
+   "gross": {
+    "pfad": "gross/H70_Kaolin20_Feldspat10.jpg",
+    "foto": "20261208_150441125",
+    "b": 336,
+    "h": 336
+   },
+   "schraeg": {
+    "pfad": "schraeg/H70_Kaolin20_Feldspat10.jpg",
+    "foto": "20261208_150441125",
+    "b": 413,
+    "h": 368
+   }
+  },
+  "A1": {
+   "gross": {
+    "pfad": "gross/A01_Ahorn_gewaschen.jpg",
+    "foto": "20261208_153905463",
+    "b": 1540,
+    "h": 656
+   },
+   "schraeg": {
+    "pfad": "schraeg/A01_Ahorn_gewaschen.jpg",
+    "foto": "20261208_153905463",
+    "b": 654,
+    "h": 786
+   },
+   "oben": {
+    "pfad": "oben/A01_Ahorn_gewaschen.jpg",
+    "foto": "20261208_154158077",
+    "b": 497,
+    "h": 245
+   }
+  },
+  "A2": {
+   "gross": {
+    "pfad": "gross/A02_Ahorn_ungewaschen.jpg",
+    "foto": "20261208_153905463",
+    "b": 1540,
+    "h": 636
+   },
+   "schraeg": {
+    "pfad": "schraeg/A02_Ahorn_ungewaschen.jpg",
+    "foto": "20261208_153905463",
+    "b": 553,
+    "h": 786
+   },
+   "oben": {
+    "pfad": "oben/A02_Ahorn_ungewaschen.jpg",
+    "foto": "20261208_154158077",
+    "b": 492,
+    "h": 235
+   }
+  },
+  "A3": {
+   "gross": {
+    "pfad": "gross/A03_Kirsche_gewaschen.jpg",
+    "foto": "20261208_153905463",
+    "b": 1540,
+    "h": 636
+   },
+   "schraeg": {
+    "pfad": "schraeg/A03_Kirsche_gewaschen.jpg",
+    "foto": "20261208_153905463",
+    "b": 497,
+    "h": 798
+   },
+   "oben": {
+    "pfad": "oben/A03_Kirsche_gewaschen.jpg",
+    "foto": "20261208_154158077",
+    "b": 500,
+    "h": 228
+   },
+   "seite": {
+    "pfad": "seite/A03_Kirsche_gewaschen.jpg",
+    "foto": "20261208_150441125",
+    "b": 287,
+    "h": 114
+   }
+  },
+  "A4": {
+   "gross": {
+    "pfad": "gross/A04_Kirsche_ungewaschen.jpg",
+    "foto": "20261208_153905463",
+    "b": 1540,
+    "h": 673
+   },
+   "schraeg": {
+    "pfad": "schraeg/A04_Kirsche_ungewaschen.jpg",
+    "foto": "20261208_153905463",
+    "b": 462,
+    "h": 826
+   },
+   "oben": {
+    "pfad": "oben/A04_Kirsche_ungewaschen.jpg",
+    "foto": "20261208_154158077",
+    "b": 504,
+    "h": 260
+   },
+   "seite": {
+    "pfad": "seite/A04_Kirsche_ungewaschen.jpg",
+    "foto": "20261208_150441125",
+    "b": 296,
+    "h": 118
+   }
+  },
+  "A5": {
+   "gross": {
+    "pfad": "gross/A05_Holunder_gewaschen.jpg",
+    "foto": "20261208_153905463",
+    "b": 1540,
+    "h": 646
+   },
+   "schraeg": {
+    "pfad": "schraeg/A05_Holunder_gewaschen.jpg",
+    "foto": "20261208_153905463",
+    "b": 536,
+    "h": 804
+   },
+   "oben": {
+    "pfad": "oben/A05_Holunder_gewaschen.jpg",
+    "foto": "20261208_154158077",
+    "b": 502,
+    "h": 258
+   },
+   "seite": {
+    "pfad": "seite/A05_Holunder_gewaschen.jpg",
+    "foto": "20261208_150441125",
+    "b": 310,
+    "h": 124
+   }
+  },
+  "A6": {
+   "gross": {
+    "pfad": "gross/A06_Holunder_ungewaschen.jpg",
+    "foto": "20261208_153905463",
+    "b": 1540,
+    "h": 667
+   },
+   "schraeg": {
+    "pfad": "schraeg/A06_Holunder_ungewaschen.jpg",
+    "foto": "20261208_153905463",
+    "b": 633,
+    "h": 828
+   },
+   "oben": {
+    "pfad": "oben/A06_Holunder_ungewaschen.jpg",
+    "foto": "20261208_154158077",
+    "b": 515,
+    "h": 260
+   },
+   "seite": {
+    "pfad": "seite/A06_Holunder_ungewaschen.jpg",
+    "foto": "20261208_150441125",
+    "b": 317,
+    "h": 127
+   }
+  },
+  "A7": {
+   "gross": {
+    "pfad": "gross/A07_Esche_gewaschen.jpg",
+    "foto": "20261208_153910860",
+    "b": 1540,
+    "h": 663
+   },
+   "schraeg": {
+    "pfad": "schraeg/A07_Esche_gewaschen.jpg",
+    "foto": "20261208_153910860",
+    "b": 695,
+    "h": 843
+   },
+   "oben": {
+    "pfad": "oben/A07_Esche_gewaschen.jpg",
+    "foto": "20261208_154158077",
+    "b": 504,
+    "h": 244
+   },
+   "seite": {
+    "pfad": "seite/A07_Esche_gewaschen.jpg",
+    "foto": "20261208_150441125",
+    "b": 313,
+    "h": 125
+   }
+  },
+  "A8": {
+   "gross": {
+    "pfad": "gross/A08_Esche_ungewaschen.jpg",
+    "foto": "20261208_153910860",
+    "b": 1540,
+    "h": 592
+   },
+   "schraeg": {
+    "pfad": "schraeg/A08_Esche_ungewaschen.jpg",
+    "foto": "20261208_153910860",
+    "b": 566,
+    "h": 840
+   },
+   "oben": {
+    "pfad": "oben/A08_Esche_ungewaschen.jpg",
+    "foto": "20261208_154158077",
+    "b": 518,
+    "h": 220
+   },
+   "seite": {
+    "pfad": "seite/A08_Esche_ungewaschen.jpg",
+    "foto": "20261208_150441125",
+    "b": 318,
+    "h": 127
+   }
+  },
+  "A9": {
+   "gross": {
+    "pfad": "gross/A09_Arve_ungewaschen.jpg",
+    "foto": "20261208_153910860",
+    "b": 1540,
+    "h": 655
+   },
+   "schraeg": {
+    "pfad": "schraeg/A09_Arve_ungewaschen.jpg",
+    "foto": "20261208_153910860",
+    "b": 512,
+    "h": 788
+   },
+   "oben": {
+    "pfad": "oben/A09_Arve_ungewaschen.jpg",
+    "foto": "20261208_154158077",
+    "b": 504,
+    "h": 222
+   }
+  },
+  "A10": {
+   "gross": {
+    "pfad": "gross/A10_Rose_ungewaschen.jpg",
+    "foto": "20261208_153910860",
+    "b": 1540,
+    "h": 645
+   },
+   "schraeg": {
+    "pfad": "schraeg/A10_Rose_ungewaschen.jpg",
+    "foto": "20261208_153910860",
+    "b": 448,
+    "h": 804
+   },
+   "oben": {
+    "pfad": "oben/A10_Rose_ungewaschen.jpg",
+    "foto": "20261208_154158077",
+    "b": 510,
+    "h": 218
+   },
+   "seite": {
+    "pfad": "seite/A10_Rose_ungewaschen.jpg",
+    "foto": "20261208_150441125",
+    "b": 328,
+    "h": 132
+   }
+  },
+  "A11": {
+   "gross": {
+    "pfad": "gross/A11_Jungfernrebe_ungewaschen.jpg",
+    "foto": "20261208_153910860",
+    "b": 1540,
+    "h": 635
+   },
+   "schraeg": {
+    "pfad": "schraeg/A11_Jungfernrebe_ungewaschen.jpg",
+    "foto": "20261208_153910860",
+    "b": 482,
+    "h": 795
+   },
+   "oben": {
+    "pfad": "oben/A11_Jungfernrebe_ungewaschen.jpg",
+    "foto": "20261208_154158077",
+    "b": 512,
+    "h": 222
+   },
+   "seite": {
+    "pfad": "seite/A11_Jungfernrebe_ungewaschen.jpg",
+    "foto": "20261208_150441125",
+    "b": 333,
+    "h": 133
+   }
+  },
+  "A12": {
+   "gross": {
+    "pfad": "gross/A12_Buche_gewaschen.jpg",
+    "foto": "20261208_153917281",
+    "b": 1540,
+    "h": 643
+   },
+   "schraeg": {
+    "pfad": "schraeg/A12_Buche_gewaschen.jpg",
+    "foto": "20261208_153917281",
+    "b": 548,
+    "h": 721
+   },
+   "oben": {
+    "pfad": "oben/A12_Buche_gewaschen.jpg",
+    "foto": "20261208_154158077",
+    "b": 514,
+    "h": 228
+   }
+  },
+  "A13": {
+   "gross": {
+    "pfad": "gross/A13_Stechpalme_gewaschen.jpg",
+    "foto": "20261208_153917281",
+    "b": 1540,
+    "h": 629
+   },
+   "schraeg": {
+    "pfad": "schraeg/A13_Stechpalme_gewaschen.jpg",
+    "foto": "20261208_153917281",
+    "b": 456,
+    "h": 688
+   },
+   "oben": {
+    "pfad": "oben/A13_Stechpalme_gewaschen.jpg",
+    "foto": "20261208_154158077",
+    "b": 508,
+    "h": 222
+   }
+  },
+  "A14": {
+   "gross": {
+    "pfad": "gross/A14_Rosskastanie_ungewaschen.jpg",
+    "foto": "20261208_153910860",
+    "b": 1540,
+    "h": 610
+   },
+   "schraeg": {
+    "pfad": "schraeg/A14_Rosskastanie_ungewaschen.jpg",
+    "foto": "20261208_153910860",
+    "b": 725,
+    "h": 782
+   },
+   "oben": {
+    "pfad": "oben/A14_Rosskastanie_ungewaschen.jpg",
+    "foto": "20261208_154158077",
+    "b": 510,
+    "h": 210
+   }
+  },
+  "A15": {
+   "gross": {
+    "pfad": "gross/A15_Magnolie_Anna_ungewaschen.jpg",
+    "foto": "20261208_153917281",
+    "b": 1540,
+    "h": 636
+   },
+   "schraeg": {
+    "pfad": "schraeg/A15_Magnolie_Anna_ungewaschen.jpg",
+    "foto": "20261208_153917281",
+    "b": 472,
+    "h": 688
+   },
+   "oben": {
+    "pfad": "oben/A15_Magnolie_Anna_ungewaschen.jpg",
+    "foto": "20261208_154158077",
+    "b": 512,
+    "h": 226
+   }
+  },
+  "A16": {
+   "gross": {
+    "pfad": "gross/A16_Baumnuss_ungewaschen.jpg",
+    "foto": "20261208_153917281",
+    "b": 1540,
+    "h": 680
+   },
+   "schraeg": {
+    "pfad": "schraeg/A16_Baumnuss_ungewaschen.jpg",
+    "foto": "20261208_153917281",
+    "b": 502,
+    "h": 653
+   },
+   "oben": {
+    "pfad": "oben/A16_Baumnuss_ungewaschen.jpg",
+    "foto": "20261208_154158077",
+    "b": 492,
+    "h": 229
+   }
+  },
+  "A17": {
+   "gross": {
+    "pfad": "gross/A17_Efeu_ungewaschen.jpg",
+    "foto": "20261208_153917281",
+    "b": 1540,
+    "h": 622
+   },
+   "schraeg": {
+    "pfad": "schraeg/A17_Efeu_ungewaschen.jpg",
+    "foto": "20261208_153917281",
+    "b": 562,
+    "h": 692
+   },
+   "oben": {
+    "pfad": "oben/A17_Efeu_ungewaschen.jpg",
+    "foto": "20261208_154158077",
+    "b": 509,
+    "h": 226
+   },
+   "seite": {
+    "pfad": "seite/A17_Efeu_ungewaschen.jpg",
+    "foto": "20261208_150441125",
+    "b": 379,
+    "h": 152
+   }
+  },
+  "A18": {
+   "gross": {
+    "pfad": "gross/A18_Magnolie_Rietberg.jpg",
+    "foto": "20261208_153917281",
+    "b": 1540,
+    "h": 625
+   },
+   "schraeg": {
+    "pfad": "schraeg/A18_Magnolie_Rietberg.jpg",
+    "foto": "20261208_153917281",
+    "b": 663,
+    "h": 686
+   },
+   "oben": {
+    "pfad": "oben/A18_Magnolie_Rietberg.jpg",
+    "foto": "20261208_154158077",
+    "b": 506,
+    "h": 216
+   }
+  },
+  "Pa100": {
+   "gross": {
+    "pfad": "gross/Pa100_Paradies_rein.jpg",
+    "foto": "20261208_154158077",
+    "b": 1540,
+    "h": 618
+   },
+   "schraeg": {
+    "pfad": "schraeg/Pa100_Paradies_rein.jpg",
+    "foto": "20261208_153943377",
+    "b": 878,
+    "h": 302
+   },
+   "oben": {
+    "pfad": "oben/Pa100_Paradies_rein.jpg",
+    "foto": "20261208_154158077",
+    "b": 466,
+    "h": 243
+   }
+  },
+  "Pa90 Ro10": {
+   "gross": {
+    "pfad": "gross/Pa90Ro10_Paradies90_Rosenasche10.jpg",
+    "foto": "20261208_153943377",
+    "b": 1540,
+    "h": 674
+   },
+   "schraeg": {
+    "pfad": "schraeg/Pa90Ro10_Paradies90_Rosenasche10.jpg",
+    "foto": "20261208_153943377",
+    "b": 922,
+    "h": 364
+   },
+   "oben": {
+    "pfad": "oben/Pa90Ro10_Paradies90_Rosenasche10.jpg",
+    "foto": "20261208_154158077",
+    "b": 472,
+    "h": 247
+   }
+  },
+  "Pa80 Ro20": {
+   "gross": {
+    "pfad": "gross/Pa80Ro20_Paradies80_Rosenasche20.jpg",
+    "foto": "20261208_153943377",
+    "b": 1540,
+    "h": 656
+   },
+   "schraeg": {
+    "pfad": "schraeg/Pa80Ro20_Paradies80_Rosenasche20.jpg",
+    "foto": "20261208_153943377",
+    "b": 1014,
+    "h": 412
+   },
+   "oben": {
+    "pfad": "oben/Pa80Ro20_Paradies80_Rosenasche20.jpg",
+    "foto": "20261208_154158077",
+    "b": 472,
+    "h": 241
+   }
+  },
+  "Pa60 Ro40": {
+   "gross": {
+    "pfad": "gross/Pa60Ro40_Paradies60_Rosenasche40.jpg",
+    "foto": "20261208_153943377",
+    "b": 1540,
+    "h": 614
+   },
+   "schraeg": {
+    "pfad": "schraeg/Pa60Ro40_Paradies60_Rosenasche40.jpg",
+    "foto": "20261208_153943377",
+    "b": 1129,
+    "h": 454
+   },
+   "oben": {
+    "pfad": "oben/Pa60Ro40_Paradies60_Rosenasche40.jpg",
+    "foto": "20261208_154158077",
+    "b": 478,
+    "h": 224
+   },
+   "seite": {
+    "pfad": "seite/Pa60Ro40_Paradies60_Rosenasche40.jpg",
+    "foto": "20261208_150441125",
+    "b": 316,
+    "h": 127
+   }
+  },
+  "Hb100": {
+   "gross": {
+    "pfad": "gross/Hb100_HeiligerBerg_rein.jpg",
+    "foto": "20261208_153938101",
+    "b": 1540,
+    "h": 590
+   },
+   "schraeg": {
+    "pfad": "schraeg/Hb100_HeiligerBerg_rein.jpg",
+    "foto": "20261208_153938101",
+    "b": 888,
+    "h": 498
+   },
+   "oben": {
+    "pfad": "oben/Hb100_HeiligerBerg_rein.jpg",
+    "foto": "20261208_154158077",
+    "b": 505,
+    "h": 232
+   }
+  },
+  "Hb90 Ro10": {
+   "gross": {
+    "pfad": "gross/Hb90Ro10_HeiligerBerg90_Rosenasche10.jpg",
+    "foto": "20261208_153938101",
+    "b": 1540,
+    "h": 632
+   },
+   "schraeg": {
+    "pfad": "schraeg/Hb90Ro10_HeiligerBerg90_Rosenasche10.jpg",
+    "foto": "20261208_153938101",
+    "b": 872,
+    "h": 430
+   },
+   "oben": {
+    "pfad": "oben/Hb90Ro10_HeiligerBerg90_Rosenasche10.jpg",
+    "foto": "20261208_154158077",
+    "b": 492,
+    "h": 222
+   },
+   "seite": {
+    "pfad": "seite/Hb90Ro10_HeiligerBerg90_Rosenasche10.jpg",
+    "foto": "20261208_150441125",
+    "b": 291,
+    "h": 117
+   }
+  },
+  "Hb80 Ro20": {
+   "gross": {
+    "pfad": "gross/Hb80Ro20_HeiligerBerg80_Rosenasche20.jpg",
+    "foto": "20261208_153943377",
+    "b": 1540,
+    "h": 634
+   },
+   "schraeg": {
+    "pfad": "schraeg/Hb80Ro20_HeiligerBerg80_Rosenasche20.jpg",
+    "foto": "20261208_153943377",
+    "b": 1000,
+    "h": 347
+   },
+   "oben": {
+    "pfad": "oben/Hb80Ro20_HeiligerBerg80_Rosenasche20.jpg",
+    "foto": "20261208_154158077",
+    "b": 493,
+    "h": 231
+   }
+  },
+  "Hb60 Ro40": {
+   "gross": {
+    "pfad": "gross/Hb60Ro40_HeiligerBerg60_Rosenasche40.jpg",
+    "foto": "20261208_153943377",
+    "b": 1540,
+    "h": 634
+   },
+   "schraeg": {
+    "pfad": "schraeg/Hb60Ro40_HeiligerBerg60_Rosenasche40.jpg",
+    "foto": "20261208_153943377",
+    "b": 1093,
+    "h": 454
+   },
+   "oben": {
+    "pfad": "oben/Hb60Ro40_HeiligerBerg60_Rosenasche40.jpg",
+    "foto": "20261208_154158077",
+    "b": 489,
+    "h": 236
+   }
+  }
+ }
+}
