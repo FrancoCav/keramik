@@ -60,7 +60,7 @@
   "name": "Grosse Schale",
   "ton": "WM",
   "gewicht": 471,
-  "text": "Kurzer steiler Rand über einer weiten Kegelform, kräftiger Fussring."
+  "text": "Kurzer steiler Rand mit ausgezogener Lippe über einer weiten Kegelform, kräftiger Fussring."
  },
  {
   "nr": 8,
@@ -87,7 +87,7 @@
   "name": "Krug",
   "ton": "NTN",
   "gewicht": null,
-  "text": "Erster Ausguss. Vom Rand läuft ein Riss in den Hals. Nicht gewogen, darum ist die Wandstärke angenommen. Der Querschnitt zeigt den Körper ohne Ausguss."
+  "text": "Erster Ausguss. Vom Rand läuft ein Riss in den Hals. Nicht gewogen, darum ist die Wandstärke angenommen. Der Querschnitt zeigt links den Ausguss."
  },
  {
   "nr": 11,
@@ -164,7 +164,7 @@
   "name": "Kugelgefäss",
   "ton": "MARTE",
   "gewicht": 299,
-  "text": "Enge Öffnung: 70 mm bei 100 mm Bauch.",
+  "text": "Enge Öffnung: 71 mm bei 100 mm Bauch. Der Rand läuft dünn aus.",
   "ton_vermutet": true
  }
 ]

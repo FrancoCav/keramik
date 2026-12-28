@@ -79,6 +79,12 @@ def pruefe(daten, bilder):
             fehler.append(f"Werk {nr}: glasiert, aber kein Bild mit der Ansicht «glasiert»")
         if nr not in daten["modelle"]:
             print(f"Hinweis: Werk {nr} hat noch keinen Querschnitt in modelle.json")
+    for nr, m in daten["modelle"].items():
+        if int(nr) not in nummern:
+            fehler.append(f"modelle.json: Werk {nr} fehlt in werke.json")
+        for teil in ("schnitt", "links", "deckel"):
+            if teil in m and (m[teil][0][0] != 0 or m[teil][-1][0] != 0 or min(r for r, _ in m[teil]) < 0):
+                fehler.append(f"modelle.json: Werk {nr}, «{teil}» muss auf der Achse (0 mm) beginnen und enden")
     for monat, u in bilder["uebersicht"].items():
         for nr in u["felder"]:
             if int(nr) not in nummern:

@@ -5,7 +5,7 @@
 Gedrehte Schalen, Becher und Gefässe seit November 2026, in der Reihenfolge der Entstehung.
 
 - **Übersicht:** Foto nach dem Rohbrand zum Anklicken, darunter alle Querschnitte im gleichen Massstab
-- **Rohwerke:** nach Monat, jedes Werk mit Fotos, Gewicht, Volumen, Querschnitt und Ton
+- **Rohwerke:** nach Monat, jedes Werk mit Fotos, Gewicht, Volumen, Querschnitt, Ton und einem Feld für Bemerkungen
 - **Referenzen:** Gefässe aus dem Landesmuseum und Formen von Lo Senhao
 - **Glasuren** und **Glasierte Werke** erscheinen von selbst, sobald es Daten dazu gibt
 
@@ -19,7 +19,7 @@ Links gehen direkt auf ein Werk (`#werk-7`), einen Monat (`#2026-11`) oder die T
 | --- | --- |
 | `daten/monate.json` | Monate mit Datum des Fotos nach dem Rohbrand |
 | `daten/werke.json` | Werke: Nummer, Monat, Datum, Name, Ton, Gewicht, ein Satz dazu |
-| `daten/modelle.json` | Querschnitte, rechte Hälfte in mm, dazu Masse, Volumen und Wandstärke |
+| `daten/modelle.json` | Querschnitte: Halbschnitt als Linienzug in mm, dazu Masse, Volumen und Wandstärke |
 | `daten/tone.json` | Tone mit Namen auf dem Zettel, Packung, Brennbereich und Schwindung |
 | `daten/glasuren.json` | Glasuren, noch leer |
 | `daten/referenzen.json` | Referenzen |
@@ -57,6 +57,14 @@ Der Ordner enthält die Fotos unter `Meine_Werke/`. Es genügen die neuen Fotos,
 ### Weitere Seite
 
 Ein Eintrag in `SEITEN` in `oberflaeche.js`. Der Grundstil kommt aus `../quelle/stil.css`, `stil.css` hier ergänzt ihn.
+
+## Bemerkungen
+
+Die Texte aus dem Feld «Bemerkung» stehen in `bemerkungen.json` neben `index.html`. Die Seite schreibt diese Datei selbst, ein Commit je Änderung. Darum im Projektordner vor eigenen Änderungen immer zuerst `git pull --rebase`, und die Datei nicht zurücksetzen.
+
+Einmal je Browser einrichten: ein Werk öffnen, «Bemerkung schreiben», «Dauerhaft speichern», dann der Anleitung folgen. Der Schlüssel ist ein «fine-grained token» nur für dieses Repository mit dem Recht «Contents: Read and write». Er bleibt im Browser und geht nur an api.github.com. Unten auf der Seite lässt sich die Verbindung wieder trennen, den Schlüssel selbst löscht man bei GitHub unter Settings, Developer settings, Personal access tokens.
+
+Ohne Schlüssel bleiben die Texte nur im Browser, in dem sie geschrieben wurden.
 
 ## Bilder
 

@@ -4,9 +4,11 @@
  "beschreibung": "Gedrehte Schalen, Becher und Gefässe in der Reihenfolge ihrer Entstehung, mit Fotos, Gewicht, Querschnitt und Ton",
  "stand": "28.12.2026",
  "messung": [
-  "**Form.** Die Umrisse aus allen Fotos eines Werks sind zusammen in einen Drehkörper eingepasst. Den Massstab geben die Platte unter dem Werk (200 mm, bei den Werken 1, 4, 5 und 6 rund 150 mm) und die Waage.",
-  "**Innen.** Randstärke und Bodenhöhe stammen aus den Fotos, soweit man sie sieht. Die Wandstärke ist so gewählt, dass das Gewicht stimmt, mit angenommenen 1,9 g/cm³ für trockenen Ton.",
-  "**Genauigkeit.** Höhe und Durchmesser rund ±2 %, Volumen ±10 %, Wand ±1 mm. Der Saum innen im Querschnitt zeigt die Unsicherheit der Wand. Zur Kontrolle dient das Foto nach dem Rohbrand: Dort passen die berechneten Grössen auf rund 3 % genau.",
+  "**Aussen.** Der Umriss jedes Fotos ist in voller Auflösung vermessen. Zusammen ergeben die Blickrichtungen das Profil mit Rand, Kehle und Fuss. Im Mittel liegt der Umriss des Modells 0,15 mm neben dem Umriss im Foto. Den Massstab geben die Platte unter dem Werk (200 mm, bei den Werken 1, 4, 5 und 6 rund 150 mm) und die Waage.",
+  "**Innen.** Drehrillen laufen waagrecht um die Wand. Aus ihrer Lage in den Fotos von oben folgt die Innenwand, Rand und Bodenhöhe sind abgelesen. Das Gewicht dient zur Kontrolle, mit rund 2,0 g/cm³ für trockenen Ton.",
+  "**Unten.** Ring und Vertiefung des Fusses stammen aus dem Foto von unten. Bei den Werken 9, 10 und 12 bis 15 fehlt es, dort ist die Unterseite angenommen.",
+  "**Genauigkeit.** Höhe und Durchmesser rund ±1,5 %, Wand ±0,5 bis 1 mm, Volumen rund ±5 %. Die Werke 2 und 11 haben nur ein Foto, ihr Querschnitt ist grob.",
   "**Zustand.** Alle Masse gelten trocken, vor dem Rohbrand. Das Datum ist das des ersten Fotos."
- ]
+ ],
+ "repository": "FrancoCav/keramik"
 }
