@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meine Werke, Keramik</title>
+<meta name="description" content="Gedrehte Schalen, Becher und Gefässe in der Reihenfolge ihrer Entstehung, mit Fotos, Gewicht, Querschnitt und Ton">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Meine Werke, Keramik">
+<meta property="og:description" content="Gedrehte Schalen, Becher und Gefässe in der Reihenfolge ihrer Entstehung, mit Fotos, Gewicht, Querschnitt und Ton">
+<meta property="og:url" content="https://francocav.github.io/keramik/werke/">
+<meta property="og:image" content="https://francocav.github.io/keramik/werke/bilder/uebersicht/2026-11.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' rx='8' fill='%2333221a'/%3E%3Cpath d='M7 25c1 14 27 16 30 0M29 5c-8 2-9 7-4 10c6 4 5 13-3 14c-6 1-9-4-5-6' fill='none' stroke='%23f3e6d8' stroke-width='4.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+/* Farben aus dem Brand: Eisenbraun, Scherbenorange, Asche */
+:root{
+  --grund:#ffffff;--flaeche:#f5f2ee;--ink:#211b17;--ink2:#61574f;--ink3:#93877d;--linie:#e3dcd4;--feld:#ffffff;
+  --kopf:#33221a;--kopf2:#443026;--kopftext:#ffffff;--kopfleise:#d6c6ba;--akzent:#8f4a22;--akzenttext:#ffffff;
+  --bogen:#b8421a;--bogengrund:#fdeee7;--bogentext:#ffffff;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --grund:#1a1512;--flaeche:#251e1a;--ink:#f3eeea;--ink2:#bbaea4;--ink3:#8b7e74;--linie:#3c322b;--feld:#201a16;
+  --kopf:#241812;--kopf2:#33241b;--kopfleise:#c9b7aa;--akzent:#e8a274;--akzenttext:#241812;
+  --bogen:#ff8f61;--bogengrund:#3a2218;--bogentext:#241812;
+  color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --grund:#1a1512;--flaeche:#251e1a;--ink:#f3eeea;--ink2:#bbaea4;--ink3:#8b7e74;--linie:#3c322b;--feld:#201a16;
+  --kopf:#241812;--kopf2:#33241b;--kopfleise:#c9b7aa;--akzent:#e8a274;--akzenttext:#241812;
+  --bogen:#ff8f61;--bogengrund:#3a2218;--bogentext:#241812;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--grund);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit}
+a{color:var(--akzent);text-underline-offset:3px}
+img{max-width:100%}
+:focus-visible{outline:3px solid #e59b5f;outline-offset:2px;border-radius:3px}
+.innen{max-width:1320px;margin:0 auto;padding:0 28px}
+h1,h2,h3{line-height:1.2;margin:0;font-weight:650;letter-spacing:-.008em;text-wrap:balance}
+h2{font-size:27px;margin-bottom:8px}
+h3{font-size:20px;margin:42px 0 6px}
+h2+h3{margin-top:20px}
+p{margin:0 0 12px;max-width:76ch}
+sub,sup{line-height:0;font-size:.72em}
+
+/* Kopf mit Reitern */
+header{background:var(--kopf);color:var(--kopftext)}
+.kopfzeile{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;padding-top:20px}
+.kopfzeile h1{font-size:30px}
+.kopfzeile p{color:var(--kopfleise);margin:3px 0 0;max-width:70ch}
+.wahl{display:inline-flex;flex:none;border:1px solid rgba(255,255,255,.32);border-radius:6px;overflow:hidden}
+.wahl button{border:0;background:none;padding:7px 13px;cursor:pointer;color:#fff;font-size:14px}
+.wahl button+button{border-left:1px solid rgba(255,255,255,.32)}
+.wahl button[aria-pressed="true"]{background:#fff;color:#33221a}
+nav{display:flex;gap:2px 22px;overflow-x:auto;margin-top:14px;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.3) transparent}
+nav button{border:0;background:none;color:var(--kopfleise);padding:11px 0 12px;white-space:nowrap;cursor:pointer;border-bottom:3px solid transparent}
+nav button:hover{color:#fff}
+nav button[aria-current="page"]{color:#fff;border-bottom-color:#fff;font-weight:600}
+main.innen{padding-top:28px;padding-bottom:64px;min-height:60vh}
+
+/* Übersichtsfoto mit anklickbaren Proben */
+.karte{background:var(--kopf2);margin:20px 0 10px;overflow-x:auto;border-radius:6px;scrollbar-width:thin}
+.karte .flaeche{position:relative;min-width:880px}
+.karte img{display:block;width:100%;height:auto}
+.punkt{position:absolute;border-radius:3px;border:0;padding:0;background:none;cursor:zoom-in}
+.punkt:hover,.punkt:focus-visible{outline:3px solid #fff;outline-offset:0;box-shadow:0 0 0 6px rgba(30,18,10,.55);z-index:2}
+.punkt span{position:absolute;left:50%;bottom:calc(100% + 9px);transform:translateX(-50%);background:#33221a;color:#fff;font-size:14px;font-weight:600;padding:3px 9px;border-radius:4px;white-space:nowrap;opacity:0;pointer-events:none}
+.punkt.oben span{bottom:auto;top:calc(100% + 9px)}
+.punkt:hover span,.punkt:focus-visible span{opacity:1}
+.leise{font-size:14.5px;color:var(--ink2);max-width:84ch}
+.wichtig{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 40px}
+.wichtig li{border-top:2px solid var(--akzent);padding-top:10px}
+.wichtig b{display:block;font-size:17px;margin-bottom:3px}
+
+/* Proben */
+.proben{display:grid;gap:30px 26px;margin:18px 0 8px}
+.proben.fuenf{grid-template-columns:repeat(5,minmax(0,1fr))}
+.proben.zwei{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 40px}
+.proben.h70{grid-template-columns:repeat(2,minmax(0,1fr));max-width:560px}
+.probe{margin:0;min-width:0}
+.bild{position:relative;display:block;width:100%;padding:0;border:0;background:var(--flaeche);border-radius:5px;overflow:hidden;cursor:zoom-in}
+.bild img{display:block;width:100%;height:auto;transition:transform .25s}
+.bild:hover img{transform:scale(1.025)}
+.schild{position:absolute;left:0;top:0;background:#33221a;color:#fff;font-weight:650;font-size:16px;line-height:1;padding:8px 11px 9px;border-radius:0 0 5px 0}
+/* Bei H70 steht oben die Handschrift, darum das Schild unten */
+.h70 .schild{top:auto;bottom:0;border-radius:0 5px 0 0}
+.schild.lose{position:static;display:inline-block;border-radius:4px;font-size:15px;padding:5px 8px 6px;margin-right:4px}
+.probe figcaption{padding-top:9px;font-size:15.5px;line-height:1.5}
+.probe figcaption p{margin:0;max-width:62ch}
+.probe .aus{font-weight:600;margin-bottom:3px}
+.gebogen{display:inline-flex;align-items:center;gap:8px;font-weight:650;font-size:14.5px;line-height:1.3;border-radius:4px;padding:4px 10px 5px;margin:3px 0 6px;border:1.5px solid var(--bogen);color:var(--ink);background:var(--bogengrund)}
+.gebogen.deutlich{background:var(--bogen);color:var(--bogentext)}
+.gebogen svg{width:30px;height:11px;flex:none;overflow:visible}
+.gebogen path{fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round}
+.gebogen:not(.deutlich) path{stroke:var(--bogen)}
+.paare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:column;gap:30px 40px;margin-top:26px}
+.paare h3{margin-top:0}
+
+/* Verbogene Plättchen: Seitenansicht und Profil */
+.profile{list-style:none;padding:0;margin:20px 0 10px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 24px}
+.profile .bild{aspect-ratio:5/2}
+.profile .bild img{height:100%;object-fit:cover}
+.profile svg{display:block;width:100%;height:auto;margin-top:8px}
+.profil-tisch{stroke:var(--ink3);stroke-width:.6}
+.profil-form{fill:var(--bogen)}
+.profil-form.leicht,.profil-form.hohl{fill:none;stroke:var(--bogen);stroke-width:1.1}
+.profile p{margin:8px 0 0;font-size:15px;line-height:1.45}
+.profile p b{font-size:17px}
+
+/* Tabelle und Listen */
+.tabelle{overflow-x:auto;margin:14px 0 20px}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+th{font-weight:600;color:var(--ink2);text-align:left;vertical-align:bottom;padding:8px 24px 8px 0;border-bottom:1.5px solid var(--linie)}
+td{text-align:left;padding:11px 24px 12px 0;border-bottom:1px solid var(--linie);vertical-align:top}
+td:first-child{width:38%;font-weight:600}
+.schritte{margin:12px 0 0;padding-left:26px;max-width:82ch}
+.schritte li{margin-bottom:11px;padding-left:5px}
+.quellen{margin:10px 0 0;padding-left:20px}
+.quellen li{margin-bottom:6px;max-width:90ch}
+footer{border-top:1px solid var(--linie);padding:18px 0 34px;color:var(--ink2);font-size:14px}
+footer p{max-width:100ch;margin:0}
+
+/* Grossansicht */
+dialog.gross{position:fixed;inset:0;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#1b120d;color:#f6efe9}
+dialog.gross[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+dialog.gross::backdrop{background:#1b120d}
+.gross button{cursor:pointer}
+.g-kopf{display:flex;align-items:center;gap:14px;padding:10px 14px 10px 20px}
+.g-kopf h2{font-size:22px;margin:0;white-space:nowrap}
+.g-kopf p{margin:0;color:#d6c6ba;min-width:0;max-width:none;flex:1;line-height:1.3}
+.g-knopf{border:1px solid rgba(255,255,255,.3);background:rgba(27,18,13,.55);color:#fff;border-radius:6px;min-width:44px;height:44px;font-size:22px;line-height:1;padding:0 10px;flex:none}
+.g-knopf:hover{background:rgba(255,255,255,.16)}
+.g-buehne{position:relative;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;cursor:zoom-in;background:#120b07}
+.g-buehne:focus,.g-buehne:focus-visible{outline:none}
+.g-buehne.nah{cursor:grab}
+.g-buehne.zieht{cursor:grabbing}
+.g-buehne img{position:absolute;max-width:none;transform-origin:50% 50%;will-change:transform;-webkit-user-drag:none}
+.g-pfeil{position:absolute;top:50%;margin-top:-34px;height:68px;font-size:34px;z-index:2;min-width:48px}
+.g-pfeil.links{left:12px}
+.g-pfeil.rechts{right:12px}
+.g-lupe{position:absolute;right:12px;bottom:12px;display:flex;gap:8px;z-index:2}
+.g-fuss{padding:12px 20px 16px;padding-bottom:max(16px,env(safe-area-inset-bottom,0px));max-height:38vh;overflow-y:auto;display:flex;flex-wrap:wrap;gap:10px 28px;align-items:flex-start}
+.g-ansichten{display:flex;flex-wrap:wrap;gap:8px;flex:0 1 auto}
+.g-ansichten button{border:1px solid rgba(255,255,255,.3);background:none;color:#f6efe9;border-radius:6px;padding:9px 14px;min-height:42px;font-size:15px}
+.g-ansichten button[aria-selected="true"]{background:#f6efe9;color:#1b120d;font-weight:600}
+.g-text{flex:1 1 360px;min-width:0;font-size:16px;line-height:1.5}
+.g-text p{margin:0;max-width:90ch}
+.g-text .gebogen{margin:0 0 6px;border-color:#ff8f61;background:#3a2218;color:#fff}
+.g-text .gebogen.deutlich{background:#ff8f61;color:#241812}
+.g-text .gebogen:not(.deutlich) path{stroke:#ff8f61}
+.g-foto{font-size:13.5px;color:#bba99c;margin-top:4px!important}
+
+@media (max-width:1080px){
+  .proben.fuenf{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .wichtig{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .profile{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:760px){
+  .innen{padding:0 16px}
+  .kopfzeile h1{font-size:25px}
+  h2{font-size:23px}h3{margin-top:34px}
+  .proben.fuenf,.profile{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 16px}
+  .proben.zwei{grid-template-columns:minmax(0,1fr)}
+  .proben.h70{gap:16px}
+  .paare{grid-template-columns:minmax(0,1fr);grid-auto-flow:row;grid-template-rows:none!important}
+  .paare .hb-anfang{margin-top:26px}
+  .wichtig{grid-template-columns:minmax(0,1fr);gap:16px}
+  td,th{padding-right:0}
+  .tabelle thead{display:none}
+  .tabelle tr{display:block;border-bottom:1px solid var(--linie);padding:12px 0}
+  .tabelle td{display:block;width:auto!important;border:0;padding:0 0 4px}
+  .schild{font-size:14px;padding:5px 8px 6px}
+  .g-kopf{flex-wrap:wrap;gap:2px 12px;padding-left:16px}
+  .g-kopf h2{flex:1}
+  .g-kopf p{order:3;flex-basis:100%;font-size:15px}
+  .g-fuss{padding:12px 16px 14px;max-height:42vh}
+  .g-ansichten button{font-size:14px;padding:8px 9px}
+  .g-pfeil{min-width:44px;font-size:28px}
+  .g-pfeil.links{left:6px}.g-pfeil.rechts{right:6px}
+}
+@media (max-width:520px){.kopfzeile{flex-direction:column;gap:12px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}.bild:hover img{transform:none}}
+@media print{nav,.wahl,dialog{display:none!important}.probe,.profile li{break-inside:avoid}header{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+
+/* Zusätze für die Werke. Farben, Kopf, Reiter, Bilder und Grossansicht kommen aus ../../quelle/stil.css */
+.titel{display:flex;align-items:center;gap:16px}
+.zeichen{width:46px;height:46px;flex:none;fill:none;stroke:var(--kopfleise);stroke-width:3.4;stroke-linecap:round}
+header nav a{color:var(--kopfleise);padding:11px 0 12px;white-space:nowrap;border-bottom:3px solid transparent;text-decoration:none}
+header nav a:hover{color:#fff}
+header nav a[aria-current="page"]{color:#fff;border-bottom-color:#fff;font-weight:600}
+main h3 .dazu{font-weight:400;font-size:15.5px;color:var(--ink2);margin-left:8px}
+.karte .flaeche{min-width:0}
+
+/* Querschnitte. 1 Einheit im SVG ist 1 mm */
+.schnitt{display:block;overflow:visible}
+.schnitt .ton{fill:var(--ton);stroke:var(--ink2);stroke-width:1.1px;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.schnitt .deckel{fill-opacity:.72}
+.reihe{display:flex;flex-wrap:wrap;align-items:flex-end;margin:10px 0 4px;row-gap:14px}
+.reihe a{display:block;padding:14px 7px 0;color:inherit;text-decoration:none;text-align:center;font-weight:650;font-size:14px}
+.reihe a .schnitt{border-bottom:0}
+.reihe a span{display:block;border-top:1.5px solid var(--ink3);margin:0 -7px;padding-top:5px}
+.reihe a:hover .ton,.reihe a:focus-visible .ton{stroke:var(--akzent);stroke-width:2px}
+.reihe a:hover span{color:var(--akzent)}
+.tonliste{display:flex;flex-wrap:wrap;gap:6px 22px;list-style:none;padding:0;margin:16px 0 0;font-size:14.5px;color:var(--ink2)}
+.tonliste i,.tonfeld{display:inline-block;width:13px;height:13px;border-radius:3px;background:var(--ton);border:1px solid var(--ink3);margin-right:7px;vertical-align:-1.5px}
+
+/* Inhaltsverzeichnis und Monate */
+.inhalt{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 26px;background:var(--flaeche);border-radius:6px;padding:14px 20px;margin:14px 0 26px}
+.inhalt ul{display:flex;flex-wrap:wrap;gap:6px 22px;list-style:none;margin:0;padding:0}
+.inhalt b{font-size:17px}
+.inhalt span{color:var(--ink2);font-size:14.5px}
+.inhalt .alle{margin-left:auto;border:0;background:none;color:var(--akzent);cursor:pointer;padding:4px 0;font-size:15px;text-decoration:underline;text-underline-offset:3px}
+.monat{border-top:1px solid var(--linie);scroll-margin-top:12px}
+.monat summary{display:flex;align-items:baseline;gap:14px;cursor:pointer;padding:16px 0 15px;list-style:none}
+.monat summary::-webkit-details-marker{display:none}
+.monat summary::before{content:"";flex:none;width:9px;height:9px;border:solid var(--akzent);border-width:0 2.5px 2.5px 0;transform:translateY(-3px) rotate(-45deg);transition:transform .15s}
+.monat[open] summary::before{transform:translateY(-4px) rotate(45deg)}
+.monat summary h3{margin:0;font-size:22px}
+.monat summary:hover h3{color:var(--akzent)}
+.monat summary span{color:var(--ink2);font-size:15.5px}
+.monat-text{padding-bottom:26px}
+.werke{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 26px;margin:14px 0 10px}
+.werk{margin:0;min-width:0}
+.werk .bild{aspect-ratio:1}
+.werk .bild img{height:100%;object-fit:cover}
+.werk figcaption{display:flex;justify-content:space-between;align-items:flex-end;gap:10px;padding-top:10px;font-size:15px;line-height:1.45}
+.werk figcaption p{margin:0}
+.werk .name{font-weight:650;font-size:16.5px;line-height:1.3;margin-bottom:2px}
+.werk .schnitt{flex:none;border-bottom:1.5px solid var(--ink3)}
+.werk .angaben{min-width:0}
+.gebrannt{display:flex;align-items:center;gap:12px;min-width:150px}
+.muster{width:46px;height:82px;object-fit:cover;border-radius:4px;flex:none}
+.tone td:first-child{width:auto;white-space:nowrap}
+.tone td:first-child .leise{font-weight:400;margin-left:21px;white-space:normal}
+.tone th,.tone td{padding-right:20px}
+.tone .fest{white-space:nowrap}
+.tone td{font-variant-numeric:tabular-nums}
+
+/* Referenzen und Glasuren: Bilder einer Zeile sind gleich hoch */
+.galerie{display:flex;flex-wrap:wrap;gap:28px 22px;margin:18px 0 8px}
+.galerie::after{content:"";flex:12 1 0}
+.stueck{margin:0;flex:var(--a) 1 calc(var(--a)*205px);max-width:calc(var(--a)*290px);min-width:0}
+.stueck figcaption{padding-top:9px;font-size:15px;line-height:1.45}
+.stueck p{margin:0}
+.stueck .name{font-weight:650;font-size:16px}
+
+/* Grossansicht: Bild links, Angaben rechts */
+dialog.gross.werkansicht[open]{grid-template:"kopf kopf" auto "bild seite" minmax(0,1fr) "ansichten seite" auto/minmax(0,1fr) 420px}
+.werkansicht .g-kopf{grid-area:kopf}
+.werkansicht .g-buehne{grid-area:bild}
+.werkansicht .g-fuss{grid-area:ansichten;padding:12px 20px 16px}
+.werkansicht .g-seite{grid-area:seite;overflow-y:auto;padding:4px 24px 24px;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.3) transparent}
+.g-seite{font-size:16px;line-height:1.5}
+.g-seite p{margin:0 0 12px;max-width:none}
+.g-seite a{color:#ffb48a}
+.g-seite .leise{font-size:13.5px;color:#bba99c;margin-top:6px}
+.g-kopf .schild{position:static;border-radius:5px;background:#f6efe9;color:#1b120d;font-size:18px;padding:7px 11px 8px}
+.g-seite .schnitt{width:100%;height:auto;color:#d6c6ba;margin:2px 0 4px}
+.g-seite .schnitt .ton{stroke:#f6efe9}
+.schnitt .saum{fill:none;stroke:var(--ton);stroke-opacity:.5;stroke-linejoin:round}
+.schnitt .saum.innen{stroke:#1b120d;stroke-opacity:.28}
+.schnitt .tisch{stroke:#8b7e74;stroke-width:1.2px;vector-effect:non-scaling-stroke}
+.schnitt .mass{fill:none;stroke:#a8978b;stroke-width:1px;vector-effect:non-scaling-stroke}
+.schnitt text{fill:#f6efe9;font-size:7px;text-anchor:middle}
+.werte{display:grid;grid-template-columns:auto 1fr;gap:7px 18px;margin:16px 0 14px;padding-top:14px;border-top:1px solid rgba(255,255,255,.16)}
+.werte dt{color:#d6c6ba}
+.werte dd{margin:0;font-weight:600}
+.werte dd small{display:block;font-weight:400;font-size:14.5px;color:#d6c6ba;line-height:1.45;margin-top:2px}
+
+@media (max-width:1100px){.werke{grid-template-columns:repeat(3,minmax(0,1fr))}dialog.gross.werkansicht[open]{grid-template-columns:minmax(0,1fr) 360px}}
+@media (max-width:860px){
+  dialog.gross.werkansicht[open]{grid-template:"kopf" auto "bild" minmax(0,46fr) "ansichten" auto "seite" minmax(0,54fr)/minmax(0,1fr)}
+  .werkansicht .g-seite{padding:2px 16px 24px}
+  .werkansicht .g-fuss{padding:10px 16px}
+  .werkansicht .g-ansichten{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:0 16px}
+  .werkansicht .g-ansichten button{white-space:nowrap;flex:none}
+  .werkansicht .g-kopf{padding:8px 10px 8px 16px;flex-wrap:nowrap;gap:10px}
+  .werkansicht .g-kopf h2{font-size:19px;white-space:normal;flex:0 1 auto;line-height:1.2}
+  .werkansicht .g-kopf p{order:0;flex:1;font-size:14.5px}
+  .g-seite .schnitt{max-width:440px;margin-inline:auto}
+}
+@media (max-width:760px){
+  .werke{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 16px}
+  .werk figcaption{flex-direction:column;align-items:flex-start}
+  .inhalt{padding:12px 16px}
+  .inhalt .alle{margin-left:0}
+  .tabelle .tone td{display:grid;grid-template-columns:132px minmax(0,1fr);gap:0 14px;align-items:baseline}
+  .tone td::before{content:attr(data-was);font-size:14px;color:var(--ink2);font-weight:400;line-height:1.35}
+  .tabelle .tone td[data-was=""]{display:block;padding-bottom:6px}
+  .tone td[data-was=""]::before{display:none}
+  .tone td:first-child br{display:none}
+  .tone td:first-child .leise{margin-left:8px}
+  .zeichen{width:38px;height:38px}
+  .titel{gap:12px}
+  .stueck{flex-basis:calc(var(--a)*150px)}
+}
+@media (max-width:390px){.werke{gap:26px 12px}}
+@media print{.monat:not([open])>*:not(summary){display:none}}
+</style>
+</head>
+<body>
+<header><div class="innen">
+  <div class="kopfzeile"><div class="titel"><svg class="zeichen" viewBox="0 0 44 44" aria-hidden="true"><path d="M7 25c1 14 27 16 30 0M29 5c-8 2-9 7-4 10c6 4 5 13-3 14c-6 1-9-4-5-6"/></svg><div><h1>Meine Werke</h1><p>Gedreht seit November 2026, in der Reihenfolge der Entstehung</p></div></div><div id="schalter"></div></div>
+  <nav id="nav" aria-label="Seiten"></nav>
+</div></header>
+<main class="innen" id="inhalt"></main>
+<footer><div class="innen"><p id="stand"></p></div></footer>
+<dialog id="gross" class="gross" aria-labelledby="g-name">
+  <div class="g-kopf"><span class="schild" id="g-nr"></span><h2 id="g-name"></h2><p id="g-aus"></p><button type="button" class="g-knopf" id="g-zu" aria-label="Schliessen">×</button></div>
+  <div class="g-buehne" id="g-buehne" tabindex="-1"><img id="g-bild" alt="" draggable="false">
+    <button type="button" class="g-knopf g-pfeil links" id="g-vor" aria-label="Zurück">‹</button><button type="button" class="g-knopf g-pfeil rechts" id="g-nach" aria-label="Weiter">›</button>
+    <div class="g-lupe"><button type="button" class="g-knopf" id="g-minus" aria-label="Verkleinern">−</button><button type="button" class="g-knopf" id="g-plus" aria-label="Vergrössern">+</button></div></div>
+  <div class="g-fuss"><div class="g-ansichten" id="g-ansichten" role="tablist" aria-label="Ansichten"></div><div class="g-text" id="g-text"></div></div>
+  <div class="g-seite" id="g-seite" tabindex="0"></div>
+</dialog>
+<noscript><p style="padding:20px">Diese Seite braucht JavaScript.</p></noscript>
+<script>
+const DATEN={"glasuren":[],"modelle":{"1":{"hoehe":64,"rand":87,"bauch":97,"fuss":56,"ml":240,"ml_u":20,"wand":8.0,"wand_u":1,"unten":[[0.0,4.8],[13.3,4.8],[23.0,4.5],[24.2,0.0],[28.1,0.0]],"aussen":[[28.1,0.0],[28.3,2.1],[29.8,3.0],[31.0,3.5],[31.1,4.3],[30.9,5.1],[30.6,5.6],[30.7,6.4],[31.4,7.2],[32.9,8.1],[36.3,9.4],[37.5,10.2],[40.6,12.9],[43.1,15.8],[44.7,18.0],[45.9,20.1],[46.8,22.3],[47.7,25.2],[48.4,28.7],[48.6,31.7],[48.7,34.6],[48.4,37.6],[47.7,41.9],[45.9,50.5],[45.2,53.4],[43.9,57.7],[43.4,59.9],[43.2,62.0],[43.2,63.1]],"innen":[[0.0,9.6],[8.7,9.8],[13.6,10.1],[16.6,10.4],[19.6,10.9],[23.5,11.8],[24.9,12.2],[26.7,13.0],[28.0,13.7],[29.2,14.5],[30.8,15.7],[31.9,16.7],[33.4,18.1],[34.6,19.6],[35.8,21.2],[36.6,22.5],[37.2,23.8],[37.8,25.2],[38.2,26.6],[38.7,28.6],[39.5,33.0],[39.9,36.5],[40.0,40.4],[39.9,57.4],[40.0,58.9],[40.2,60.4],[41.0,63.1]]},"2":{"hoehe":53,"rand":86,"bauch":95,"fuss":68,"ml":180,"ml_u":30,"wand":7.5,"wand_u":1.5,"unten":[[0.0,4.0],[14.8,4.0],[25.8,3.7],[27.0,0.0],[34.0,0.0]],"aussen":[[34.0,0.0],[33.0,1.8],[32.9,2.9],[33.2,3.5],[34.0,4.2],[35.9,5.3],[36.9,6.0],[39.5,8.8],[40.9,10.6],[41.8,11.9],[43.1,14.1],[44.7,17.9],[45.9,21.4],[46.5,24.3],[47.0,27.3],[47.3,31.3],[47.2,34.8],[46.9,39.0],[46.4,42.6],[45.7,45.6],[44.9,48.1],[43.4,51.7]],"innen":[[0.0,11.8],[5.6,11.9],[13.1,12.2],[18.0,12.7],[23.0,13.5],[26.8,14.5],[28.7,15.1],[30.6,15.8],[31.9,16.5],[33.2,17.2],[34.4,18.1],[35.5,19.0],[36.4,20.1],[36.9,21.0],[37.3,21.8],[38.0,23.7],[38.5,25.6],[38.9,28.1],[39.7,32.5],[40.0,34.5],[40.3,38.5],[40.3,41.9],[40.2,44.4],[39.6,48.9],[39.4,51.7]]},"3":{"hoehe":68,"rand":116,"fuss":49,"ml":320,"ml_u":30,"wand":8.0,"wand_u":1,"unten":[[0.0,2.0],[9.3,2.0],[15.8,1.9],[17.0,0.0],[24.6,0.0]],"aussen":[[24.6,0.0],[24.6,2.3],[25.3,3.1],[26.0,3.7],[27.8,4.6],[31.4,6.0],[32.9,6.9],[33.9,7.7],[35.8,10.9],[38.4,15.4],[40.2,19.1],[43.7,26.9],[46.8,32.9],[51.0,40.6],[56.0,49.2],[57.2,51.4],[58.2,53.7],[58.6,55.2],[59.2,57.5],[59.5,59.7],[59.4,62.3],[59.2,63.7],[58.7,66.0],[58.3,67.3]],"innen":[[0.0,12.2],[5.7,12.4],[9.7,12.7],[13.6,13.1],[17.1,13.8],[20.9,14.8],[24.2,16.1],[26.8,17.4],[28.0,18.2],[28.8,18.9],[30.0,20.3],[31.0,22.0],[35.2,31.1],[36.1,32.8],[37.7,35.4],[39.4,37.9],[42.9,42.7],[45.4,45.8],[50.5,52.0],[51.6,53.6],[52.7,55.3],[53.4,56.6],[54.2,58.5],[54.6,59.9],[55.0,61.3],[55.2,62.8],[55.3,64.3],[55.3,67.3]]},"4":{"hoehe":52,"rand":121,"fuss":35,"ml":260,"ml_u":20,"wand":7.5,"wand_u":1,"unten":[[0.0,5.6],[6.8,5.6],[11.2,5.2],[12.4,0.0],[17.5,0.0]],"aussen":[[17.5,0.0],[17.5,1.8],[18.3,2.4],[19.1,2.9],[26.0,5.3],[27.6,5.9],[33.5,10.6],[37.1,13.6],[40.0,16.5],[44.0,20.7],[47.6,24.8],[50.9,29.0],[54.2,33.6],[55.8,36.1],[57.6,39.6],[58.9,42.4],[59.5,44.9],[59.9,47.3],[60.2,51.5]],"innen":[[0.0,10.9],[4.7,10.7],[7.7,10.3],[9.1,10.0],[10.5,9.5],[11.8,8.8],[12.6,8.2],[14.0,6.8],[14.8,6.3],[15.2,6.1],[15.7,6.0],[16.1,6.1],[16.5,6.2],[17.1,6.8],[18.2,8.4],[19.2,9.6],[27.2,16.3],[30.2,18.9],[36.3,24.8],[43.2,31.4],[46.8,34.9],[49.2,37.4],[51.7,40.5],[53.7,43.4],[55.1,46.1],[57.4,51.5]]},"5":{"hoehe":52,"rand":120,"fuss":52,"ml":250,"ml_u":20,"wand":7.5,"wand_u":1,"unten":[[0.0,5.0],[11.8,5.0],[20.3,4.7],[21.5,0.0],[26.1,0.0]],"aussen":[[26.1,0.0],[26.1,1.8],[26.8,2.4],[27.3,2.8],[30.6,4.6],[31.8,5.2],[32.7,5.9],[35.8,8.3],[38.2,10.5],[40.0,12.2],[41.5,14.0],[43.2,16.4],[44.8,18.8],[50.3,28.1],[52.8,32.7],[54.9,36.9],[56.3,39.9],[57.4,42.8],[58.5,46.2],[59.8,51.1]],"innen":[[0.0,11.8],[6.6,11.9],[10.6,12.1],[14.1,12.3],[19.5,13.0],[23.5,13.7],[27.3,14.7],[28.8,15.2],[30.6,15.9],[31.9,16.6],[32.7,17.1],[33.8,18.0],[34.5,18.7],[35.4,19.9],[40.5,27.8],[46.9,36.1],[49.6,39.8],[52.3,44.0],[56.5,51.1]]},"6":{"hoehe":104,"rand":91,"fuss":57,"ml":330,"ml_u":20,"wand":6.5,"wand_u":1,"unten":[[0.0,1.5],[11.5,1.5],[19.7,1.4],[20.9,0.0],[28.4,0.0]],"aussen":[[28.4,0.0],[28.4,3.5],[29.3,4.8],[30.1,5.7],[32.9,13.9],[34.9,20.9],[36.9,27.9],[37.9,32.7],[39.0,38.8],[39.4,41.0],[39.8,44.5],[40.0,49.3],[40.1,57.6],[39.9,66.7],[39.9,70.2],[41.1,83.3],[41.6,86.8],[42.0,89.0],[42.8,92.4],[44.5,98.5],[45.0,100.7],[45.2,102.0],[45.3,103.2]],"innen":[[0.0,10.1],[5.7,10.3],[10.7,10.7],[14.1,11.3],[17.0,12.0],[18.4,12.5],[20.2,13.2],[21.6,13.9],[22.8,14.7],[23.9,15.7],[24.5,16.4],[25.4,17.6],[25.8,18.4],[26.5,20.2],[27.1,22.1],[29.3,29.8],[30.5,35.2],[31.3,39.6],[31.8,43.6],[32.6,51.5],[33.9,68.5],[34.5,72.5],[36.4,82.8],[37.3,86.7],[38.2,90.0],[39.4,93.3],[41.8,99.4],[43.0,103.2]]},"7":{"hoehe":81,"rand":160,"fuss":55,"ml":630,"ml_u":50,"wand":8.5,"wand_u":1,"unten":[[0.0,4.2],[11.9,4.2],[20.4,3.9],[21.6,0.0],[27.5,0.0]],"aussen":[[27.5,0.0],[27.4,1.7],[27.3,2.7],[26.4,4.4],[26.1,6.5],[26.1,7.2],[26.2,8.2],[26.8,9.2],[28.3,10.2],[32.4,11.9],[33.7,12.9],[37.5,16.4],[43.6,22.8],[46.0,25.5],[48.2,28.3],[56.2,38.5],[58.9,42.2],[63.0,48.4],[65.0,51.1],[66.7,53.1],[71.5,58.6],[72.8,60.3],[74.2,62.3],[75.2,64.0],[76.5,66.8],[77.2,68.5],[77.7,70.5],[78.1,72.2],[79.0,77.7],[79.3,79.7],[79.5,80.4]],"innen":[[0.0,16.0],[7.0,16.2],[12.0,16.4],[16.5,16.8],[20.4,17.4],[23.4,18.0],[25.7,18.8],[27.4,19.7],[29.3,21.2],[33.2,25.0],[36.6,28.7],[49.6,44.5],[53.9,50.1],[56.2,52.7],[59.0,55.6],[65.7,61.6],[67.4,63.4],[69.3,65.7],[71.0,68.1],[72.2,70.3],[73.2,72.6],[75.5,78.7],[76.3,80.4]]},"8":{"hoehe":76,"rand":146,"fuss":43,"ml":360,"ml_u":30,"wand":9.0,"wand_u":1,"unten":[[0.0,4.2],[8.9,4.2],[15.0,3.9],[16.2,0.0],[21.3,0.0]],"aussen":[[21.3,0.0],[21.1,1.6],[20.4,4.1],[25.2,6.7],[26.3,7.6],[27.1,8.6],[27.8,9.5],[30.5,13.6],[32.6,17.1],[34.0,19.7],[39.1,29.8],[41.3,34.0],[45.2,40.9],[47.8,45.1],[50.3,48.5],[52.5,51.1],[55.1,53.6],[61.7,59.6],[64.1,62.2],[65.5,63.8],[66.9,65.7],[68.6,68.2],[70.6,71.7],[71.7,74.2],[72.1,74.8]],"innen":[[0.0,14.7],[4.9,14.8],[8.4,14.9],[11.3,15.2],[13.3,15.6],[16.2,16.2],[18.1,16.8],[19.4,17.4],[20.2,17.9],[21.0,18.5],[21.7,19.2],[22.6,20.3],[23.6,22.0],[25.5,25.5],[30.4,35.3],[31.6,37.5],[32.9,39.7],[37.2,45.8],[40.3,49.7],[41.6,51.2],[43.0,52.6],[45.3,54.6],[47.7,56.4],[55.9,62.1],[58.6,64.2],[60.5,65.9],[62.4,67.6],[64.1,69.4],[68.8,74.8]]},"9":{"hoehe":60,"rand":106,"fuss":35,"ml":160,"ml_u":20,"wand":8.0,"wand_u":1,"unten":[[0.0,3.0],[7.2,3.0],[11.8,2.8],[13.0,0.0],[17.6,0.0]],"aussen":[[17.6,0.0],[17.3,0.8],[17.2,1.2],[16.7,2.0],[16.0,2.7],[15.9,3.2],[16.4,4.0],[17.1,4.7],[20.0,6.7],[22.1,8.0],[23.1,8.7],[23.8,9.5],[25.9,11.9],[30.5,18.2],[32.7,21.4],[36.2,27.4],[37.7,30.1],[39.2,33.4],[40.4,36.1],[42.5,42.1],[44.5,48.0],[45.7,50.8],[47.4,53.5],[48.9,55.5],[49.9,56.8],[51.9,58.5]],"innen":[[0.0,11.6],[3.2,11.6],[6.7,11.8],[9.2,12.1],[11.6,12.6],[13.5,13.1],[14.8,13.7],[16.0,14.4],[17.1,15.4],[18.4,16.8],[21.2,20.3],[23.0,22.7],[24.4,24.8],[27.9,30.3],[31.6,35.6],[32.7,37.3],[35.5,42.0],[39.5,49.0],[41.4,51.9],[43.0,53.8],[44.7,55.6],[46.6,57.2],[48.4,58.5]],"deckel":[[0.0,75.8],[7.6,76.6],[9.6,78.2],[11.8,78.3],[12.5,77.2],[12.2,76.2],[10.2,74.6],[9.9,73.0],[10.4,70.4],[11.4,69.2],[16.0,68.4],[20.6,67.4],[26.2,66.0],[31.0,64.6],[35.4,63.2],[39.0,61.9],[41.4,60.3],[42.8,58.6],[43.0,56.8],[42.4,56.0],[40.6,56.4],[39.7,57.2],[39.2,57.7],[37.5,58.8],[34.3,60.0],[30.0,61.3],[25.3,62.7],[19.8,64.1],[15.3,65.1],[10.8,65.9],[0.0,65.8]],"hoehe_deckel":78},"10":{"hoehe":103,"rand":84,"bauch":93,"fuss":44,"ml":310,"ml_u":30,"wand":6.0,"wand_u":1,"unten":[[0.0,3.0],[9.3,3.0],[15.8,2.8],[17.0,0.0],[22.1,0.0]],"aussen":[[22.1,0.0],[21.7,1.3],[21.8,2.1],[23.3,3.4],[23.3,5.6],[23.8,6.9],[24.7,8.2],[25.5,9.0],[26.9,10.3],[28.6,11.6],[34.2,15.1],[36.0,16.4],[38.4,18.5],[39.7,19.8],[40.4,20.7],[42.4,23.2],[43.7,25.4],[44.4,26.7],[45.4,28.9],[45.8,30.1],[46.0,31.4],[46.3,33.6],[46.4,34.9],[46.4,37.0],[46.2,40.5],[46.0,42.6],[45.6,46.1],[44.5,52.1],[43.0,57.7],[41.9,61.1],[40.8,63.7],[39.9,65.9],[36.6,72.8],[35.6,75.3],[35.1,77.5],[34.8,78.8],[34.5,82.2],[34.4,84.4],[34.5,86.5],[34.6,87.8],[35.0,90.0],[35.5,91.3],[36.1,92.6],[37.3,94.7],[39.4,98.2],[41.3,101.9]],"innen":[[0.0,11.5],[6.8,11.7],[10.2,11.9],[15.2,12.4],[17.7,12.8],[19.6,13.2],[21.5,13.8],[22.9,14.3],[24.2,15.0],[26.6,16.7],[31.4,20.4],[33.2,22.1],[35.2,24.3],[36.7,26.3],[37.8,27.9],[38.6,29.7],[38.9,30.6],[39.3,32.1],[39.6,33.5],[39.8,35.5],[39.8,37.5],[39.5,42.0],[39.1,45.5],[38.3,49.9],[37.3,54.8],[36.1,59.1],[34.9,62.4],[31.8,69.8],[30.6,73.0],[30.0,75.5],[29.7,77.4],[29.5,79.4],[29.4,81.9],[29.4,84.4],[29.6,86.9],[29.9,88.4],[30.2,89.8],[30.8,91.7],[31.6,93.5],[32.8,95.7],[36.7,101.9]]},"11":{"hoehe":51,"rand":143,"fuss":53,"ml":270,"ml_u":40,"wand":9.5,"wand_u":1.5,"unten":[[0.0,3.0],[11.0,3.0],[18.8,2.8],[20.0,0.0],[26.3,0.0]],"aussen":[[26.3,0.0],[26.3,5.1],[27.3,5.7],[29.6,6.4],[30.8,6.8],[33.1,8.5],[34.6,9.8],[37.4,12.5],[42.1,17.6],[46.1,21.6],[51.2,26.3],[57.5,31.8],[59.4,33.5],[61.0,35.2],[62.0,36.5],[65.4,41.0],[67.0,43.3],[69.0,46.7],[70.9,49.7]],"innen":[[0.0,8.2],[8.2,8.4],[11.2,8.7],[13.2,8.9],[16.1,9.5],[17.5,9.9],[18.9,10.4],[20.2,11.2],[22.2,12.6],[24.0,14.3],[25.3,15.7],[30.6,21.8],[32.3,23.6],[34.1,25.2],[36.5,27.0],[40.7,29.8],[44.1,31.9],[49.8,35.1],[52.6,37.1],[54.6,38.6],[58.8,42.1],[64.7,47.5],[67.2,49.7]]},"12":{"hoehe":97,"rand":108,"fuss":52,"ml":330,"ml_u":30,"wand":8.5,"wand_u":1,"unten":[[0.0,3.0],[10.4,3.0],[17.8,2.8],[19.0,0.0],[25.7,0.0]],"aussen":[[25.7,0.0],[25.4,2.0],[25.3,3.2],[25.9,5.2],[28.4,8.5],[29.2,9.7],[29.7,10.9],[30.0,12.1],[30.6,14.1],[34.0,21.8],[34.9,23.8],[35.6,25.9],[36.8,29.5],[40.5,42.4],[41.8,47.7],[42.7,52.1],[44.6,63.0],[45.7,68.3],[46.5,71.5],[47.8,76.0],[50.9,85.7],[53.7,95.6]],"innen":[[0.0,11.6],[5.0,11.7],[8.5,12.0],[11.4,12.4],[14.4,13.1],[16.7,13.9],[18.0,14.5],[18.8,15.0],[19.6,15.6],[20.2,16.3],[21.4,17.9],[22.5,20.0],[24.0,23.2],[25.2,25.9],[26.2,28.7],[27.6,33.0],[30.8,44.1],[33.8,53.1],[36.5,62.2],[37.8,66.5],[39.5,71.2],[41.1,75.4],[42.5,78.6],[50.6,95.6]]},"13":{"hoehe":88,"rand":84,"bauch":94,"fuss":36,"ml":300,"ml_u":30,"wand":7.5,"wand_u":1,"unten":[[0.0,3.0],[7.2,3.0],[11.8,2.8],[13.0,0.0],[18.2,0.0]],"aussen":[[18.2,0.0],[18.3,3.0],[19.8,4.1],[21.2,4.8],[29.1,7.8],[31.1,8.9],[34.5,11.1],[36.9,12.9],[38.0,14.0],[40.6,17.0],[41.9,18.8],[42.6,19.9],[44.0,22.9],[44.6,24.8],[45.3,27.0],[46.0,29.9],[46.4,31.8],[46.7,33.6],[47.0,36.6],[47.2,40.6],[47.1,42.5],[46.8,44.7],[46.1,47.7],[45.5,49.5],[44.7,51.7],[43.3,54.7],[40.8,59.5],[40.0,61.3],[39.5,63.5],[39.3,64.7],[39.3,66.5],[39.5,68.3],[41.4,81.3],[41.8,85.3],[41.9,87.3]],"innen":[[0.0,11.6],[8.7,11.8],[13.2,12.1],[17.2,12.6],[19.6,13.1],[22.1,13.6],[24.4,14.3],[25.8,14.9],[28.0,16.0],[29.6,17.2],[30.7,18.2],[31.7,19.2],[33.3,21.2],[34.1,22.4],[35.0,24.2],[35.6,25.5],[36.5,27.9],[37.2,30.3],[37.7,32.7],[38.1,35.2],[38.3,37.2],[38.4,39.6],[38.3,42.1],[38.0,45.1],[37.8,46.6],[37.3,48.5],[36.5,50.9],[34.4,56.5],[33.6,58.9],[33.2,61.3],[33.1,63.8],[33.4,66.7],[34.1,70.2],[35.1,74.0],[37.4,82.2],[38.7,87.3]]},"14":{"hoehe":89,"rand":135,"fuss":41,"ml":470,"ml_u":30,"wand":7.0,"wand_u":1,"unten":[[0.0,3.0],[8.2,3.0],[13.8,2.8],[15.0,0.0],[20.5,0.0]],"aussen":[[20.5,0.0],[20.3,3.0],[19.9,4.9],[21.1,6.0],[23.8,7.9],[25.1,9.0],[26.0,10.1],[31.5,18.0],[33.0,20.2],[35.1,23.9],[47.2,48.3],[49.4,52.4],[51.5,56.1],[52.9,58.4],[54.2,60.3],[55.8,62.1],[59.4,66.2],[61.2,68.5],[62.5,70.4],[64.3,73.3],[65.2,75.2],[66.5,78.2],[67.3,80.5],[67.8,82.3],[68.1,84.6],[68.1,86.5],[68.0,87.6],[67.7,88.4]],"innen":[[0.0,16.7],[4.8,16.7],[8.8,16.9],[13.2,17.4],[16.2,17.9],[18.6,18.5],[20.9,19.3],[22.6,20.2],[23.8,21.2],[24.4,21.9],[25.9,23.8],[27.4,26.4],[36.1,43.8],[37.5,46.5],[40.0,50.8],[44.9,58.4],[46.4,60.4],[48.3,62.6],[50.4,64.8],[54.1,68.2],[57.2,71.5],[59.0,73.8],[61.3,77.1],[63.0,80.1],[63.6,81.5],[64.3,83.3],[64.9,85.7],[65.1,88.4]]},"15":{"hoehe":100,"rand":84,"fuss":49,"ml":300,"ml_u":20,"wand":6.0,"wand_u":1,"unten":[[0.0,3.0],[10.4,3.0],[17.8,2.8],[19.0,0.0],[24.7,0.0]],"aussen":[[24.7,0.0],[25.0,3.4],[27.1,4.6],[29.0,5.4],[29.9,6.7],[31.1,8.8],[32.2,11.3],[32.9,13.4],[33.8,16.8],[36.5,28.1],[37.1,31.4],[38.0,37.3],[38.7,44.0],[39.9,64.1],[40.1,74.1],[40.3,78.7],[40.8,84.2],[42.0,93.4],[42.3,96.7],[42.2,99.1]],"innen":[[0.0,11.6],[5.4,11.8],[11.4,12.2],[13.4,12.5],[15.8,13.0],[17.8,13.5],[19.6,14.2],[21.5,14.9],[22.8,15.6],[24.5,16.6],[25.3,17.2],[26.3,18.2],[27.2,19.4],[27.7,20.2],[28.3,21.5],[29.1,23.9],[30.5,30.2],[31.3,34.1],[31.8,38.1],[32.3,42.5],[34.0,62.5],[35.0,77.9],[35.4,81.4],[35.9,84.9],[37.4,93.7],[37.7,95.7],[37.9,99.1]]},"16":{"hoehe":95,"rand":123,"fuss":46,"ml":650,"ml_u":50,"wand":6.0,"wand_u":1,"unten":[[0.0,1.2],[8.8,1.2],[14.7,1.1],[15.9,0.0],[23.2,0.0]],"aussen":[[23.2,0.0],[23.3,1.2],[23.4,2.0],[23.8,3.2],[30.8,4.4],[36.8,5.2],[38.9,6.3],[40.4,7.5],[44.6,11.9],[45.2,12.7],[46.7,15.1],[47.9,17.0],[49.6,20.2],[50.4,22.2],[52.0,26.6],[54.2,34.1],[55.8,40.4],[56.6,44.8],[57.2,49.9],[57.7,61.8],[58.1,67.0],[58.9,72.5],[60.8,82.0],[61.5,86.4],[61.7,88.4],[61.9,91.6],[61.8,92.8],[61.6,93.7]],"innen":[[0.0,12.3],[8.6,12.5],[15.0,12.8],[19.0,13.3],[22.0,13.7],[24.4,14.2],[27.4,14.8],[30.2,15.7],[32.6,16.4],[34.9,17.4],[37.2,18.5],[39.3,19.7],[40.9,20.9],[42.3,22.2],[43.2,23.4],[44.0,24.6],[44.6,25.9],[45.8,29.2],[47.5,35.0],[49.1,41.3],[50.0,45.7],[50.8,50.1],[52.1,61.0],[52.5,64.5],[53.1,68.0],[54.0,71.9],[54.6,74.3],[57.2,83.4],[57.9,86.3],[58.5,89.8],[58.7,91.7],[58.7,93.7]]},"17":{"hoehe":84,"rand":163,"fuss":52,"ml":650,"ml_u":50,"wand":9.0,"wand_u":1,"unten":[[0.0,4.1],[10.9,4.1],[18.6,3.8],[19.8,0.0],[26.2,0.0]],"aussen":[[26.2,0.0],[26.4,1.8],[26.6,2.8],[26.7,3.9],[26.7,4.5],[26.5,5.6],[26.7,6.7],[27.0,7.4],[27.9,8.4],[29.2,9.5],[33.8,12.3],[36.0,14.0],[39.2,16.8],[43.1,20.7],[47.5,25.6],[51.3,30.1],[56.5,36.8],[59.6,41.3],[62.6,46.2],[68.3,56.4],[72.2,63.0],[74.7,67.6],[78.7,75.3],[80.0,78.1],[81.0,80.9],[81.3,82.7]],"innen":[[0.0,18.3],[4.7,18.3],[11.7,18.6],[16.2,18.9],[20.6,19.5],[24.6,20.2],[27.4,20.9],[28.8,21.4],[29.7,21.9],[30.6,22.4],[31.8,23.2],[34.3,25.5],[39.0,30.7],[43.2,35.6],[47.3,40.7],[53.9,49.5],[60.0,58.1],[67.5,68.1],[74.4,77.9],[75.8,80.0],[77.3,82.7]]},"18":{"hoehe":81,"rand":70,"bauch":100,"fuss":47,"ml":330,"ml_u":30,"wand":6.5,"wand_u":1,"unten":[[0.0,1.8],[10.0,1.8],[17.0,1.7],[18.2,0.0],[23.5,0.0]],"aussen":[[23.5,0.0],[23.6,2.7],[25.0,3.7],[26.3,4.4],[32.9,7.1],[34.8,8.1],[36.4,9.2],[37.8,10.2],[38.4,10.8],[40.8,13.6],[42.5,15.6],[43.7,17.3],[44.7,19.0],[45.8,21.0],[47.0,23.7],[47.6,25.4],[48.8,29.1],[49.2,30.8],[49.7,33.5],[50.0,36.3],[50.0,39.0],[50.0,42.0],[49.8,44.7],[49.2,49.1],[48.5,51.9],[47.5,55.6],[46.9,57.3],[45.9,60.0],[43.7,64.7],[42.8,66.4],[41.2,69.1],[38.1,73.9],[36.5,76.6],[35.7,78.3],[35.1,80.0]],"innen":[[0.0,10.4],[3.7,10.4],[11.2,10.7],[16.6,11.1],[20.1,11.6],[22.6,12.0],[25.5,12.6],[27.9,13.3],[29.8,14.0],[31.5,14.9],[32.7,15.7],[33.8,16.6],[35.5,18.5],[37.0,20.5],[38.2,22.6],[38.9,23.9],[39.9,26.2],[40.9,29.1],[41.7,31.9],[42.2,34.9],[42.5,38.4],[42.8,42.9],[42.7,46.3],[42.4,49.3],[42.1,51.8],[41.5,54.7],[40.2,59.0],[39.4,61.4],[38.3,64.2],[36.6,67.8],[34.2,72.8],[33.5,74.6],[33.0,76.0],[32.6,77.5],[32.2,80.0]]}},"monate":[{"id":"2026-11","name":"November","jahr":2026,"rohbrand":"2026-12-08","text":"Werk 12 entstand am 2. Dezember und gehört noch zu diesem Brand."},{"id":"2026-12","name":"Dezember","jahr":2026,"rohbrand":null,"text":"Der Ton ist nach Farbe und Schamotte zugeordnet, der Zettel dazu fehlt noch.","vergleich":"Nach dem Modell sind die Wände im Dezember im Mittel rund 1 mm dünner als im November (7 statt 8 mm)."}],"referenzen":[{"id":"landesmuseum","titel":"Landesmuseum Zürich","text":"Nach Alter geordnet. Vier Gefässe sind nur vom Bildschirm in der Ausstellung fotografiert, sie sind hier als Umriss gezeichnet.","stuecke":[{"id":"becher-kleiner-hafner","titel":"Becher","ort":"Zürich, Kleiner Hafner","alter":"um 4200 v. Chr.","text":"In dieser Art sonst nur aus Süddeutschland bekannt.","zeichnung":true},{"id":"gefaess-meilen","titel":"Gefäss","ort":"Meilen, Feldmeilen-Vorderfeld","alter":"um 3600 v. Chr.","text":"Hoch und mit flachem Boden, verbreitet im östlichen Mittelland und in Süddeutschland."},{"id":"becher-utoquai","titel":"Becher","ort":"Zürich, Utoquai","alter":"um 2500 v. Chr.","text":"Mit Abdrücken von Schnüren verziert, daher der Name Schnurkeramik."},{"id":"glockenbecher-sion","titel":"Glockenbecher","ort":"Sion, Petit-Chasseur","alter":"um 2500 v. Chr.","text":"Die Glockenform war damals in ganz Europa verbreitet. Kopie."},{"id":"becher-giubiasco","titel":"Becher","ort":"Giubiasco","alter":"1. Jh. n. Chr."},{"id":"tasse-winkel","titel":"Tasse","ort":"Winkel, Gutshof bei Seeb","alter":"70–120 n. Chr.","text":"Terra sigillata.","zeichnung":true},{"id":"schale-ascona","titel":"Trinkschale","ort":"Ascona, San Materno","alter":"1.–2. Jh. n. Chr."},{"id":"becher-ohne-angabe","titel":"Becher mit Bändern","ort":"ohne Beschriftung fotografiert"},{"id":"tasse-ohne-angabe","titel":"Kleiner Becher","ort":"ohne Beschriftung fotografiert","zeichnung":true},{"id":"schale-ohne-angabe","titel":"Schale mit Ösen","ort":"ohne Beschriftung fotografiert","zeichnung":true}]},{"id":"lo","titel":"Formen von Lo Senhao","text":"Die aufgeschnittenen Stücke zeigen den Verlauf der Wand: dünn am Rand, dick am Fuss.","stuecke":[{"id":"lo-becher-aufgeschnitten","titel":"Becher, aufgeschnitten"},{"id":"lo-becher-hoch-aufgeschnitten","titel":"Hoher Becher, aufgeschnitten"},{"id":"lo-schale-geschlossen","titel":"Geschlossene Schale"},{"id":"lo-schale-ausgestellt","titel":"Ausgestellte Schale"},{"id":"lo-schale-ausgestellt-aufgeschnitten","titel":"Ausgestellte Schale, aufgeschnitten"},{"id":"lo-schale-lippe","titel":"Schale mit Lippe"},{"id":"lo-schale-lippe-aufgeschnitten","titel":"Schale mit Lippe, aufgeschnitten"},{"id":"lo-schale-konisch","titel":"Konische Schale"},{"id":"lo-schale-konisch-2","titel":"Konische Schale"},{"id":"lo-topf","titel":"Bauchiger Topf"},{"id":"lo-kugel-1","titel":"Kugelform beim Weiten"},{"id":"lo-kugel-2","titel":"Kugelform"},{"id":"lo-fussring","titel":"Abgedrehter Fussring"}]}],"texte":{"titel":"Meine Werke","untertitel":"Gedreht seit November 2026, in der Reihenfolge der Entstehung","beschreibung":"Gedrehte Schalen, Becher und Gefässe in der Reihenfolge ihrer Entstehung, mit Fotos, Gewicht, Querschnitt und Ton","stand":"28.12.2026","messung":["**Form.** Die Umrisse aus allen Fotos eines Werks sind zusammen in einen Drehkörper eingepasst. Den Massstab geben die Platte unter dem Werk (200 mm, bei den Werken 1, 4, 5 und 6 rund 150 mm) und die Waage.","**Innen.** Randstärke und Bodenhöhe stammen aus den Fotos, soweit man sie sieht. Die Wandstärke ist so gewählt, dass das Gewicht stimmt, mit angenommenen 1,9 g/cm³ für trockenen Ton.","**Genauigkeit.** Höhe und Durchmesser rund ±2 %, Volumen ±10 %, Wand ±1 mm. Der Saum innen im Querschnitt zeigt die Unsicherheit der Wand. Zur Kontrolle dient das Foto nach dem Rohbrand: Dort passen die berechneten Grössen auf rund 3 % genau.","**Zustand.** Alle Masse gelten trocken, vor dem Rohbrand. Das Datum ist das des ersten Fotos."]},"tone":{"R2505":{"name":"R 2505","firma":"Sibelco","zettel":"brown clay","farbe":"hellrot, über 1200 °C dunkelrot","schamotte":"25 %, 0–0,5 mm","brand":"1000–1250 °C","trocken":"6,0 %","brennen":"1 % (1000 °C), 4,5 % (1100 °C), 7,3 % (1200 °C)","quelle":["shop.keramik.at","https://shop.keramik.at/c/58/a/13745/bis-1250%C2%B0C/Aufbaumasse-R-2505-rot.html"],"hex":"#c9733f","brennen_kurz":"7,3 % (1200 °C)"},"WM":{"name":"WM","firma":"Sibelco","zettel":"grey clay","farbe":"hellcreme bis hellgrau","schamotte":"keine","brand":"1000–1300 °C","trocken":"5,8 %","brennen":"1 % (1000 °C), 5,5 % (1200 °C), 6,4 % (1250 °C)","quelle":["shop.keramik.at","https://shop.keramik.at/en/c/ola1-28/a/ola1-18755/Pottery-clay/Sibelco-Clay-stoneware-WM-white-without-chamotte.html"],"hex":"#eadfc3","brennen_kurz":"6,4 % (1250 °C)"},"NTN":{"name":"GRES NT-N","firma":"Vicente Díez","zettel":"brown red clay","farbe":"schwarz","schamotte":"40 %, 0–0,2 mm","brand":"1260–1280 °C, Rohbrand 980 °C","trocken":"4 %","brennen":"10 % (1280 °C)","quelle":["Datenblatt","https://artbendix.net/wp-content/uploads/2023/05/ficha-tecnica-gres-nt-negro.pdf"],"hex":"#86705f","brennen_kurz":"10 % (1280 °C)"},"MARTE":{"name":"Marte","firma":"Sio-2, Cerámica Collet","zettel":null,"farbe":"rot","schamotte":"40 %, 0–0,5 mm","brand":"1100–1260 °C, Rohbrand 1000 °C","trocken":"6,6 %","brennen":"3,8 % (1260 °C)","quelle":["Packung",null],"hex":"#a4553a","brennen_kurz":"3,8 % (1260 °C)"}},"werke":[{"nr":1,"monat":"2026-11","datum":"2026-11-07","name":"Becher mit Lippe","ton":"R2505","gewicht":262,"text":"Rand zu einer feinen Lippe ausgezogen, Fuss zweistufig abgedreht."},{"nr":2,"monat":"2026-11","datum":null,"name":"Runder Becher","ton":"R2505","gewicht":245,"text":"Rillen unter dem Rand. Das Datum ist offen, gewogen am 27.11.2026."},{"nr":3,"monat":"2026-11","datum":"2026-11-09","name":"Schale mit Schulter","ton":"R2505","gewicht":321,"text":"Die Schulter sitzt knapp unter dem Rand. Fuss nur flach ausgedreht."},{"nr":4,"monat":"2026-11","datum":"2026-11-13","name":"Schale mit Knopf","ton":"R2505","gewicht":218,"text":"Knopf in der Mitte, rund 28 mm breit und 5 mm hoch. Er kam erst beim Abdrehen dazu: Am 13.11. war der Boden innen noch glatt."},{"nr":5,"monat":"2026-11","datum":"2026-11-13","name":"Runde Schale","ton":"R2505","gewicht":248,"text":"Gleich gross wie Werk 4 und vom selben Tag."},{"nr":6,"monat":"2026-11","datum":"2026-11-14","name":"Hoher Becher","ton":"R2505","gewicht":309,"text":"Geschweifte Wand, der Rand zieht nach aussen."},{"nr":7,"monat":"2026-11","datum":"2026-11-23","name":"Grosse Schale","ton":"WM","gewicht":471,"text":"Kurzer steiler Rand über einer weiten Kegelform, kräftiger Fussring."},{"nr":8,"monat":"2026-11","datum":"2026-11-23","name":"Ausgestellte Schale","ton":"WM","gewicht":359,"text":"Drehrillen innen deutlich sichtbar, schmaler Fuss."},{"nr":9,"monat":"2026-11","datum":"2026-11-29","name":"Deckelschale","ton":"NTN","gewicht":228,"text":"Erstes Werk mit Deckel. Gewicht mit Deckel, Volumen bis zum Rand der Schale."},{"nr":10,"monat":"2026-11","datum":"2026-11-30","name":"Krug","ton":"NTN","gewicht":null,"text":"Erster Ausguss. Vom Rand läuft ein Riss in den Hals. Nicht gewogen, darum ist die Wandstärke angenommen. Der Querschnitt zeigt den Körper ohne Ausguss."},{"nr":11,"monat":"2026-11","datum":"2026-11-30","name":"Flache Schale","ton":"NTN","gewicht":299,"text":"Rand leicht verzogen. Der Fuss ist auf keinem Foto zu sehen, darum sind Höhe (±4 mm) und Querschnitt unsicherer."},{"nr":12,"monat":"2026-11","datum":"2026-12-02","name":"Konischer Becher","ton":"NTN","gewicht":354,"text":"Fast gerade Wand, der Fuss ist unten leicht ausgestellt."},{"nr":13,"monat":"2026-12","datum":"2026-12-15","name":"Becher mit Kragen","ton":"WM","gewicht":320,"text":"Bauchiger Körper mit hohem Kragen.","ton_vermutet":true},{"nr":14,"monat":"2026-12","datum":"2026-12-15","name":"Konische Schale","ton":"WM","gewicht":343,"text":"Der Rand trägt aussen ein breites, gerundetes Band.","ton_vermutet":true},{"nr":15,"monat":"2026-12","datum":"2026-12-15","name":"Gerader Becher","ton":"WM","gewicht":278,"text":"Fast senkrechte Wand.","ton_vermutet":true},{"nr":16,"monat":"2026-12","datum":"2026-12-21","name":"Tiefe Schale","ton":"MARTE","gewicht":419,"text":"Oben leicht eingezogen, runde Basis auf kleinem, flachem Fuss.","ton_vermutet":true},{"nr":17,"monat":"2026-12","datum":"2026-12-21","name":"Weite Schale","ton":"MARTE","gewicht":536,"text":"Offene Form auf hohem Fussring.","ton_vermutet":true},{"nr":18,"monat":"2026-12","datum":"2026-12-23","name":"Kugelgefäss","ton":"MARTE","gewicht":299,"text":"Enge Öffnung: 70 mm bei 100 mm Bauch.","ton_vermutet":true}]};
+const BILDER={"uebersicht":{"2026-11":{"pfad":"uebersicht/2026-11.jpg","b":2200,"h":1359,"felder":{"1":[9.56,40.58,16.3,24.11],"2":[2.33,63.49,17.95,26.93],"3":[13.02,22.17,17.13,22.52],"4":[31.13,28.27,17.06,20.14],"5":[33.21,13.64,14.74,15.87],"6":[18.38,3.87,12.35,22.27],"7":[71.51,28.97,24.85,29.71],"8":[69.76,11.61,19.18,19.49],"9":[53.37,44.05,16.39,20.39],"10":[54.2,9.38,12.78,16.77],"11":[49.51,64.43,25.12,33.18],"12":[54.87,22.17,15.29,23.16]}}},"werke":{"1":{"start":0,"klein":{"pfad":"001/klein.jpg","b":640,"h":640},"bilder":[{"ansicht":"schraeg","pfad":"001/schraeg.jpg","b":1900,"h":1900},{"ansicht":"seite","pfad":"001/seite.jpg","b":1900,"h":1425},{"ansicht":"fuss","pfad":"001/fuss.jpg","b":1900,"h":1900},{"ansicht":"waage","pfad":"001/waage.jpg","b":1627,"h":1900},{"ansicht":"rohbrand","pfad":"001/rohbrand.jpg","b":639,"h":639}]},"2":{"start":0,"klein":{"pfad":"002/klein.jpg","b":640,"h":640},"bilder":[{"ansicht":"waage","pfad":"002/waage.jpg","b":1679,"h":1900},{"ansicht":"rohbrand","pfad":"002/rohbrand.jpg","b":704,"h":704}]},"3":{"start":0,"klein":{"pfad":"003/klein.jpg","b":640,"h":640},"bilder":[{"ansicht":"schraeg","pfad":"003/schraeg.jpg","b":1900,"h":1425},{"ansicht":"seite","pfad":"003/seite.jpg","b":1900,"h":1425},{"ansicht":"fuss","pfad":"003/fuss.jpg","b":1900,"h":1900},{"ansicht":"waage","pfad":"003/waage.jpg","b":1618,"h":1900},{"ansicht":"rohbrand","pfad":"003/rohbrand.jpg","b":754,"h":566}]},"4":{"start":0,"klein":{"pfad":"004/klein.jpg","b":640,"h":640},"bilder":[{"ansicht":"schraeg","pfad":"004/schraeg.jpg","b":1900,"h":1900},{"ansicht":"seite","pfad":"004/seite.jpg","b":1900,"h":1425},{"ansicht":"fuss","pfad":"004/fuss.jpg","b":1900,"h":1900},{"ansicht":"waage","pfad":"004/waage.jpg","b":1750,"h":1900},{"ansicht":"rohbrand","pfad":"004/rohbrand.jpg","b":690,"h":517},{"ansicht":"gedreht","pfad":"004/gedreht.jpg","b":1900,"h":1425},{"ansicht":"gedreht_oben","pfad":"004/gedreht_oben.jpg","b":1900,"h":1425}]},"5":{"start":0,"klein":{"pfad":"005/klein.jpg","b":640,"h":640},"bilder":[{"ansicht":"seite","pfad":"005/seite.jpg","b":1900,"h":1425},{"ansicht":"fuss","pfad":"005/fuss.jpg","b":1900,"h":1900},{"ansicht":"waage","pfad":"005/waage.jpg","b":1682,"h":1900},{"ansicht":"rohbrand","pfad":"005/rohbrand.jpg","b":577,"h":433},{"ansicht":"gedreht","pfad":"005/gedreht.jpg","b":1900,"h":1425},{"ansicht":"gedreht_oben","pfad":"005/gedreht_oben.jpg","b":1900,"h":1425}]},"6":{"start":0,"klein":{"pfad":"006/klein.jpg","b":640,"h":640},"bilder":[{"ansicht":"seite","pfad":"006/seite.jpg","b":1425,"h":1900},{"ansicht":"fuss","pfad":"006/fuss.jpg","b":1426,"h":1900},{"ansicht":"waage","pfad":"006/waage.jpg","b":1499,"h":1900},{"ansicht":"rohbrand","pfad":"006/rohbrand.jpg","b":538,"h":539}]},"7":{"start":0,"klein":{"pfad":"007/klein.jpg","b":640,"h":640},"bilder":[{"ansicht":"schraeg","pfad":"007/schraeg.jpg","b":1900,"h":1425},{"ansicht":"seite","pfad":"007/seite.jpg","b":1900,"h":1426},{"ansicht":"fuss","pfad":"007/fuss.jpg","b":1900,"h":1900},{"ansicht":"waage","pfad":"007/waage.jpg","b":1605,"h":1900},{"ansicht":"rohbrand","pfad":"007/rohbrand.jpg","b":1016,"h":762}]},"8":{"start":0,"klein":{"pfad":"008/klein.jpg","b":640,"h":640},"bilder":[{"ansicht":"schraeg","pfad":"008/schraeg.jpg","b":1900,"h":1425},{"ansicht":"seite","pfad":"008/seite.jpg","b":1900,"h":1425},{"ansicht":"fuss","pfad":"008/fuss.jpg","b":1900,"h":1900},{"ansicht":"waage","pfad":"008/waage.jpg","b":1516,"h":1900},{"ansicht":"rohbrand","pfad":"008/rohbrand.jpg","b":751,"h":564}]},"9":{"start":0,"klein":{"pfad":"009/klein.jpg","b":640,"h":640},"bilder":[{"ansicht":"schraeg","pfad":"009/schraeg.jpg","b":1899,"h":1900},{"ansicht":"seite","pfad":"009/seite.jpg","b":1900,"h":1426},{"ansicht":"waage","pfad":"009/waage.jpg","b":1867,"h":1900},{"ansicht":"rohbrand","pfad":"009/rohbrand.jpg","b":691,"h":518}]},"10":{"start":0,"klein":{"pfad":"010/klein.jpg","b":640,"h":640},"bilder":[{"ansicht":"schraeg","pfad":"010/schraeg.jpg","b":1900,"h":1900},{"ansicht":"seite","pfad":"010/seite.jpg","b":1900,"h":1900},{"ansicht":"rohbrand","pfad":"010/rohbrand.jpg","b":563,"h":422}]},"11":{"start":0,"klein":{"pfad":"011/klein.jpg","b":640,"h":640},"bilder":[{"ansicht":"waage","pfad":"011/waage.jpg","b":1800,"h":1900},{"ansicht":"rohbrand","pfad":"011/rohbrand.jpg","b":1111,"h":834}]},"12":{"start":0,"klein":{"pfad":"012/klein.jpg","b":640,"h":640},"bilder":[{"ansicht":"schraeg","pfad":"012/schraeg.jpg","b":1900,"h":1900},{"ansicht":"seite","pfad":"012/seite.jpg","b":1900,"h":1899},{"ansicht":"waage","pfad":"012/waage.jpg","b":1691,"h":1900},{"ansicht":"rohbrand","pfad":"012/rohbrand.jpg","b":600,"h":600}]},"13":{"start":0,"klein":{"pfad":"013/klein.jpg","b":640,"h":640},"bilder":[{"ansicht":"seite","pfad":"013/seite.jpg","b":1668,"h":1667},{"ansicht":"waage","pfad":"013/waage.jpg","b":1788,"h":1900}]},"14":{"start":0,"klein":{"pfad":"014/klein.jpg","b":640,"h":640},"bilder":[{"ansicht":"seite","pfad":"014/seite.jpg","b":1900,"h":1425},{"ansicht":"waage","pfad":"014/waage.jpg","b":1568,"h":1900}]},"15":{"start":0,"klein":{"pfad":"015/klein.jpg","b":640,"h":640},"bilder":[{"ansicht":"seite","pfad":"015/seite.jpg","b":1426,"h":1900},{"ansicht":"waage","pfad":"015/waage.jpg","b":1494,"h":1900}]},"16":{"start":0,"klein":{"pfad":"016/klein.jpg","b":640,"h":640},"bilder":[{"ansicht":"schraeg","pfad":"016/schraeg.jpg","b":1900,"h":1899},{"ansicht":"seite","pfad":"016/seite.jpg","b":1900,"h":1424},{"ansicht":"fuss","pfad":"016/fuss.jpg","b":1900,"h":1900},{"ansicht":"waage","pfad":"016/waage.jpg","b":1421,"h":1900}]},"17":{"start":0,"klein":{"pfad":"017/klein.jpg","b":640,"h":640},"bilder":[{"ansicht":"schraeg","pfad":"017/schraeg.jpg","b":1900,"h":1425},{"ansicht":"seite","pfad":"017/seite.jpg","b":1900,"h":1424},{"ansicht":"fuss","pfad":"017/fuss.jpg","b":1900,"h":1900},{"ansicht":"waage","pfad":"017/waage.jpg","b":1486,"h":1900}]},"18":{"start":0,"klein":{"pfad":"018/klein.jpg","b":640,"h":640},"bilder":[{"ansicht":"schraeg","pfad":"018/schraeg.jpg","b":1748,"h":1748},{"ansicht":"seite","pfad":"018/seite.jpg","b":1884,"h":1883},{"ansicht":"fuss","pfad":"018/fuss.jpg","b":1900,"h":1900},{"ansicht":"waage","pfad":"018/waage.jpg","b":1706,"h":1900}]}},"tone":{"NTN":{"pfad":"tone/NTN.jpg","b":228,"h":420},"R2505":{"pfad":"tone/R2505.jpg","b":292,"h":420},"MARTE":{"pfad":"tone/MARTE.jpg","b":237,"h":420}},"referenzen":{"gefaess-meilen":{"pfad":"referenzen/gefaess-meilen.jpg","b":520,"h":668},"becher-utoquai":{"pfad":"referenzen/becher-utoquai.jpg","b":468,"h":514},"glockenbecher-sion":{"pfad":"referenzen/glockenbecher-sion.jpg","b":620,"h":822},"becher-giubiasco":{"pfad":"referenzen/becher-giubiasco.jpg","b":552,"h":558},"schale-ascona":{"pfad":"referenzen/schale-ascona.jpg","b":640,"h":370},"becher-ohne-angabe":{"pfad":"referenzen/becher-ohne-angabe.jpg","b":570,"h":564},"lo-becher-aufgeschnitten":{"pfad":"referenzen/lo-becher-aufgeschnitten.jpg","b":470,"h":390},"lo-becher-hoch-aufgeschnitten":{"pfad":"referenzen/lo-becher-hoch-aufgeschnitten.jpg","b":350,"h":360},"lo-schale-geschlossen":{"pfad":"referenzen/lo-schale-geschlossen.jpg","b":350,"h":308},"lo-schale-ausgestellt":{"pfad":"referenzen/lo-schale-ausgestellt.jpg","b":378,"h":258},"lo-schale-ausgestellt-aufgeschnitten":{"pfad":"referenzen/lo-schale-ausgestellt-aufgeschnitten.jpg","b":374,"h":243},"lo-schale-lippe":{"pfad":"referenzen/lo-schale-lippe.jpg","b":420,"h":289},"lo-schale-lippe-aufgeschnitten":{"pfad":"referenzen/lo-schale-lippe-aufgeschnitten.jpg","b":436,"h":304},"lo-schale-konisch":{"pfad":"referenzen/lo-schale-konisch.jpg","b":476,"h":320},"lo-schale-konisch-2":{"pfad":"referenzen/lo-schale-konisch-2.jpg","b":520,"h":414},"lo-topf":{"pfad":"referenzen/lo-topf.jpg","b":650,"h":732},"lo-kugel-1":{"pfad":"referenzen/lo-kugel-1.jpg","b":650,"h":749},"lo-kugel-2":{"pfad":"referenzen/lo-kugel-2.jpg","b":420,"h":460},"lo-fussring":{"pfad":"referenzen/lo-fussring.jpg","b":656,"h":434},"becher-kleiner-hafner":{"pfad":"referenzen/becher-kleiner-hafner.svg","b":803,"h":757},"tasse-winkel":{"pfad":"referenzen/tasse-winkel.svg","b":925,"h":694},"tasse-ohne-angabe":{"pfad":"referenzen/tasse-ohne-angabe.svg","b":741,"h":635},"schale-ohne-angabe":{"pfad":"referenzen/schale-ohne-angabe.svg","b":1243,"h":555}},"glasuren":{}};
+/* ==================================================================================================================
+   Seiten, Navigation und Grossansicht der Werke. DATEN (alles aus daten/) und BILDER (Masse der Bilder) setzt bauen.py davor.
+   Eine neue Seite braucht einen Eintrag in SEITEN, neue Inhalte nur Daten.
+   ================================================================================================================== */
+const $ = id => document.getElementById(id);
+const { werke, monate, tone, modelle, referenzen, glasuren, texte } = DATEN;
+const WERK = Object.fromEntries(werke.map(w => [w.nr, w])), MONAT = Object.fromEntries(monate.map(m => [m.id, m]));
+const esc = t => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const tag = d => d ? `${d.slice(8)}.${d.slice(5, 7)}.${d.slice(0, 4)}` : 'ohne Datum';
+const zahl = z => String(z).replace('.', ',');
+const vonMonat = id => werke.filter(w => w.monat === id);
+const anzahl = n => `${n}\u00a0${n === 1 ? 'Werk' : 'Werke'}`;
+/** Text aus den Daten: **fett**, «Werk 4» wird zum Verweis, Zahl und Einheit bleiben zusammen */
+const text = t => esc(t).replace(/(\d) (°C|%|g\b|mm\b|ml\b)/g, '$1\u00a0$2').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
+  .replace(/Werk (\d+)/g, (m, n) => WERK[n] ? `<a href="#werk-${n}">Werk\u00a0${n}</a>` : m);
+
+// ------------------------------------------------ Querschnitt ------------------------------------------------
+/** Umriss des Schnitts in mm, Nullpunkt in der Mitte der Standfläche. Die Daten enthalten nur die rechte Hälfte. */
+const rechts = p => `${p[0]} ${-p[1]}`, links = p => `${-p[0]} ${-p[1]}`, zug = (l, f) => l.map(f).join('L');
+function umriss(m) {
+  const r = m.unten.concat(m.aussen), i = m.innen, a = r[r.length - 1], b = i[i.length - 1], kappe = z => `A${((a[0] - b[0]) / 2).toFixed(2)} 1 0 0 0 ${z}`;
+  return `M${zug(r, rechts)}${kappe(rechts(b))}L${zug([...i].reverse(), rechts)}L${zug(i, links)}${kappe(links(a))}L${zug([...r].reverse(), links)}Z`;
+}
+const koerper = m => `<path class="ton" d="${umriss(m)}"/>${m.deckel ? `<path class="ton deckel" d="M${zug(m.deckel, rechts)}L${zug([...m.deckel].reverse(), links)}Z"/>` : ''}`;
+const breite = m => Math.max(m.bauch || 0, m.rand), hoehe = m => m.hoehe_deckel || m.hoehe;
+const farbe = w => `--ton:${tone[w.ton].hex}`;
+/** Kleiner Schnitt ohne Masse, mm: Bildpunkte je Millimeter */
+function schnittKlein(w, mm) {
+  const m = modelle[w.nr]; if (!m) return ''; const b = breite(m) + 1.5, h = hoehe(m) + 1;
+  return `<svg class="schnitt" style="${farbe(w)}" width="${Math.round(b * mm)}" height="${Math.round(h * mm)}" viewBox="${-b / 2} ${-h} ${b} ${h}" aria-hidden="true">${koerper(m)}</svg>`;
+}
+/** Schnitt mit Massen. Immer 208 mm breit, so bleibt der Massstab beim Blättern gleich. */
+function schnittGross(w) {
+  const m = modelle[w.nr]; if (!m) return ''; const h = hoehe(m), r = m.rand / 2, f = m.fuss / 2, x = breite(m) / 2 + 7, wand = `M${zug([...m.innen].reverse(), links)}L${zug(m.innen, rechts)}`;
+  const quer = (a, y, t, ty) => `<path class="mass" d="M${-a} ${y - 2}v4M${-a} ${y}H${a}M${a} ${y - 2}v4"/><text x="0" y="${ty}">${t}</text>`;
+  const hoch = (px, z, t, s) => `<path class="mass" d="M${px - 2} 0h4M${px} 0V${-z}M${px - 2} ${-z}h4"/><text x="${px + s * 4}" y="${-z / 2 + 2.4}" style="text-anchor:${s > 0 ? 'start' : 'end'}">${t}</text>`;
+  return `<svg class="schnitt" style="${farbe(w)}" viewBox="-90 ${-h - 16} 208 ${h + 31}" role="img" aria-label="Querschnitt, Höhe ${m.hoehe} mm, Durchmesser am Rand ${m.rand} mm, am Fuss ${m.fuss} mm">
+    <path class="tisch" d="M-90 0H118"/><path class="saum" stroke-width="${2 * m.wand_u}" d="${wand}"/>${koerper(m)}<clipPath id="koerper"><path d="${umriss(m)}"/></clipPath><path class="saum innen" clip-path="url(#koerper)" stroke-width="${2 * m.wand_u}" d="${wand}"/>
+    ${quer(r, -h - 5, `Ø ${m.rand}`, -h - 8.5)}${quer(f, 5, `Ø ${m.fuss}`, 14)}${hoch(x, m.hoehe, `${m.hoehe} mm`, 1)}${m.hoehe_deckel ? hoch(-x, m.hoehe_deckel, m.hoehe_deckel, -1) : ''}${m.bauch ? `<text x="0" y="${(-m.hoehe * .5).toFixed(1)}">Bauch Ø ${m.bauch}</text>` : ''}</svg>`;
+}
+
+// ------------------------------------------------ Bausteine ------------------------------------------------
+const bildVon = (w, a) => BILDER.werke[w.nr].bilder.find(b => b.ansicht === a);
+const knopf = (art, id, b, name, schild, klasse) => `<button type="button" class="bild${klasse || ''}" data-art="${art}" data-id="${id}" aria-label="${esc(name)}: gross zeigen"><img src="bilder/${b.pfad}" width="${b.b}" height="${b.h}" alt="" loading="lazy" decoding="async">${schild ? `<span class="schild">${schild}</span>` : ''}</button>`;
+const tonName = w => `${w.ton_vermutet ? 'vermutlich ' : ''}${tone[w.ton].name}`;
+function werkKarte(w) {
+  const m = modelle[w.nr], werte = [w.gewicht ? `${w.gewicht}\u00a0g` : 'nicht gewogen', m && `ca.\u00a0${m.ml}\u00a0ml`].filter(Boolean).join(', ');
+  return `<figure class="werk">${knopf('werk', w.nr, BILDER.werke[w.nr].klein, `${w.nr}, ${w.name}`, w.nr)}<figcaption><div class="angaben"><p class="name">${esc(w.name)}</p><p>${tag(w.datum)}</p><p>${werte}</p><p>${esc(tonName(w))}</p></div>${schnittKlein(w, .78)}</figcaption></figure>`;
+}
+const stueck = (art, id, b, kopf, zeilen) => `<figure class="stueck" style="--a:${(b.b / b.h).toFixed(3)}">${knopf(art, id, b, kopf)}<figcaption><p class="name">${esc(kopf)}</p>${zeilen.filter(Boolean).map(z => `<p>${text(z)}</p>`).join('')}</figcaption></figure>`;
+
+/** Foto nach dem Rohbrand mit anklickbaren Werken */
+function rohbrandBild(m) {
+  const u = BILDER.uebersicht[m.id];
+  return `<div class="karte"><div class="flaeche"><img src="bilder/${u.pfad}" width="${u.b}" height="${u.h}" alt="Alle Werke vom ${m.name} ${m.jahr} nach dem Rohbrand">${Object.entries(u.felder).map(([nr, [l, o, b, h]]) => {
+    const n = `${nr} ${WERK[nr].name}`;
+    return `<button type="button" class="punkt${o < 9 ? ' oben' : ''}" style="left:${l}%;top:${o}%;width:${b}%;height:${h}%" data-art="werk" data-id="${nr}" aria-label="${esc(n)}"><span>${esc(n)}</span></button>`;
+  }).join('')}</div></div>`;
+}
+const reihe = m => `<div class="reihe">${vonMonat(m.id).filter(w => modelle[w.nr]).map(w => `<a href="#werk-${w.nr}" aria-label="${w.nr}, ${esc(w.name)}" title="${esc(w.name)}">${schnittKlein(w, .75)}<span>${w.nr}</span></a>`).join('')}</div>`;
+const tonListe = () => `<ul class="tonliste">${Object.values(tone).map(t => `<li style="--ton:${t.hex}"><i></i>${esc(t.name)}</li>`).join('')}</ul>`;
+function tonTabelle() {
+  const zeile = ([id, t]) => { const b = BILDER.tone[id]; return `<tr><td data-was=""><span class="tonfeld" style="--ton:${t.hex}"></span>${esc(t.name)}<br><span class="leise">${esc(t.firma)}</span></td><td data-was="Auf dem Zettel">${t.zettel ? `«${esc(t.zettel)}»` : 'noch kein Zettel'}</td><td data-was="Gebrannt"><div class="gebrannt">${b ? `<img class="muster" src="bilder/${b.pfad}" width="${b.b}" height="${b.h}" alt="Gebranntes Muster ${esc(t.name)}" loading="lazy">` : ''}<span>${text(t.farbe)}</span></div></td><td data-was="Schamotte">${text(t.schamotte).replace(', ', '<br>')}</td><td data-was="Brennbereich">${text(t.brand).replace(', ', '<br>')}</td><td data-was="Schwindung beim Trocknen">${text(t.trocken)}</td><td data-was="Schwindung im Brand" class="fest">${text(t.brennen).replace(/\), /g, ')<br>')}</td><td data-was="Quelle">${t.quelle[1] ? `<a href="${esc(t.quelle[1])}" target="_blank" rel="noopener">${esc(t.quelle[0])}</a>` : esc(t.quelle[0])}</td></tr>`; };
+  return `<div class="tabelle"><table class="tone"><thead><tr><th>Ton</th><th>Auf dem Zettel</th><th>Gebrannt</th><th>Schamotte</th><th>Brennbereich</th><th>Schwindung beim Trocknen</th><th>Schwindung im Brand</th><th>Quelle</th></tr></thead><tbody>${Object.entries(tone).map(zeile).join('')}</tbody></table></div>`;
+}
+
+// ------------------------------------------------ Seiten ------------------------------------------------
+const offen = new Set(monate.slice(-2).map(m => m.id));            // die zwei neusten Monate sind aufgeklappt
+function inhaltsverzeichnis() {
+  const jahre = [...new Set(monate.map(m => m.jahr))];
+  return `<nav class="inhalt" aria-label="Monate">${jahre.map(j => `<b>${j}</b><ul>${monate.filter(m => m.jahr === j).map(m => `<li><a href="#${m.id}">${m.name}</a> <span>${anzahl(vonMonat(m.id).length)}</span></li>`).join('')}</ul>`).join('')}<button type="button" class="alle" data-alle>${monate.every(m => offen.has(m.id)) ? 'Alle zuklappen' : 'Alle aufklappen'}</button></nav>`;
+}
+const SEITEN = [
+  { id: 'uebersicht', name: 'Übersicht', html: () => monate.map(m => BILDER.uebersicht[m.id]
+      ? `<h3>${m.name} ${m.jahr} <span class="dazu">nach dem Rohbrand, Foto vom ${tag(m.rohbrand)}</span></h3>${rohbrandBild(m)}<p class="leise">Ein Werk anklicken für Fotos, Gewicht, Querschnitt und Ton.</p>`
+      : `<h3>${m.name} ${m.jahr}</h3><p>${anzahl(vonMonat(m.id).length)}, das Foto nach dem Rohbrand folgt. <a href="#${m.id}">Zu den Rohwerken</a></p>`).join('')
+    + `<h3>Querschnitte im gleichen Massstab</h3>${monate.map(m => reihe(m) + (m.vergleich ? `<p class="leise">${text(m.vergleich)}</p>` : '')).join('')}${tonListe()}` },
+  { id: 'rohwerke', name: 'Rohwerke', html: () => inhaltsverzeichnis() + monate.map(m =>
+      `<details class="monat" id="monat-${m.id}" data-monat="${m.id}"${offen.has(m.id) ? ' open' : ''}><summary><h3>${m.name} ${m.jahr}</h3><span>${anzahl(vonMonat(m.id).length)}</span></summary><div class="monat-text">${m.text ? `<p class="leise">${text(m.text)}</p>` : ''}<div class="werke">${vonMonat(m.id).map(werkKarte).join('')}</div></div></details>`).join('')
+    + `<h3 id="ton">Verwendete Tone</h3>${tonTabelle()}<h3 id="messung">So sind Masse und Querschnitte entstanden</h3><ul class="schritte">${texte.messung.map(t => `<li>${text(t)}</li>`).join('')}</ul>` },
+  // Erscheint, sobald glasuren.json Einträge hat: { id, name, aus: [Zutaten], brand, text, werke: [Nummern] }, Bild unter «glasuren» in ausschnitte.json
+  { id: 'glasuren', name: 'Glasuren', wenn: () => glasuren.length, html: () => `<div class="galerie">${glasuren.map(g => stueck('glasur', g.id, BILDER.glasuren[g.id], g.name, [(g.aus || []).join(', '), g.brand, g.text])).join('')}</div>` },
+  // Erscheint, sobald ein Werk in werke.json «glasiert» hat: { datum, glasur: id, text }, Bild mit der Ansicht «glasiert» in ausschnitte.json
+  { id: 'glasiert', name: 'Glasierte Werke', wenn: () => werke.some(w => w.glasiert), html: () => `<div class="galerie">${werke.filter(w => w.glasiert).sort((a, b) => a.glasiert.datum.localeCompare(b.glasiert.datum)).map(w => stueck('werk', `${w.nr}/glasiert`, bildVon(w, 'glasiert'), `${w.nr} ${w.name}`, [tag(w.glasiert.datum), glasurName(w), w.glasiert.text])).join('')}</div>` },
+  { id: 'referenzen', name: 'Referenzen', html: () => referenzen.map(g => `<h3>${esc(g.titel)}</h3><p>${text(g.text)}</p><div class="galerie">${g.stuecke.map(s => stueck('referenz', s.id, BILDER.referenzen[s.id], s.titel, [s.ort, s.alter])).join('')}</div>`).join('') },
+].filter(s => !s.wenn || s.wenn());
+const glasurName = w => { const g = glasuren.find(q => q.id === (w.glasiert || {}).glasur); return g ? g.name : ''; };
+let aktuell = '';
+
+const hell = () => { const t = document.documentElement.dataset.theme; return t ? t === 'light' : !matchMedia('(prefers-color-scheme: dark)').matches; };
+function zeigeRahmen() {
+  $('nav').innerHTML = SEITEN.map(s => `<a href="#${s.id}"${s.id === aktuell ? ' aria-current="page"' : ''}>${s.name}</a>`).join('');
+  $('schalter').innerHTML = `<div class="wahl" role="group" aria-label="Darstellung"><button type="button" data-thema="light" aria-pressed="${hell()}">Hell</button><button type="button" data-thema="dark" aria-pressed="${!hell()}">Dunkel</button></div>`;
+}
+function zeige(id) { aktuell = id; const s = SEITEN.find(q => q.id === id); $('inhalt').innerHTML = `<h2>${s.name}</h2>` + s.html(); zeigeRahmen(); }
+
+// ------------------------------------------------ Angaben in der Grossansicht ------------------------------------------------
+function werkSeite(w) {
+  const m = modelle[w.nr], t = tone[w.ton], zeile = (a, b, c) => b ? `<dt>${a}</dt><dd>${b}${c ? `<small>${c}</small>` : ''}</dd>` : '';
+  const eigenschaften = [t.schamotte === 'keine' ? 'ohne Schamotte' : `Schamotte ${t.schamotte}`, `Brennbereich ${t.brand}`, `Schwindung ${t.trocken} beim Trocknen, ${t.brennen_kurz} im Brand`].map(text).join('<br>');
+  return `${schnittGross(w)}<p>${text(w.text)}</p><dl class="werte">${zeile('Gewicht', w.gewicht && `${w.gewicht}\u00a0g`, 'vor dem Rohbrand')}${m ? zeile('Volumen', `ca. ${m.ml}\u00a0ml`, `randvoll, ±\u00a0${m.ml_u}\u00a0ml`) + zeile('Wand', `ca. ${zahl(m.wand)}\u00a0mm`, `in der Mitte, ±\u00a0${zahl(m.wand_u)}\u00a0mm`) : ''}${w.glasiert ? zeile('Glasur', esc(glasurName(w)), text(w.glasiert.text || '')) : ''}${zeile('Ton', esc(`${tonName(w)}, ${t.firma}`), `${t.zettel && !w.ton_vermutet ? `auf dem Zettel «${esc(t.zettel)}»<br>` : ''}${eigenschaften}`)}</dl>${m ? `<p class="leise">Masse trocken, rund ±\u00a02\u00a0%. Aussenform aus den Fotos, innen ${w.gewicht ? 'aus Gewicht und Fotos geschätzt' : 'angenommen'}. Der Saum innen zeigt die Unsicherheit der Wand.</p>` : ''}`;
+}
+/** Was die Grossansicht zeigen kann. Blättern läuft durch «liste». */
+const ARTEN = {
+  werk: { liste: werke, id: w => String(w.nr), kopf: w => [w.nr, w.name, tag(w.datum)], bilder: w => BILDER.werke[w.nr].bilder, start: w => BILDER.werke[w.nr].start, seite: werkSeite },
+  referenz: { liste: referenzen.flatMap(g => g.stuecke), id: s => s.id, kopf: s => ['', s.titel, [s.ort, s.alter].filter(Boolean).join(', ')], bilder: s => [BILDER.referenzen[s.id]], start: () => 0, text: s => [s.text, s.zeichnung && 'Umriss nach dem Bildschirm in der Ausstellung gezeichnet.'].filter(Boolean).join(' ') },
+  glasur: { liste: glasuren, id: g => g.id, kopf: g => ['', g.name, g.brand || ''], bilder: g => [BILDER.glasuren[g.id]], start: () => 0, text: g => [(g.aus || []).join(', '), g.text, (g.werke || []).map(n => `Werk ${n}`).join(', ')].filter(Boolean).join('. ') },
+};
+const ANSICHTEN = { schraeg: 'Schräg', seite: 'Seite', fuss: 'Fuss', waage: 'Waage', gedreht: 'Vor dem Abdrehen', gedreht_oben: 'Vor dem Abdrehen, oben', rohbrand: 'Rohbrand', glasiert: 'Glasiert' };
+
+// ------------------------------------------------ Grossansicht ------------------------------------------------
+const Gross = (() => {
+  let art = null, nr = 0, bildNr = 0, bild = null;      // was gezeigt wird
+  let s = 1, x = 0, y = 0, passt = 1;                   // Massstab und Verschiebung
+  const zeiger = new Map(); let anfang = null, weg = 0, tipp = 0;
+  const ding = () => art.liste[nr], artName = () => Object.keys(ARTEN).find(a => ARTEN[a] === art);
+
+  function setze(frei) {
+    const r = $('g-buehne').getBoundingClientRect(), b = bild.b * s, h = bild.h * s;
+    if (!frei) { const mx = Math.max(0, (b - r.width) / 2), my = Math.max(0, (h - r.height) / 2); x = Math.min(mx, Math.max(-mx, x)); y = Math.min(my, Math.max(-my, y)); }
+    $('g-bild').style.transform = `translate(${x}px,${y}px) scale(${s})`; $('g-buehne').classList.toggle('nah', s > passt * 1.02);
+  }
+  function einpassen() {
+    const r = $('g-buehne').getBoundingClientRect(), rand = r.width > 760 ? 16 : 0, im = $('g-bild');
+    passt = Math.min((r.width - 2 * rand) / bild.b, (r.height - 2 * rand) / bild.h, 2); s = passt; x = y = 0;
+    Object.assign(im.style, { width: bild.b + 'px', height: bild.h + 'px', left: (r.width - bild.b) / 2 + 'px', top: (r.height - bild.h) / 2 + 'px' }); setze();
+  }
+  const ort = e => { const r = $('g-buehne').getBoundingClientRect(); return { x: e.clientX - r.left - r.width / 2, y: e.clientY - r.top - r.height / 2 }; };
+  function zoome(n, p = { x: 0, y: 0 }) { n = Math.min(Math.max(n, passt), Math.max(passt * 7, 3)); x = p.x - (p.x - x) * n / s; y = p.y - (p.y - y) * n / s; s = n; setze(); }
+  const wechsle = p => (s > passt * 1.02 ? einpassen() : zoome(Math.max(passt * 2.4, 1), p));
+
+  function zeigeBild() {
+    const d = ding(), l = art.bilder(d); bild = l[bildNr]; const im = $('g-bild'); im.src = 'bilder/' + bild.pfad; im.alt = `${art.kopf(d)[1]}${ANSICHTEN[bild.ansicht] ? ', ' + ANSICHTEN[bild.ansicht] : ''}`;
+    const doppelt = {}; $('g-ansichten').innerHTML = l.length > 1 ? l.map((b, i) => { doppelt[b.ansicht] = (doppelt[b.ansicht] || 0) + 1; return `<button type="button" role="tab" data-bild="${i}" aria-selected="${i === bildNr}">${ANSICHTEN[b.ansicht]}${doppelt[b.ansicht] > 1 ? ' ' + doppelt[b.ansicht] : ''}</button>`; }).join('') : '';
+    const t = $('g-ansichten').querySelector('[aria-selected="true"]'); if (t) $('g-ansichten').scrollLeft = t.offsetLeft - 60; einpassen();
+  }
+  function zeigeDing() {
+    const d = ding(), [n, name, dazu] = art.kopf(d);
+    $('g-nr').textContent = n; $('g-nr').hidden = n === ''; $('g-name').textContent = name; $('g-aus').textContent = dazu;
+    $('gross').classList.toggle('werkansicht', !!art.seite); $('g-seite').hidden = !art.seite; $('g-seite').innerHTML = art.seite ? art.seite(d) : ''; $('g-seite').scrollTop = 0; $('g-text').innerHTML = art.text ? `<p>${text(art.text(d))}</p>` : ''; $('g-text').hidden = !!art.seite;
+    zeigeBild(); for (const q of [1, -1]) { const e = art.liste[(nr + q + art.liste.length) % art.liste.length]; new Image().src = 'bilder/' + art.bilder(e)[art.start(e)].pfad; }
+  }
+  function oeffne(a, id, ansicht) {
+    art = ARTEN[a]; nr = art.liste.findIndex(d => art.id(d) === String(id)); if (nr < 0) return false; const d = $('gross'), l = art.bilder(ding()), i = l.findIndex(b => b.ansicht === ansicht);
+    bildNr = i < 0 ? art.start(ding()) : i; if (!d.open) { d.showModal(); document.documentElement.style.overflow = 'hidden'; } zeigeDing(); $('g-buehne').focus({ preventScroll: true }); return true;
+  }
+  /** Der angeklickte Knopf wird beim Neuzeichnen ersetzt. Ohne neuen Fokus gingen weitere Tasten verloren. */
+  const fokusHalten = () => { if (!$('gross').contains(document.activeElement)) $('g-buehne').focus({ preventScroll: true }); };
+  function blaettern(n) { nr = (nr + n + art.liste.length) % art.liste.length; bildNr = art.start(ding()); zeigeDing(); fokusHalten(); ersetzeAdresse(`${artName()}-${art.id(ding())}`); }
+  function naechstesBild(n) { const l = art.bilder(ding()); bildNr = (bildNr + n + l.length) % l.length; zeigeBild(); fokusHalten(); }
+
+  function starte() {
+    const d = $('gross'), b = $('g-buehne');
+    d.addEventListener('close', () => { document.documentElement.style.overflow = ''; geschlossen(); });
+    d.addEventListener('click', e => {
+      const q = e.target.closest('button'); if (!q) return;
+      if (q.dataset.bild) { bildNr = +q.dataset.bild; zeigeBild(); const n = $('g-ansichten').querySelector('[aria-selected="true"]'); if (n) n.focus({ preventScroll: true }); }
+      else if (q.id === 'g-zu') d.close(); else if (q.id === 'g-vor') blaettern(-1); else if (q.id === 'g-nach') blaettern(1);
+      else if (q.id === 'g-plus') zoome(s * 1.6); else if (q.id === 'g-minus') zoome(s / 1.6);
+    });
+    d.addEventListener('keydown', e => {
+      const t = { ArrowLeft: () => blaettern(-1), ArrowRight: () => blaettern(1), ArrowUp: () => naechstesBild(-1), ArrowDown: () => naechstesBild(1), '+': () => zoome(s * 1.6), '-': () => zoome(s / 1.6), 0: einpassen }[e.key];
+      if (!t || e.ctrlKey || e.metaKey || e.altKey || (e.key.startsWith('Arrow') && /Up|Down/.test(e.key) && e.target.closest('.g-seite'))) return; e.preventDefault(); t();
+    });
+    b.addEventListener('wheel', e => { e.preventDefault(); zoome(s * Math.exp(-e.deltaY * (e.ctrlKey ? .01 : .0016)), ort(e)); }, { passive: false });
+    b.addEventListener('pointerdown', e => {
+      if (e.target.closest('button') || e.button > 0) return;
+      try { b.setPointerCapture(e.pointerId); } catch (f) { /* Zeiger schon weg */ } zeiger.set(e.pointerId, ort(e));
+      const p = [...zeiger.values()]; if (p.length === 1) { anfang = { p: p[0], x, y }; weg = 0; } else if (p.length === 2) anfang = { d: Math.hypot(p[0].x - p[1].x, p[0].y - p[1].y), m: { x: (p[0].x + p[1].x) / 2, y: (p[0].y + p[1].y) / 2 }, s }, weg = 99;
+    });
+    b.addEventListener('pointermove', e => {
+      if (!zeiger.has(e.pointerId) || !anfang) return; zeiger.set(e.pointerId, ort(e)); const p = [...zeiger.values()];
+      if (p.length === 1 && anfang.p) {
+        const dx = p[0].x - anfang.p.x, dy = p[0].y - anfang.p.y; weg = Math.max(weg, Math.hypot(dx, dy)); if (weg < 5) return;
+        if (s > passt * 1.02) { x = anfang.x + dx; y = anfang.y + dy; b.classList.add('zieht'); setze(); } else if (e.pointerType === 'touch') { x = dx; setze(true); }
+      } else if (p.length === 2 && anfang.d) {
+        const m = { x: (p[0].x + p[1].x) / 2, y: (p[0].y + p[1].y) / 2 }; x += m.x - anfang.m.x; y += m.y - anfang.m.y; anfang.m = m; zoome(anfang.s * Math.hypot(p[0].x - p[1].x, p[0].y - p[1].y) / anfang.d, m);
+      }
+    });
+    const ende = e => {
+      if (!zeiger.has(e.pointerId)) return; const p = ort(e), a = anfang; zeiger.delete(e.pointerId); b.classList.remove('zieht'); anfang = null; if (zeiger.size) return;
+      if (!a || !a.p || e.type === 'pointercancel') { setze(); return; }
+      const dx = p.x - a.p.x, dy = p.y - a.p.y;
+      if (weg < 6) {
+        const r = $('g-bild').getBoundingClientRect(), drauf = e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom;
+        if (e.pointerType === 'touch') { const t = Date.now(); if (t - tipp < 320) { tipp = 0; wechsle(p); } else tipp = t; } else if (drauf) wechsle(p);
+      } else if (s <= passt * 1.02 && e.pointerType === 'touch') { if (Math.abs(dx) > 55 && Math.abs(dx) > 1.4 * Math.abs(dy)) blaettern(dx < 0 ? 1 : -1); else { x = y = 0; setze(); } }
+    };
+    b.addEventListener('pointerup', ende); b.addEventListener('pointercancel', ende);
+    addEventListener('resize', () => { if (d.open) einpassen(); });
+  }
+  return { starte, oeffne, offen: () => $('gross').open, schliesse: () => $('gross').close() };
+})();
+
+// ------------------------------------------------ Adresse: #rohwerke, #2026-11, #ton, #werk-7, #referenz-… ------------------------------------------------
+let zurueck = false;                                     // Grossansicht kam per Klick: Schliessen geht einen Schritt zurück
+function ersetzeAdresse(h) { try { history.replaceState(null, '', h ? '#' + h : location.pathname + location.search); } catch (e) { /* lokale Datei */ } }
+function ausAdresse() {
+  const h = decodeURIComponent(location.hash.slice(1)), t = h.match(/^(werk|referenz|glasur)-(.+)$/);
+  if (t && ARTEN[t[1]]) {
+    if (!aktuell) zeige(t[1] === 'werk' ? 'rohwerke' : SEITEN.some(s => s.id === t[1] + 'en') ? t[1] + 'en' : 'uebersicht');
+    if (Gross.oeffne(t[1], t[2], ansichtWunsch)) { ansichtWunsch = ''; return; }
+  }
+  if (Gross.offen()) { zurueck = false; Gross.schliesse(); }
+  const m = MONAT[h], ziel = m || h === 'ton' || h === 'messung' ? 'rohwerke' : SEITEN.some(s => s.id === h) ? h : 'uebersicht';
+  if (m) offen.add(m.id); const neu = ziel !== aktuell; if (neu || m) zeige(ziel);
+  if (m || h === 'ton' || h === 'messung') $(m ? 'monat-' + m.id : h).scrollIntoView(); else if (neu) scrollTo(0, 0);
+}
+/** Nach dem Schliessen steht wieder die Adresse der Seite darunter */
+function geschlossen() { if (zurueck) { zurueck = false; history.back(); } else if (/^#(werk|referenz|glasur)-/.test(location.hash)) ersetzeAdresse(aktuell === 'uebersicht' ? '' : aktuell); }
+let ansichtWunsch = '';
+
+function starte() {
+  $('stand').innerHTML = `Stand ${texte.stand}. Zum <a href="../">Experiment 1: Ton und Glasur bei 1250\u00a0°C</a>.`;
+  Gross.starte(); ausAdresse(); addEventListener('hashchange', ausAdresse);
+  document.addEventListener('click', e => {
+    const q = e.target.closest('[data-art],[data-thema],[data-alle],a[href^="#werk-"]'); if (!q) return;
+    if (q.dataset.thema) { document.documentElement.dataset.theme = q.dataset.thema; zeigeRahmen(); }
+    else if (q.dataset.alle !== undefined) { const zu = monate.every(m => offen.has(m.id)); for (const m of monate) zu ? offen.delete(m.id) : offen.add(m.id); zeige('rohwerke'); }
+    else if (e.target.closest('dialog')) { e.preventDefault(); const nr = q.hash.slice(6); Gross.oeffne('werk', nr); ersetzeAdresse('werk-' + nr); }
+    else { e.preventDefault(); const [id, ansicht] = (q.dataset.id || q.hash.slice(6)).split('/'); zurueck = true; ansichtWunsch = ansicht || ''; location.hash = `${q.dataset.art || 'werk'}-${id}`; }
+  });
+  document.addEventListener('toggle', e => { const m = e.target.dataset && e.target.dataset.monat; if (!m) return; e.target.open ? offen.add(m) : offen.delete(m); const k = document.querySelector('[data-alle]'); if (k) k.textContent = monate.every(q => offen.has(q.id)) ? 'Alle zuklappen' : 'Alle aufklappen'; }, true);
+}
+
+starte();
+</script>
+</body>
+</html>

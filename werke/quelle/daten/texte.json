@@ -1,0 +1,12 @@
+{
+ "titel": "Meine Werke",
+ "untertitel": "Gedreht seit November 2026, in der Reihenfolge der Entstehung",
+ "beschreibung": "Gedrehte Schalen, Becher und Gefässe in der Reihenfolge ihrer Entstehung, mit Fotos, Gewicht, Querschnitt und Ton",
+ "stand": "28.12.2026",
+ "messung": [
+  "**Form.** Die Umrisse aus allen Fotos eines Werks sind zusammen in einen Drehkörper eingepasst. Den Massstab geben die Platte unter dem Werk (200 mm, bei den Werken 1, 4, 5 und 6 rund 150 mm) und die Waage.",
+  "**Innen.** Randstärke und Bodenhöhe stammen aus den Fotos, soweit man sie sieht. Die Wandstärke ist so gewählt, dass das Gewicht stimmt, mit angenommenen 1,9 g/cm³ für trockenen Ton.",
+  "**Genauigkeit.** Höhe und Durchmesser rund ±2 %, Volumen ±10 %, Wand ±1 mm. Der Saum innen im Querschnitt zeigt die Unsicherheit der Wand. Zur Kontrolle dient das Foto nach dem Rohbrand: Dort passen die berechneten Grössen auf rund 3 % genau.",
+  "**Zustand.** Alle Masse gelten trocken, vor dem Rohbrand. Das Datum ist das des ersten Fotos."
+ ]
+}

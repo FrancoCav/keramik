@@ -1,0 +1,170 @@
+[
+ {
+  "nr": 1,
+  "monat": "2026-11",
+  "datum": "2026-11-07",
+  "name": "Becher mit Lippe",
+  "ton": "R2505",
+  "gewicht": 262,
+  "text": "Rand zu einer feinen Lippe ausgezogen, Fuss zweistufig abgedreht."
+ },
+ {
+  "nr": 2,
+  "monat": "2026-11",
+  "datum": null,
+  "name": "Runder Becher",
+  "ton": "R2505",
+  "gewicht": 245,
+  "text": "Rillen unter dem Rand. Das Datum ist offen, gewogen am 27.11.2026."
+ },
+ {
+  "nr": 3,
+  "monat": "2026-11",
+  "datum": "2026-11-09",
+  "name": "Schale mit Schulter",
+  "ton": "R2505",
+  "gewicht": 321,
+  "text": "Die Schulter sitzt knapp unter dem Rand. Fuss nur flach ausgedreht."
+ },
+ {
+  "nr": 4,
+  "monat": "2026-11",
+  "datum": "2026-11-13",
+  "name": "Schale mit Knopf",
+  "ton": "R2505",
+  "gewicht": 218,
+  "text": "Knopf in der Mitte, rund 28 mm breit und 5 mm hoch. Er kam erst beim Abdrehen dazu: Am 13.11. war der Boden innen noch glatt."
+ },
+ {
+  "nr": 5,
+  "monat": "2026-11",
+  "datum": "2026-11-13",
+  "name": "Runde Schale",
+  "ton": "R2505",
+  "gewicht": 248,
+  "text": "Gleich gross wie Werk 4 und vom selben Tag."
+ },
+ {
+  "nr": 6,
+  "monat": "2026-11",
+  "datum": "2026-11-14",
+  "name": "Hoher Becher",
+  "ton": "R2505",
+  "gewicht": 309,
+  "text": "Geschweifte Wand, der Rand zieht nach aussen."
+ },
+ {
+  "nr": 7,
+  "monat": "2026-11",
+  "datum": "2026-11-23",
+  "name": "Grosse Schale",
+  "ton": "WM",
+  "gewicht": 471,
+  "text": "Kurzer steiler Rand über einer weiten Kegelform, kräftiger Fussring."
+ },
+ {
+  "nr": 8,
+  "monat": "2026-11",
+  "datum": "2026-11-23",
+  "name": "Ausgestellte Schale",
+  "ton": "WM",
+  "gewicht": 359,
+  "text": "Drehrillen innen deutlich sichtbar, schmaler Fuss."
+ },
+ {
+  "nr": 9,
+  "monat": "2026-11",
+  "datum": "2026-11-29",
+  "name": "Deckelschale",
+  "ton": "NTN",
+  "gewicht": 228,
+  "text": "Erstes Werk mit Deckel. Gewicht mit Deckel, Volumen bis zum Rand der Schale."
+ },
+ {
+  "nr": 10,
+  "monat": "2026-11",
+  "datum": "2026-11-30",
+  "name": "Krug",
+  "ton": "NTN",
+  "gewicht": null,
+  "text": "Erster Ausguss. Vom Rand läuft ein Riss in den Hals. Nicht gewogen, darum ist die Wandstärke angenommen. Der Querschnitt zeigt den Körper ohne Ausguss."
+ },
+ {
+  "nr": 11,
+  "monat": "2026-11",
+  "datum": "2026-11-30",
+  "name": "Flache Schale",
+  "ton": "NTN",
+  "gewicht": 299,
+  "text": "Rand leicht verzogen. Der Fuss ist auf keinem Foto zu sehen, darum sind Höhe (±4 mm) und Querschnitt unsicherer."
+ },
+ {
+  "nr": 12,
+  "monat": "2026-11",
+  "datum": "2026-12-02",
+  "name": "Konischer Becher",
+  "ton": "NTN",
+  "gewicht": 354,
+  "text": "Fast gerade Wand, der Fuss ist unten leicht ausgestellt."
+ },
+ {
+  "nr": 13,
+  "monat": "2026-12",
+  "datum": "2026-12-15",
+  "name": "Becher mit Kragen",
+  "ton": "WM",
+  "gewicht": 320,
+  "text": "Bauchiger Körper mit hohem Kragen.",
+  "ton_vermutet": true
+ },
+ {
+  "nr": 14,
+  "monat": "2026-12",
+  "datum": "2026-12-15",
+  "name": "Konische Schale",
+  "ton": "WM",
+  "gewicht": 343,
+  "text": "Der Rand trägt aussen ein breites, gerundetes Band.",
+  "ton_vermutet": true
+ },
+ {
+  "nr": 15,
+  "monat": "2026-12",
+  "datum": "2026-12-15",
+  "name": "Gerader Becher",
+  "ton": "WM",
+  "gewicht": 278,
+  "text": "Fast senkrechte Wand.",
+  "ton_vermutet": true
+ },
+ {
+  "nr": 16,
+  "monat": "2026-12",
+  "datum": "2026-12-21",
+  "name": "Tiefe Schale",
+  "ton": "MARTE",
+  "gewicht": 419,
+  "text": "Oben leicht eingezogen, runde Basis auf kleinem, flachem Fuss.",
+  "ton_vermutet": true
+ },
+ {
+  "nr": 17,
+  "monat": "2026-12",
+  "datum": "2026-12-21",
+  "name": "Weite Schale",
+  "ton": "MARTE",
+  "gewicht": 536,
+  "text": "Offene Form auf hohem Fussring.",
+  "ton_vermutet": true
+ },
+ {
+  "nr": 18,
+  "monat": "2026-12",
+  "datum": "2026-12-23",
+  "name": "Kugelgefäss",
+  "ton": "MARTE",
+  "gewicht": 299,
+  "text": "Enge Öffnung: 70 mm bei 100 mm Bauch.",
+  "ton_vermutet": true
+ }
+]

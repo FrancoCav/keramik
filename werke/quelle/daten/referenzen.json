@@ -1,0 +1,134 @@
+[
+ {
+  "id": "landesmuseum",
+  "titel": "Landesmuseum Zürich",
+  "text": "Nach Alter geordnet. Vier Gefässe sind nur vom Bildschirm in der Ausstellung fotografiert, sie sind hier als Umriss gezeichnet.",
+  "stuecke": [
+   {
+    "id": "becher-kleiner-hafner",
+    "titel": "Becher",
+    "ort": "Zürich, Kleiner Hafner",
+    "alter": "um 4200 v. Chr.",
+    "text": "In dieser Art sonst nur aus Süddeutschland bekannt.",
+    "zeichnung": true
+   },
+   {
+    "id": "gefaess-meilen",
+    "titel": "Gefäss",
+    "ort": "Meilen, Feldmeilen-Vorderfeld",
+    "alter": "um 3600 v. Chr.",
+    "text": "Hoch und mit flachem Boden, verbreitet im östlichen Mittelland und in Süddeutschland."
+   },
+   {
+    "id": "becher-utoquai",
+    "titel": "Becher",
+    "ort": "Zürich, Utoquai",
+    "alter": "um 2500 v. Chr.",
+    "text": "Mit Abdrücken von Schnüren verziert, daher der Name Schnurkeramik."
+   },
+   {
+    "id": "glockenbecher-sion",
+    "titel": "Glockenbecher",
+    "ort": "Sion, Petit-Chasseur",
+    "alter": "um 2500 v. Chr.",
+    "text": "Die Glockenform war damals in ganz Europa verbreitet. Kopie."
+   },
+   {
+    "id": "becher-giubiasco",
+    "titel": "Becher",
+    "ort": "Giubiasco",
+    "alter": "1. Jh. n. Chr."
+   },
+   {
+    "id": "tasse-winkel",
+    "titel": "Tasse",
+    "ort": "Winkel, Gutshof bei Seeb",
+    "alter": "70–120 n. Chr.",
+    "text": "Terra sigillata.",
+    "zeichnung": true
+   },
+   {
+    "id": "schale-ascona",
+    "titel": "Trinkschale",
+    "ort": "Ascona, San Materno",
+    "alter": "1.–2. Jh. n. Chr."
+   },
+   {
+    "id": "becher-ohne-angabe",
+    "titel": "Becher mit Bändern",
+    "ort": "ohne Beschriftung fotografiert"
+   },
+   {
+    "id": "tasse-ohne-angabe",
+    "titel": "Kleiner Becher",
+    "ort": "ohne Beschriftung fotografiert",
+    "zeichnung": true
+   },
+   {
+    "id": "schale-ohne-angabe",
+    "titel": "Schale mit Ösen",
+    "ort": "ohne Beschriftung fotografiert",
+    "zeichnung": true
+   }
+  ]
+ },
+ {
+  "id": "lo",
+  "titel": "Formen von Lo Senhao",
+  "text": "Die aufgeschnittenen Stücke zeigen den Verlauf der Wand: dünn am Rand, dick am Fuss.",
+  "stuecke": [
+   {
+    "id": "lo-becher-aufgeschnitten",
+    "titel": "Becher, aufgeschnitten"
+   },
+   {
+    "id": "lo-becher-hoch-aufgeschnitten",
+    "titel": "Hoher Becher, aufgeschnitten"
+   },
+   {
+    "id": "lo-schale-geschlossen",
+    "titel": "Geschlossene Schale"
+   },
+   {
+    "id": "lo-schale-ausgestellt",
+    "titel": "Ausgestellte Schale"
+   },
+   {
+    "id": "lo-schale-ausgestellt-aufgeschnitten",
+    "titel": "Ausgestellte Schale, aufgeschnitten"
+   },
+   {
+    "id": "lo-schale-lippe",
+    "titel": "Schale mit Lippe"
+   },
+   {
+    "id": "lo-schale-lippe-aufgeschnitten",
+    "titel": "Schale mit Lippe, aufgeschnitten"
+   },
+   {
+    "id": "lo-schale-konisch",
+    "titel": "Konische Schale"
+   },
+   {
+    "id": "lo-schale-konisch-2",
+    "titel": "Konische Schale"
+   },
+   {
+    "id": "lo-topf",
+    "titel": "Bauchiger Topf"
+   },
+   {
+    "id": "lo-kugel-1",
+    "titel": "Kugelform beim Weiten"
+   },
+   {
+    "id": "lo-kugel-2",
+    "titel": "Kugelform"
+   },
+   {
+    "id": "lo-fussring",
+    "titel": "Abgedrehter Fussring"
+   }
+  ]
+ }
+]

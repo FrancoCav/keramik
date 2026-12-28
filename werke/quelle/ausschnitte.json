@@ -1,0 +1,1228 @@
+{
+ "uebersicht": {
+  "2026-11": {
+   "foto": "Nov26/Übersicht_Nov_nach_Rohbrand.heic",
+   "feld": [
+    354,
+    499,
+    3618,
+    2515
+   ],
+   "breite": 2200,
+   "werke": {
+    "1": [
+     666,
+     1317,
+     1198,
+     1803
+    ],
+    "2": [
+     430,
+     1779,
+     1016,
+     2322
+    ],
+    "3": [
+     779,
+     946,
+     1338,
+     1400
+    ],
+    "4": [
+     1370,
+     1069,
+     1927,
+     1475
+    ],
+    "5": [
+     1438,
+     774,
+     1919,
+     1094
+    ],
+    "6": [
+     954,
+     577,
+     1357,
+     1026
+    ],
+    "7": [
+     2688,
+     1083,
+     3499,
+     1682
+    ],
+    "8": [
+     2631,
+     733,
+     3257,
+     1126
+    ],
+    "9": [
+     2096,
+     1387,
+     2631,
+     1798
+    ],
+    "10": [
+     2123,
+     688,
+     2540,
+     1026
+    ],
+    "11": [
+     1970,
+     1798,
+     2790,
+     2467
+    ],
+    "12": [
+     2145,
+     946,
+     2644,
+     1413
+    ]
+   }
+  }
+ },
+ "werke": {
+  "1": {
+   "haupt": {
+    "foto": "Nov26/20261107_111546420_iOS.heic",
+    "feld": [
+     506,
+     990,
+     2457,
+     2941
+    ]
+   },
+   "bilder": [
+    {
+     "ansicht": "schraeg",
+     "foto": "Nov26/20261107_111546420_iOS.heic",
+     "feld": [
+      366,
+      850,
+      2597,
+      3081
+     ]
+    },
+    {
+     "ansicht": "seite",
+     "foto": "Nov26/20261107_111552537_iOS.heic",
+     "feld": [
+      921,
+      746,
+      3282,
+      2517
+     ]
+    },
+    {
+     "ansicht": "fuss",
+     "foto": "Nov26/20261107_112001933_iOS.heic",
+     "feld": [
+      815,
+      270,
+      3295,
+      2750
+     ]
+    },
+    {
+     "ansicht": "waage",
+     "foto": "Nov26/20261127_174337038_iOS.heic",
+     "feld": [
+      0,
+      241,
+      3024,
+      3772
+     ]
+    },
+    {
+     "ansicht": "rohbrand",
+     "foto": "Nov26/Übersicht_Nov_nach_Rohbrand.heic",
+     "feld": [
+      613,
+      1241,
+      1252,
+      1880
+     ]
+    }
+   ]
+  },
+  "2": {
+   "haupt": {
+    "foto": "Nov26/20261127_174327249_iOS.heic",
+    "feld": [
+     551,
+     227,
+     2449,
+     2126
+    ]
+   },
+   "bilder": [
+    {
+     "ansicht": "waage",
+     "foto": "Nov26/20261127_174327249_iOS.heic",
+     "feld": [
+      0,
+      247,
+      3024,
+      3670
+     ]
+    },
+    {
+     "ansicht": "rohbrand",
+     "foto": "Nov26/Übersicht_Nov_nach_Rohbrand.heic",
+     "feld": [
+      371,
+      1699,
+      1075,
+      2403
+     ]
+    }
+   ]
+  },
+  "3": {
+   "haupt": {
+    "foto": "Nov26/20261109_160309974_iOS.heic",
+    "feld": [
+     508,
+     69,
+     3463,
+     3024
+    ]
+   },
+   "bilder": [
+    {
+     "ansicht": "schraeg",
+     "foto": "Nov26/20261109_160309974_iOS.heic",
+     "feld": [
+      179,
+      199,
+      3792,
+      2909
+     ]
+    },
+    {
+     "ansicht": "seite",
+     "foto": "Nov26/20261109_160315467_iOS.heic",
+     "feld": [
+      378,
+      355,
+      3724,
+      2864
+     ]
+    },
+    {
+     "ansicht": "fuss",
+     "foto": "Nov26/20261109_160343963_iOS.heic",
+     "feld": [
+      448,
+      0,
+      3472,
+      3024
+     ]
+    },
+    {
+     "ansicht": "waage",
+     "foto": "Nov26/20261127_174347399_iOS.heic",
+     "feld": [
+      0,
+      0,
+      3024,
+      3552
+     ]
+    },
+    {
+     "ansicht": "rohbrand",
+     "foto": "Nov26/Übersicht_Nov_nach_Rohbrand.heic",
+     "feld": [
+      682,
+      890,
+      1436,
+      1456
+     ]
+    }
+   ]
+  },
+  "4": {
+   "haupt": {
+    "foto": "Nov26/20261114_123814982_iOS.heic",
+    "feld": [
+     0,
+     451,
+     3005,
+     3456
+    ]
+   },
+   "bilder": [
+    {
+     "ansicht": "schraeg",
+     "foto": "Nov26/20261114_123814982_iOS.heic",
+     "feld": [
+      0,
+      442,
+      3024,
+      3466
+     ]
+    },
+    {
+     "ansicht": "seite",
+     "foto": "Nov26/20261114_123812027_iOS.heic",
+     "feld": [
+      0,
+      901,
+      2925,
+      3094
+     ]
+    },
+    {
+     "ansicht": "fuss",
+     "foto": "Nov26/20261114_123756305_iOS.heic",
+     "feld": [
+      0,
+      513,
+      3024,
+      3537
+     ]
+    },
+    {
+     "ansicht": "waage",
+     "foto": "Nov26/20261127_174320134_iOS.heic",
+     "feld": [
+      95,
+      565,
+      2945,
+      3660
+     ]
+    },
+    {
+     "ansicht": "rohbrand",
+     "foto": "Nov26/Übersicht_Nov_nach_Rohbrand.heic",
+     "feld": [
+      1304,
+      1014,
+      1994,
+      1531
+     ]
+    },
+    {
+     "ansicht": "gedreht",
+     "foto": "Nov26/20261113_174336809_iOS.heic",
+     "feld": [
+      440,
+      446,
+      3178,
+      2499
+     ]
+    },
+    {
+     "ansicht": "gedreht_oben",
+     "foto": "Nov26/20261113_174339355_iOS.heic",
+     "feld": [
+      111,
+      185,
+      3566,
+      2776
+     ]
+    }
+   ]
+  },
+  "5": {
+   "haupt": {
+    "foto": "Nov26/20261114_123746884_iOS.heic",
+    "feld": [
+     12,
+     427,
+     2763,
+     3177
+    ]
+   },
+   "bilder": [
+    {
+     "ansicht": "seite",
+     "foto": "Nov26/20261114_123746884_iOS.heic",
+     "feld": [
+      0,
+      668,
+      3024,
+      2936
+     ]
+    },
+    {
+     "ansicht": "fuss",
+     "foto": "Nov26/20261114_123702052_iOS.heic",
+     "feld": [
+      0,
+      478,
+      3024,
+      3502
+     ]
+    },
+    {
+     "ansicht": "waage",
+     "foto": "Nov26/20261127_174403397_iOS.heic",
+     "feld": [
+      0,
+      416,
+      2879,
+      3668
+     ]
+    },
+    {
+     "ansicht": "rohbrand",
+     "foto": "Nov26/Übersicht_Nov_nach_Rohbrand.heic",
+     "feld": [
+      1390,
+      718,
+      1967,
+      1151
+     ]
+    },
+    {
+     "ansicht": "gedreht",
+     "foto": "Nov26/20261113_174344129_iOS.heic",
+     "feld": [
+      610,
+      648,
+      3324,
+      2683
+     ]
+    },
+    {
+     "ansicht": "gedreht_oben",
+     "foto": "Nov26/20261113_174345874_iOS.heic",
+     "feld": [
+      0,
+      0,
+      3875,
+      2906
+     ]
+    }
+   ]
+  },
+  "6": {
+   "haupt": {
+    "foto": "Nov26/20261114_123727688_iOS.heic",
+    "feld": [
+     340,
+     820,
+     2694,
+     3174
+    ]
+   },
+   "bilder": [
+    {
+     "ansicht": "seite",
+     "foto": "Nov26/20261114_123727688_iOS.heic",
+     "feld": [
+      359,
+      453,
+      2675,
+      3541
+     ]
+    },
+    {
+     "ansicht": "fuss",
+     "foto": "Nov26/20261114_123710965_iOS.heic",
+     "feld": [
+      345,
+      297,
+      2787,
+      3551
+     ]
+    },
+    {
+     "ansicht": "waage",
+     "foto": "Nov26/20261127_174354921_iOS.heic",
+     "feld": [
+      0,
+      0,
+      3024,
+      3833
+     ]
+    },
+    {
+     "ansicht": "rohbrand",
+     "foto": "Nov26/Übersicht_Nov_nach_Rohbrand.heic",
+     "feld": [
+      887,
+      533,
+      1425,
+      1072
+     ]
+    }
+   ]
+  },
+  "7": {
+   "haupt": {
+    "foto": "Nov26/20261123_203753324_iOS.heic",
+    "feld": [
+     592,
+     114,
+     3191,
+     2713
+    ]
+   },
+   "bilder": [
+    {
+     "ansicht": "schraeg",
+     "foto": "Nov26/20261123_203753324_iOS.heic",
+     "feld": [
+      396,
+      292,
+      3387,
+      2535
+     ]
+    },
+    {
+     "ansicht": "seite",
+     "foto": "Nov26/20261123_203757307_iOS.heic",
+     "feld": [
+      645,
+      483,
+      3421,
+      2566
+     ]
+    },
+    {
+     "ansicht": "fuss",
+     "foto": "Nov26/20261123_203730725_iOS.heic",
+     "feld": [
+      0,
+      759,
+      3024,
+      3783
+     ]
+    },
+    {
+     "ansicht": "waage",
+     "foto": "Nov26/20261127_174431657_iOS.heic",
+     "feld": [
+      0,
+      0,
+      3024,
+      3580
+     ]
+    },
+    {
+     "ansicht": "rohbrand",
+     "foto": "Nov26/Übersicht_Nov_nach_Rohbrand.heic",
+     "feld": [
+      2586,
+      1002,
+      3602,
+      1764
+     ]
+    }
+   ]
+  },
+  "8": {
+   "haupt": {
+    "foto": "Nov26/20261123_203824445_iOS.heic",
+    "feld": [
+     664,
+     0,
+     3281,
+     2617
+    ]
+   },
+   "bilder": [
+    {
+     "ansicht": "schraeg",
+     "foto": "Nov26/20261123_203824445_iOS.heic",
+     "feld": [
+      349,
+      70,
+      3596,
+      2506
+     ]
+    },
+    {
+     "ansicht": "seite",
+     "foto": "Nov26/20261123_203830508_iOS.heic",
+     "feld": [
+      888,
+      551,
+      3493,
+      2505
+     ]
+    },
+    {
+     "ansicht": "fuss",
+     "foto": "Nov26/20261123_203809718_iOS.heic",
+     "feld": [
+      818,
+      276,
+      3292,
+      2750
+     ]
+    },
+    {
+     "ansicht": "waage",
+     "foto": "Nov26/20261127_174417926_iOS.heic",
+     "feld": [
+      0,
+      0,
+      3714,
+      2963
+     ],
+     "dreh": -1
+    },
+    {
+     "ansicht": "rohbrand",
+     "foto": "Nov26/Übersicht_Nov_nach_Rohbrand.heic",
+     "feld": [
+      2569,
+      648,
+      3320,
+      1212
+     ]
+    }
+   ]
+  },
+  "9": {
+   "haupt": {
+    "foto": "Nov26/20261129_111747098_iOS.heic",
+    "feld": [
+     890,
+     237,
+     3160,
+     2508
+    ]
+   },
+   "bilder": [
+    {
+     "ansicht": "schraeg",
+     "foto": "Nov26/20261129_111747098_iOS.heic",
+     "feld": [
+      818,
+      165,
+      3232,
+      2580
+     ]
+    },
+    {
+     "ansicht": "seite",
+     "foto": "Nov26/20261129_111750276_iOS.heic",
+     "feld": [
+      899,
+      571,
+      3195,
+      2294
+     ]
+    },
+    {
+     "ansicht": "waage",
+     "foto": "Nov26/20261130_203717759_iOS.heic",
+     "feld": [
+      147,
+      913,
+      2683,
+      3494
+     ]
+    },
+    {
+     "ansicht": "rohbrand",
+     "foto": "Nov26/Übersicht_Nov_nach_Rohbrand.heic",
+     "feld": [
+      2019,
+      1334,
+      2710,
+      1852
+     ]
+    }
+   ]
+  },
+  "10": {
+   "haupt": {
+    "foto": "Nov26/20261130_200340987_iOS.heic",
+    "feld": [
+     1023,
+     348,
+     3030,
+     2355
+    ]
+   },
+   "bilder": [
+    {
+     "ansicht": "schraeg",
+     "foto": "Nov26/20261130_200340987_iOS.heic",
+     "feld": [
+      880,
+      205,
+      3173,
+      2498
+     ]
+    },
+    {
+     "ansicht": "seite",
+     "foto": "Nov26/20261130_200345130_iOS.heic",
+     "feld": [
+      831,
+      422,
+      3261,
+      2852
+     ]
+    },
+    {
+     "ansicht": "rohbrand",
+     "foto": "Nov26/Übersicht_Nov_nach_Rohbrand.heic",
+     "feld": [
+      2050,
+      646,
+      2613,
+      1068
+     ]
+    }
+   ]
+  },
+  "11": {
+   "haupt": {
+    "foto": "Nov26/20261130_203728242_iOS.heic",
+    "feld": [
+     421,
+     90,
+     2941,
+     2609
+    ]
+   },
+   "bilder": [
+    {
+     "ansicht": "waage",
+     "foto": "Nov26/20261130_203728242_iOS.heic",
+     "feld": [
+      0,
+      464,
+      3002,
+      3633
+     ]
+    },
+    {
+     "ansicht": "rohbrand",
+     "foto": "Nov26/Übersicht_Nov_nach_Rohbrand.heic",
+     "feld": [
+      1825,
+      1716,
+      2936,
+      2550
+     ]
+    }
+   ]
+  },
+  "12": {
+   "haupt": {
+    "foto": "Nov26/20261202_124051890_iOS.heic",
+    "feld": [
+     510,
+     970,
+     2606,
+     3066
+    ]
+   },
+   "bilder": [
+    {
+     "ansicht": "schraeg",
+     "foto": "Nov26/20261202_124051890_iOS.heic",
+     "feld": [
+      360,
+      820,
+      2756,
+      3216
+     ]
+    },
+    {
+     "ansicht": "seite",
+     "foto": "Nov26/20261202_124057189_iOS.heic",
+     "feld": [
+      435,
+      1161,
+      2646,
+      3371
+     ]
+    },
+    {
+     "ansicht": "waage",
+     "foto": "Nov26/20261202_124043449_iOS.heic",
+     "feld": [
+      12,
+      465,
+      2879,
+      3687
+     ]
+    },
+    {
+     "ansicht": "rohbrand",
+     "foto": "Nov26/Übersicht_Nov_nach_Rohbrand.heic",
+     "feld": [
+      2095,
+      880,
+      2695,
+      1480
+     ]
+    }
+   ]
+  },
+  "13": {
+   "haupt": {
+    "foto": "Dec26/20261215_082859994_iOS.heic",
+    "feld": [
+     736,
+     1422,
+     2236,
+     2923
+    ]
+   },
+   "bilder": [
+    {
+     "ansicht": "seite",
+     "foto": "Dec26/20261215_082859994_iOS.heic",
+     "feld": [
+      652,
+      1339,
+      2320,
+      3006
+     ]
+    },
+    {
+     "ansicht": "waage",
+     "foto": "Dec26/20261215_083008780_iOS.heic",
+     "feld": [
+      163,
+      840,
+      2681,
+      3515
+     ]
+    }
+   ]
+  },
+  "14": {
+   "haupt": {
+    "foto": "Dec26/20261215_082904305_iOS.heic",
+    "feld": [
+     404,
+     1151,
+     2718,
+     3464
+    ]
+   },
+   "bilder": [
+    {
+     "ansicht": "seite",
+     "foto": "Dec26/20261215_082904305_iOS.heic",
+     "feld": [
+      478,
+      1495,
+      2644,
+      3120
+     ]
+    },
+    {
+     "ansicht": "waage",
+     "foto": "Dec26/20261215_082957465_iOS.heic",
+     "feld": [
+      245,
+      459,
+      2518,
+      3213
+     ]
+    }
+   ]
+  },
+  "15": {
+   "haupt": {
+    "foto": "Dec26/20261215_082906949_iOS.heic",
+    "feld": [
+     675,
+     1509,
+     2358,
+     3192
+    ]
+   },
+   "bilder": [
+    {
+     "ansicht": "seite",
+     "foto": "Dec26/20261215_082906949_iOS.heic",
+     "feld": [
+      797,
+      1392,
+      2236,
+      3309
+     ]
+    },
+    {
+     "ansicht": "waage",
+     "foto": "Dec26/20261215_082946134_iOS.heic",
+     "feld": [
+      0,
+      44,
+      2985,
+      3839
+     ]
+    }
+   ]
+  },
+  "16": {
+   "haupt": {
+    "foto": "Dec26/20261221_122220660_iOS.heic",
+    "feld": [
+     497,
+     1102,
+     2574,
+     3180
+    ]
+   },
+   "bilder": [
+    {
+     "ansicht": "schraeg",
+     "foto": "Dec26/20261221_122220660_iOS.heic",
+     "feld": [
+      348,
+      954,
+      2723,
+      3328
+     ]
+    },
+    {
+     "ansicht": "seite",
+     "foto": "Dec26/20261221_122226675_iOS.heic",
+     "feld": [
+      255,
+      1217,
+      2844,
+      3158
+     ]
+    },
+    {
+     "ansicht": "fuss",
+     "foto": "Dec26/20261221_122249205_iOS.heic",
+     "feld": [
+      886,
+      0,
+      3910,
+      3024
+     ],
+     "dreh": -1
+    },
+    {
+     "ansicht": "waage",
+     "foto": "Dec26/20261223_154802631_iOS.heic",
+     "feld": [
+      0,
+      58,
+      2973,
+      4032
+     ]
+    }
+   ]
+  },
+  "17": {
+   "haupt": {
+    "foto": "Dec26/20261221_122304302_iOS.heic",
+    "feld": [
+     137,
+     864,
+     3006,
+     3733
+    ]
+   },
+   "bilder": [
+    {
+     "ansicht": "schraeg",
+     "foto": "Dec26/20261221_122304302_iOS.heic",
+     "feld": [
+      0,
+      1164,
+      3024,
+      3432
+     ]
+    },
+    {
+     "ansicht": "seite",
+     "foto": "Dec26/20261221_122309046_iOS.heic",
+     "feld": [
+      27,
+      1073,
+      2918,
+      3240
+     ]
+    },
+    {
+     "ansicht": "fuss",
+     "foto": "Dec26/20261221_122338271_iOS.heic",
+     "feld": [
+      0,
+      796,
+      3024,
+      3820
+     ]
+    },
+    {
+     "ansicht": "waage",
+     "foto": "Dec26/20261223_154812373_iOS.heic",
+     "feld": [
+      49,
+      0,
+      3024,
+      3803
+     ]
+    }
+   ]
+  },
+  "18": {
+   "haupt": {
+    "foto": "Dec26/20261223_155546950_iOS.heic",
+    "feld": [
+     1309,
+     614,
+     2839,
+     2144
+    ]
+   },
+   "bilder": [
+    {
+     "ansicht": "schraeg",
+     "foto": "Dec26/20261223_155546950_iOS.heic",
+     "feld": [
+      1200,
+      505,
+      2948,
+      2253
+     ]
+    },
+    {
+     "ansicht": "seite",
+     "foto": "Dec26/20261223_155551177_iOS.heic",
+     "feld": [
+      1159,
+      668,
+      3043,
+      2551
+     ]
+    },
+    {
+     "ansicht": "fuss",
+     "foto": "Dec26/20261223_155605678_iOS.heic",
+     "feld": [
+      301,
+      1081,
+      2714,
+      3494
+     ]
+    },
+    {
+     "ansicht": "waage",
+     "foto": "Dec26/20261227_154315256_iOS.heic",
+     "feld": [
+      0,
+      617,
+      2903,
+      3850
+     ]
+    }
+   ]
+  }
+ },
+ "referenzen": {
+  "gefaess-meilen": {
+   "foto": "Landesmuseum.pdf#38",
+   "feld": [
+    70,
+    38,
+    590,
+    706
+   ]
+  },
+  "becher-utoquai": {
+   "foto": "Landesmuseum.pdf#36",
+   "feld": [
+    108,
+    98,
+    576,
+    612
+   ]
+  },
+  "glockenbecher-sion": {
+   "foto": "Landesmuseum.pdf#4",
+   "feld": [
+    36,
+    8,
+    656,
+    830
+   ]
+  },
+  "becher-giubiasco": {
+   "foto": "Landesmuseum.pdf#12",
+   "feld": [
+    70,
+    24,
+    622,
+    582
+   ]
+  },
+  "schale-ascona": {
+   "foto": "Landesmuseum.pdf#11",
+   "feld": [
+    66,
+    44,
+    706,
+    414
+   ]
+  },
+  "becher-ohne-angabe": {
+   "foto": "Landesmuseum.pdf#37",
+   "feld": [
+    80,
+    24,
+    650,
+    588
+   ]
+  },
+  "lo-becher-aufgeschnitten": {
+   "foto": "Lo_Formen.pdf#18",
+   "feld": [
+    90,
+    56,
+    560,
+    446
+   ]
+  },
+  "lo-becher-hoch-aufgeschnitten": {
+   "foto": "Lo_Formen.pdf#22",
+   "feld": [
+    70,
+    40,
+    420,
+    400
+   ]
+  },
+  "lo-schale-geschlossen": {
+   "foto": "Lo_Formen.pdf#23",
+   "feld": [
+    40,
+    22,
+    390,
+    330
+   ]
+  },
+  "lo-schale-ausgestellt": {
+   "foto": "Lo_Formen.pdf#24",
+   "feld": [
+    34,
+    20,
+    412,
+    278
+   ]
+  },
+  "lo-schale-ausgestellt-aufgeschnitten": {
+   "foto": "Lo_Formen.pdf#25",
+   "feld": [
+    56,
+    30,
+    430,
+    273
+   ]
+  },
+  "lo-schale-lippe": {
+   "foto": "Lo_Formen.pdf#26",
+   "feld": [
+    0,
+    20,
+    420,
+    309
+   ]
+  },
+  "lo-schale-lippe-aufgeschnitten": {
+   "foto": "Lo_Formen.pdf#27",
+   "feld": [
+    34,
+    14,
+    470,
+    318
+   ]
+  },
+  "lo-schale-konisch": {
+   "foto": "Lo_Formen.pdf#28",
+   "feld": [
+    54,
+    10,
+    530,
+    330
+   ]
+  },
+  "lo-schale-konisch-2": {
+   "foto": "Lo_Formen.pdf#20",
+   "feld": [
+    50,
+    24,
+    570,
+    438
+   ]
+  },
+  "lo-topf": {
+   "foto": "Lo_Formen.pdf#29",
+   "feld": [
+    50,
+    10,
+    700,
+    742
+   ]
+  },
+  "lo-kugel-1": {
+   "foto": "Lo_Formen.pdf#30",
+   "feld": [
+    80,
+    0,
+    730,
+    749
+   ]
+  },
+  "lo-kugel-2": {
+   "foto": "Lo_Formen.pdf#19",
+   "feld": [
+    40,
+    20,
+    460,
+    480
+   ]
+  },
+  "lo-fussring": {
+   "foto": "Lo_Formen.pdf#21",
+   "feld": [
+    40,
+    20,
+    696,
+    454
+   ]
+  }
+ },
+ "tone": {
+  "NTN": {
+   "foto": "20261215_084229308_iOS.heic",
+   "feld": [
+    704,
+    1096,
+    1118,
+    1860
+   ]
+  },
+  "R2505": {
+   "foto": "20261215_084229308_iOS.heic",
+   "feld": [
+    1102,
+    1274,
+    1510,
+    1860
+   ]
+  },
+  "MARTE": {
+   "foto": "20261215_084229308_iOS.heic",
+   "feld": [
+    2021,
+    1198,
+    2397,
+    1865
+   ]
+  }
+ }
+}

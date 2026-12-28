@@ -1,0 +1,800 @@
+{
+ "uebersicht": {
+  "2026-11": {
+   "pfad": "uebersicht/2026-11.jpg",
+   "b": 2200,
+   "h": 1359,
+   "felder": {
+    "1": [
+     9.56,
+     40.58,
+     16.3,
+     24.11
+    ],
+    "2": [
+     2.33,
+     63.49,
+     17.95,
+     26.93
+    ],
+    "3": [
+     13.02,
+     22.17,
+     17.13,
+     22.52
+    ],
+    "4": [
+     31.13,
+     28.27,
+     17.06,
+     20.14
+    ],
+    "5": [
+     33.21,
+     13.64,
+     14.74,
+     15.87
+    ],
+    "6": [
+     18.38,
+     3.87,
+     12.35,
+     22.27
+    ],
+    "7": [
+     71.51,
+     28.97,
+     24.85,
+     29.71
+    ],
+    "8": [
+     69.76,
+     11.61,
+     19.18,
+     19.49
+    ],
+    "9": [
+     53.37,
+     44.05,
+     16.39,
+     20.39
+    ],
+    "10": [
+     54.2,
+     9.38,
+     12.78,
+     16.77
+    ],
+    "11": [
+     49.51,
+     64.43,
+     25.12,
+     33.18
+    ],
+    "12": [
+     54.87,
+     22.17,
+     15.29,
+     23.16
+    ]
+   }
+  }
+ },
+ "werke": {
+  "1": {
+   "start": 0,
+   "klein": {
+    "pfad": "001/klein.jpg",
+    "b": 640,
+    "h": 640
+   },
+   "bilder": [
+    {
+     "ansicht": "schraeg",
+     "pfad": "001/schraeg.jpg",
+     "b": 1900,
+     "h": 1900
+    },
+    {
+     "ansicht": "seite",
+     "pfad": "001/seite.jpg",
+     "b": 1900,
+     "h": 1425
+    },
+    {
+     "ansicht": "fuss",
+     "pfad": "001/fuss.jpg",
+     "b": 1900,
+     "h": 1900
+    },
+    {
+     "ansicht": "waage",
+     "pfad": "001/waage.jpg",
+     "b": 1627,
+     "h": 1900
+    },
+    {
+     "ansicht": "rohbrand",
+     "pfad": "001/rohbrand.jpg",
+     "b": 639,
+     "h": 639
+    }
+   ]
+  },
+  "2": {
+   "start": 0,
+   "klein": {
+    "pfad": "002/klein.jpg",
+    "b": 640,
+    "h": 640
+   },
+   "bilder": [
+    {
+     "ansicht": "waage",
+     "pfad": "002/waage.jpg",
+     "b": 1679,
+     "h": 1900
+    },
+    {
+     "ansicht": "rohbrand",
+     "pfad": "002/rohbrand.jpg",
+     "b": 704,
+     "h": 704
+    }
+   ]
+  },
+  "3": {
+   "start": 0,
+   "klein": {
+    "pfad": "003/klein.jpg",
+    "b": 640,
+    "h": 640
+   },
+   "bilder": [
+    {
+     "ansicht": "schraeg",
+     "pfad": "003/schraeg.jpg",
+     "b": 1900,
+     "h": 1425
+    },
+    {
+     "ansicht": "seite",
+     "pfad": "003/seite.jpg",
+     "b": 1900,
+     "h": 1425
+    },
+    {
+     "ansicht": "fuss",
+     "pfad": "003/fuss.jpg",
+     "b": 1900,
+     "h": 1900
+    },
+    {
+     "ansicht": "waage",
+     "pfad": "003/waage.jpg",
+     "b": 1618,
+     "h": 1900
+    },
+    {
+     "ansicht": "rohbrand",
+     "pfad": "003/rohbrand.jpg",
+     "b": 754,
+     "h": 566
+    }
+   ]
+  },
+  "4": {
+   "start": 0,
+   "klein": {
+    "pfad": "004/klein.jpg",
+    "b": 640,
+    "h": 640
+   },
+   "bilder": [
+    {
+     "ansicht": "schraeg",
+     "pfad": "004/schraeg.jpg",
+     "b": 1900,
+     "h": 1900
+    },
+    {
+     "ansicht": "seite",
+     "pfad": "004/seite.jpg",
+     "b": 1900,
+     "h": 1425
+    },
+    {
+     "ansicht": "fuss",
+     "pfad": "004/fuss.jpg",
+     "b": 1900,
+     "h": 1900
+    },
+    {
+     "ansicht": "waage",
+     "pfad": "004/waage.jpg",
+     "b": 1750,
+     "h": 1900
+    },
+    {
+     "ansicht": "rohbrand",
+     "pfad": "004/rohbrand.jpg",
+     "b": 690,
+     "h": 517
+    },
+    {
+     "ansicht": "gedreht",
+     "pfad": "004/gedreht.jpg",
+     "b": 1900,
+     "h": 1425
+    },
+    {
+     "ansicht": "gedreht_oben",
+     "pfad": "004/gedreht_oben.jpg",
+     "b": 1900,
+     "h": 1425
+    }
+   ]
+  },
+  "5": {
+   "start": 0,
+   "klein": {
+    "pfad": "005/klein.jpg",
+    "b": 640,
+    "h": 640
+   },
+   "bilder": [
+    {
+     "ansicht": "seite",
+     "pfad": "005/seite.jpg",
+     "b": 1900,
+     "h": 1425
+    },
+    {
+     "ansicht": "fuss",
+     "pfad": "005/fuss.jpg",
+     "b": 1900,
+     "h": 1900
+    },
+    {
+     "ansicht": "waage",
+     "pfad": "005/waage.jpg",
+     "b": 1682,
+     "h": 1900
+    },
+    {
+     "ansicht": "rohbrand",
+     "pfad": "005/rohbrand.jpg",
+     "b": 577,
+     "h": 433
+    },
+    {
+     "ansicht": "gedreht",
+     "pfad": "005/gedreht.jpg",
+     "b": 1900,
+     "h": 1425
+    },
+    {
+     "ansicht": "gedreht_oben",
+     "pfad": "005/gedreht_oben.jpg",
+     "b": 1900,
+     "h": 1425
+    }
+   ]
+  },
+  "6": {
+   "start": 0,
+   "klein": {
+    "pfad": "006/klein.jpg",
+    "b": 640,
+    "h": 640
+   },
+   "bilder": [
+    {
+     "ansicht": "seite",
+     "pfad": "006/seite.jpg",
+     "b": 1425,
+     "h": 1900
+    },
+    {
+     "ansicht": "fuss",
+     "pfad": "006/fuss.jpg",
+     "b": 1426,
+     "h": 1900
+    },
+    {
+     "ansicht": "waage",
+     "pfad": "006/waage.jpg",
+     "b": 1499,
+     "h": 1900
+    },
+    {
+     "ansicht": "rohbrand",
+     "pfad": "006/rohbrand.jpg",
+     "b": 538,
+     "h": 539
+    }
+   ]
+  },
+  "7": {
+   "start": 0,
+   "klein": {
+    "pfad": "007/klein.jpg",
+    "b": 640,
+    "h": 640
+   },
+   "bilder": [
+    {
+     "ansicht": "schraeg",
+     "pfad": "007/schraeg.jpg",
+     "b": 1900,
+     "h": 1425
+    },
+    {
+     "ansicht": "seite",
+     "pfad": "007/seite.jpg",
+     "b": 1900,
+     "h": 1426
+    },
+    {
+     "ansicht": "fuss",
+     "pfad": "007/fuss.jpg",
+     "b": 1900,
+     "h": 1900
+    },
+    {
+     "ansicht": "waage",
+     "pfad": "007/waage.jpg",
+     "b": 1605,
+     "h": 1900
+    },
+    {
+     "ansicht": "rohbrand",
+     "pfad": "007/rohbrand.jpg",
+     "b": 1016,
+     "h": 762
+    }
+   ]
+  },
+  "8": {
+   "start": 0,
+   "klein": {
+    "pfad": "008/klein.jpg",
+    "b": 640,
+    "h": 640
+   },
+   "bilder": [
+    {
+     "ansicht": "schraeg",
+     "pfad": "008/schraeg.jpg",
+     "b": 1900,
+     "h": 1425
+    },
+    {
+     "ansicht": "seite",
+     "pfad": "008/seite.jpg",
+     "b": 1900,
+     "h": 1425
+    },
+    {
+     "ansicht": "fuss",
+     "pfad": "008/fuss.jpg",
+     "b": 1900,
+     "h": 1900
+    },
+    {
+     "ansicht": "waage",
+     "pfad": "008/waage.jpg",
+     "b": 1516,
+     "h": 1900
+    },
+    {
+     "ansicht": "rohbrand",
+     "pfad": "008/rohbrand.jpg",
+     "b": 751,
+     "h": 564
+    }
+   ]
+  },
+  "9": {
+   "start": 0,
+   "klein": {
+    "pfad": "009/klein.jpg",
+    "b": 640,
+    "h": 640
+   },
+   "bilder": [
+    {
+     "ansicht": "schraeg",
+     "pfad": "009/schraeg.jpg",
+     "b": 1899,
+     "h": 1900
+    },
+    {
+     "ansicht": "seite",
+     "pfad": "009/seite.jpg",
+     "b": 1900,
+     "h": 1426
+    },
+    {
+     "ansicht": "waage",
+     "pfad": "009/waage.jpg",
+     "b": 1867,
+     "h": 1900
+    },
+    {
+     "ansicht": "rohbrand",
+     "pfad": "009/rohbrand.jpg",
+     "b": 691,
+     "h": 518
+    }
+   ]
+  },
+  "10": {
+   "start": 0,
+   "klein": {
+    "pfad": "010/klein.jpg",
+    "b": 640,
+    "h": 640
+   },
+   "bilder": [
+    {
+     "ansicht": "schraeg",
+     "pfad": "010/schraeg.jpg",
+     "b": 1900,
+     "h": 1900
+    },
+    {
+     "ansicht": "seite",
+     "pfad": "010/seite.jpg",
+     "b": 1900,
+     "h": 1900
+    },
+    {
+     "ansicht": "rohbrand",
+     "pfad": "010/rohbrand.jpg",
+     "b": 563,
+     "h": 422
+    }
+   ]
+  },
+  "11": {
+   "start": 0,
+   "klein": {
+    "pfad": "011/klein.jpg",
+    "b": 640,
+    "h": 640
+   },
+   "bilder": [
+    {
+     "ansicht": "waage",
+     "pfad": "011/waage.jpg",
+     "b": 1800,
+     "h": 1900
+    },
+    {
+     "ansicht": "rohbrand",
+     "pfad": "011/rohbrand.jpg",
+     "b": 1111,
+     "h": 834
+    }
+   ]
+  },
+  "12": {
+   "start": 0,
+   "klein": {
+    "pfad": "012/klein.jpg",
+    "b": 640,
+    "h": 640
+   },
+   "bilder": [
+    {
+     "ansicht": "schraeg",
+     "pfad": "012/schraeg.jpg",
+     "b": 1900,
+     "h": 1900
+    },
+    {
+     "ansicht": "seite",
+     "pfad": "012/seite.jpg",
+     "b": 1900,
+     "h": 1899
+    },
+    {
+     "ansicht": "waage",
+     "pfad": "012/waage.jpg",
+     "b": 1691,
+     "h": 1900
+    },
+    {
+     "ansicht": "rohbrand",
+     "pfad": "012/rohbrand.jpg",
+     "b": 600,
+     "h": 600
+    }
+   ]
+  },
+  "13": {
+   "start": 0,
+   "klein": {
+    "pfad": "013/klein.jpg",
+    "b": 640,
+    "h": 640
+   },
+   "bilder": [
+    {
+     "ansicht": "seite",
+     "pfad": "013/seite.jpg",
+     "b": 1668,
+     "h": 1667
+    },
+    {
+     "ansicht": "waage",
+     "pfad": "013/waage.jpg",
+     "b": 1788,
+     "h": 1900
+    }
+   ]
+  },
+  "14": {
+   "start": 0,
+   "klein": {
+    "pfad": "014/klein.jpg",
+    "b": 640,
+    "h": 640
+   },
+   "bilder": [
+    {
+     "ansicht": "seite",
+     "pfad": "014/seite.jpg",
+     "b": 1900,
+     "h": 1425
+    },
+    {
+     "ansicht": "waage",
+     "pfad": "014/waage.jpg",
+     "b": 1568,
+     "h": 1900
+    }
+   ]
+  },
+  "15": {
+   "start": 0,
+   "klein": {
+    "pfad": "015/klein.jpg",
+    "b": 640,
+    "h": 640
+   },
+   "bilder": [
+    {
+     "ansicht": "seite",
+     "pfad": "015/seite.jpg",
+     "b": 1426,
+     "h": 1900
+    },
+    {
+     "ansicht": "waage",
+     "pfad": "015/waage.jpg",
+     "b": 1494,
+     "h": 1900
+    }
+   ]
+  },
+  "16": {
+   "start": 0,
+   "klein": {
+    "pfad": "016/klein.jpg",
+    "b": 640,
+    "h": 640
+   },
+   "bilder": [
+    {
+     "ansicht": "schraeg",
+     "pfad": "016/schraeg.jpg",
+     "b": 1900,
+     "h": 1899
+    },
+    {
+     "ansicht": "seite",
+     "pfad": "016/seite.jpg",
+     "b": 1900,
+     "h": 1424
+    },
+    {
+     "ansicht": "fuss",
+     "pfad": "016/fuss.jpg",
+     "b": 1900,
+     "h": 1900
+    },
+    {
+     "ansicht": "waage",
+     "pfad": "016/waage.jpg",
+     "b": 1421,
+     "h": 1900
+    }
+   ]
+  },
+  "17": {
+   "start": 0,
+   "klein": {
+    "pfad": "017/klein.jpg",
+    "b": 640,
+    "h": 640
+   },
+   "bilder": [
+    {
+     "ansicht": "schraeg",
+     "pfad": "017/schraeg.jpg",
+     "b": 1900,
+     "h": 1425
+    },
+    {
+     "ansicht": "seite",
+     "pfad": "017/seite.jpg",
+     "b": 1900,
+     "h": 1424
+    },
+    {
+     "ansicht": "fuss",
+     "pfad": "017/fuss.jpg",
+     "b": 1900,
+     "h": 1900
+    },
+    {
+     "ansicht": "waage",
+     "pfad": "017/waage.jpg",
+     "b": 1486,
+     "h": 1900
+    }
+   ]
+  },
+  "18": {
+   "start": 0,
+   "klein": {
+    "pfad": "018/klein.jpg",
+    "b": 640,
+    "h": 640
+   },
+   "bilder": [
+    {
+     "ansicht": "schraeg",
+     "pfad": "018/schraeg.jpg",
+     "b": 1748,
+     "h": 1748
+    },
+    {
+     "ansicht": "seite",
+     "pfad": "018/seite.jpg",
+     "b": 1884,
+     "h": 1883
+    },
+    {
+     "ansicht": "fuss",
+     "pfad": "018/fuss.jpg",
+     "b": 1900,
+     "h": 1900
+    },
+    {
+     "ansicht": "waage",
+     "pfad": "018/waage.jpg",
+     "b": 1706,
+     "h": 1900
+    }
+   ]
+  }
+ },
+ "tone": {
+  "NTN": {
+   "pfad": "tone/NTN.jpg",
+   "b": 228,
+   "h": 420
+  },
+  "R2505": {
+   "pfad": "tone/R2505.jpg",
+   "b": 292,
+   "h": 420
+  },
+  "MARTE": {
+   "pfad": "tone/MARTE.jpg",
+   "b": 237,
+   "h": 420
+  }
+ },
+ "referenzen": {
+  "gefaess-meilen": {
+   "pfad": "referenzen/gefaess-meilen.jpg",
+   "b": 520,
+   "h": 668
+  },
+  "becher-utoquai": {
+   "pfad": "referenzen/becher-utoquai.jpg",
+   "b": 468,
+   "h": 514
+  },
+  "glockenbecher-sion": {
+   "pfad": "referenzen/glockenbecher-sion.jpg",
+   "b": 620,
+   "h": 822
+  },
+  "becher-giubiasco": {
+   "pfad": "referenzen/becher-giubiasco.jpg",
+   "b": 552,
+   "h": 558
+  },
+  "schale-ascona": {
+   "pfad": "referenzen/schale-ascona.jpg",
+   "b": 640,
+   "h": 370
+  },
+  "becher-ohne-angabe": {
+   "pfad": "referenzen/becher-ohne-angabe.jpg",
+   "b": 570,
+   "h": 564
+  },
+  "lo-becher-aufgeschnitten": {
+   "pfad": "referenzen/lo-becher-aufgeschnitten.jpg",
+   "b": 470,
+   "h": 390
+  },
+  "lo-becher-hoch-aufgeschnitten": {
+   "pfad": "referenzen/lo-becher-hoch-aufgeschnitten.jpg",
+   "b": 350,
+   "h": 360
+  },
+  "lo-schale-geschlossen": {
+   "pfad": "referenzen/lo-schale-geschlossen.jpg",
+   "b": 350,
+   "h": 308
+  },
+  "lo-schale-ausgestellt": {
+   "pfad": "referenzen/lo-schale-ausgestellt.jpg",
+   "b": 378,
+   "h": 258
+  },
+  "lo-schale-ausgestellt-aufgeschnitten": {
+   "pfad": "referenzen/lo-schale-ausgestellt-aufgeschnitten.jpg",
+   "b": 374,
+   "h": 243
+  },
+  "lo-schale-lippe": {
+   "pfad": "referenzen/lo-schale-lippe.jpg",
+   "b": 420,
+   "h": 289
+  },
+  "lo-schale-lippe-aufgeschnitten": {
+   "pfad": "referenzen/lo-schale-lippe-aufgeschnitten.jpg",
+   "b": 436,
+   "h": 304
+  },
+  "lo-schale-konisch": {
+   "pfad": "referenzen/lo-schale-konisch.jpg",
+   "b": 476,
+   "h": 320
+  },
+  "lo-schale-konisch-2": {
+   "pfad": "referenzen/lo-schale-konisch-2.jpg",
+   "b": 520,
+   "h": 414
+  },
+  "lo-topf": {
+   "pfad": "referenzen/lo-topf.jpg",
+   "b": 650,
+   "h": 732
+  },
+  "lo-kugel-1": {
+   "pfad": "referenzen/lo-kugel-1.jpg",
+   "b": 650,
+   "h": 749
+  },
+  "lo-kugel-2": {
+   "pfad": "referenzen/lo-kugel-2.jpg",
+   "b": 420,
+   "h": 460
+  },
+  "lo-fussring": {
+   "pfad": "referenzen/lo-fussring.jpg",
+   "b": 656,
+   "h": 434
+  }
+ },
+ "glasuren": {}
+}

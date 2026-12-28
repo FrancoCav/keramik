@@ -1,0 +1,114 @@
+/* Zusätze für die Werke. Farben, Kopf, Reiter, Bilder und Grossansicht kommen aus ../../quelle/stil.css */
+.titel{display:flex;align-items:center;gap:16px}
+.zeichen{width:46px;height:46px;flex:none;fill:none;stroke:var(--kopfleise);stroke-width:3.4;stroke-linecap:round}
+header nav a{color:var(--kopfleise);padding:11px 0 12px;white-space:nowrap;border-bottom:3px solid transparent;text-decoration:none}
+header nav a:hover{color:#fff}
+header nav a[aria-current="page"]{color:#fff;border-bottom-color:#fff;font-weight:600}
+main h3 .dazu{font-weight:400;font-size:15.5px;color:var(--ink2);margin-left:8px}
+.karte .flaeche{min-width:0}
+
+/* Querschnitte. 1 Einheit im SVG ist 1 mm */
+.schnitt{display:block;overflow:visible}
+.schnitt .ton{fill:var(--ton);stroke:var(--ink2);stroke-width:1.1px;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.schnitt .deckel{fill-opacity:.72}
+.reihe{display:flex;flex-wrap:wrap;align-items:flex-end;margin:10px 0 4px;row-gap:14px}
+.reihe a{display:block;padding:14px 7px 0;color:inherit;text-decoration:none;text-align:center;font-weight:650;font-size:14px}
+.reihe a .schnitt{border-bottom:0}
+.reihe a span{display:block;border-top:1.5px solid var(--ink3);margin:0 -7px;padding-top:5px}
+.reihe a:hover .ton,.reihe a:focus-visible .ton{stroke:var(--akzent);stroke-width:2px}
+.reihe a:hover span{color:var(--akzent)}
+.tonliste{display:flex;flex-wrap:wrap;gap:6px 22px;list-style:none;padding:0;margin:16px 0 0;font-size:14.5px;color:var(--ink2)}
+.tonliste i,.tonfeld{display:inline-block;width:13px;height:13px;border-radius:3px;background:var(--ton);border:1px solid var(--ink3);margin-right:7px;vertical-align:-1.5px}
+
+/* Inhaltsverzeichnis und Monate */
+.inhalt{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 26px;background:var(--flaeche);border-radius:6px;padding:14px 20px;margin:14px 0 26px}
+.inhalt ul{display:flex;flex-wrap:wrap;gap:6px 22px;list-style:none;margin:0;padding:0}
+.inhalt b{font-size:17px}
+.inhalt span{color:var(--ink2);font-size:14.5px}
+.inhalt .alle{margin-left:auto;border:0;background:none;color:var(--akzent);cursor:pointer;padding:4px 0;font-size:15px;text-decoration:underline;text-underline-offset:3px}
+.monat{border-top:1px solid var(--linie);scroll-margin-top:12px}
+.monat summary{display:flex;align-items:baseline;gap:14px;cursor:pointer;padding:16px 0 15px;list-style:none}
+.monat summary::-webkit-details-marker{display:none}
+.monat summary::before{content:"";flex:none;width:9px;height:9px;border:solid var(--akzent);border-width:0 2.5px 2.5px 0;transform:translateY(-3px) rotate(-45deg);transition:transform .15s}
+.monat[open] summary::before{transform:translateY(-4px) rotate(45deg)}
+.monat summary h3{margin:0;font-size:22px}
+.monat summary:hover h3{color:var(--akzent)}
+.monat summary span{color:var(--ink2);font-size:15.5px}
+.monat-text{padding-bottom:26px}
+.werke{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 26px;margin:14px 0 10px}
+.werk{margin:0;min-width:0}
+.werk .bild{aspect-ratio:1}
+.werk .bild img{height:100%;object-fit:cover}
+.werk figcaption{display:flex;justify-content:space-between;align-items:flex-end;gap:10px;padding-top:10px;font-size:15px;line-height:1.45}
+.werk figcaption p{margin:0}
+.werk .name{font-weight:650;font-size:16.5px;line-height:1.3;margin-bottom:2px}
+.werk .schnitt{flex:none;border-bottom:1.5px solid var(--ink3)}
+.werk .angaben{min-width:0}
+.gebrannt{display:flex;align-items:center;gap:12px;min-width:150px}
+.muster{width:46px;height:82px;object-fit:cover;border-radius:4px;flex:none}
+.tone td:first-child{width:auto;white-space:nowrap}
+.tone td:first-child .leise{font-weight:400;margin-left:21px;white-space:normal}
+.tone th,.tone td{padding-right:20px}
+.tone .fest{white-space:nowrap}
+.tone td{font-variant-numeric:tabular-nums}
+
+/* Referenzen und Glasuren: Bilder einer Zeile sind gleich hoch */
+.galerie{display:flex;flex-wrap:wrap;gap:28px 22px;margin:18px 0 8px}
+.galerie::after{content:"";flex:12 1 0}
+.stueck{margin:0;flex:var(--a) 1 calc(var(--a)*205px);max-width:calc(var(--a)*290px);min-width:0}
+.stueck figcaption{padding-top:9px;font-size:15px;line-height:1.45}
+.stueck p{margin:0}
+.stueck .name{font-weight:650;font-size:16px}
+
+/* Grossansicht: Bild links, Angaben rechts */
+dialog.gross.werkansicht[open]{grid-template:"kopf kopf" auto "bild seite" minmax(0,1fr) "ansichten seite" auto/minmax(0,1fr) 420px}
+.werkansicht .g-kopf{grid-area:kopf}
+.werkansicht .g-buehne{grid-area:bild}
+.werkansicht .g-fuss{grid-area:ansichten;padding:12px 20px 16px}
+.werkansicht .g-seite{grid-area:seite;overflow-y:auto;padding:4px 24px 24px;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.3) transparent}
+.g-seite{font-size:16px;line-height:1.5}
+.g-seite p{margin:0 0 12px;max-width:none}
+.g-seite a{color:#ffb48a}
+.g-seite .leise{font-size:13.5px;color:#bba99c;margin-top:6px}
+.g-kopf .schild{position:static;border-radius:5px;background:#f6efe9;color:#1b120d;font-size:18px;padding:7px 11px 8px}
+.g-seite .schnitt{width:100%;height:auto;color:#d6c6ba;margin:2px 0 4px}
+.g-seite .schnitt .ton{stroke:#f6efe9}
+.schnitt .saum{fill:none;stroke:var(--ton);stroke-opacity:.5;stroke-linejoin:round}
+.schnitt .saum.innen{stroke:#1b120d;stroke-opacity:.28}
+.schnitt .tisch{stroke:#8b7e74;stroke-width:1.2px;vector-effect:non-scaling-stroke}
+.schnitt .mass{fill:none;stroke:#a8978b;stroke-width:1px;vector-effect:non-scaling-stroke}
+.schnitt text{fill:#f6efe9;font-size:7px;text-anchor:middle}
+.werte{display:grid;grid-template-columns:auto 1fr;gap:7px 18px;margin:16px 0 14px;padding-top:14px;border-top:1px solid rgba(255,255,255,.16)}
+.werte dt{color:#d6c6ba}
+.werte dd{margin:0;font-weight:600}
+.werte dd small{display:block;font-weight:400;font-size:14.5px;color:#d6c6ba;line-height:1.45;margin-top:2px}
+
+@media (max-width:1100px){.werke{grid-template-columns:repeat(3,minmax(0,1fr))}dialog.gross.werkansicht[open]{grid-template-columns:minmax(0,1fr) 360px}}
+@media (max-width:860px){
+  dialog.gross.werkansicht[open]{grid-template:"kopf" auto "bild" minmax(0,46fr) "ansichten" auto "seite" minmax(0,54fr)/minmax(0,1fr)}
+  .werkansicht .g-seite{padding:2px 16px 24px}
+  .werkansicht .g-fuss{padding:10px 16px}
+  .werkansicht .g-ansichten{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:0 16px}
+  .werkansicht .g-ansichten button{white-space:nowrap;flex:none}
+  .werkansicht .g-kopf{padding:8px 10px 8px 16px;flex-wrap:nowrap;gap:10px}
+  .werkansicht .g-kopf h2{font-size:19px;white-space:normal;flex:0 1 auto;line-height:1.2}
+  .werkansicht .g-kopf p{order:0;flex:1;font-size:14.5px}
+  .g-seite .schnitt{max-width:440px;margin-inline:auto}
+}
+@media (max-width:760px){
+  .werke{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 16px}
+  .werk figcaption{flex-direction:column;align-items:flex-start}
+  .inhalt{padding:12px 16px}
+  .inhalt .alle{margin-left:0}
+  .tabelle .tone td{display:grid;grid-template-columns:132px minmax(0,1fr);gap:0 14px;align-items:baseline}
+  .tone td::before{content:attr(data-was);font-size:14px;color:var(--ink2);font-weight:400;line-height:1.35}
+  .tabelle .tone td[data-was=""]{display:block;padding-bottom:6px}
+  .tone td[data-was=""]::before{display:none}
+  .tone td:first-child br{display:none}
+  .tone td:first-child .leise{margin-left:8px}
+  .zeichen{width:38px;height:38px}
+  .titel{gap:12px}
+  .stueck{flex-basis:calc(var(--a)*150px)}
+}
+@media (max-width:390px){.werke{gap:26px 12px}}
+@media print{.monat:not([open])>*:not(summary){display:none}}

@@ -1,0 +1,66 @@
+{
+ "R2505": {
+  "name": "R 2505",
+  "firma": "Sibelco",
+  "zettel": "brown clay",
+  "farbe": "hellrot, über 1200 °C dunkelrot",
+  "schamotte": "25 %, 0–0,5 mm",
+  "brand": "1000–1250 °C",
+  "trocken": "6,0 %",
+  "brennen": "1 % (1000 °C), 4,5 % (1100 °C), 7,3 % (1200 °C)",
+  "quelle": [
+   "shop.keramik.at",
+   "https://shop.keramik.at/c/58/a/13745/bis-1250%C2%B0C/Aufbaumasse-R-2505-rot.html"
+  ],
+  "hex": "#c9733f",
+  "brennen_kurz": "7,3 % (1200 °C)"
+ },
+ "WM": {
+  "name": "WM",
+  "firma": "Sibelco",
+  "zettel": "grey clay",
+  "farbe": "hellcreme bis hellgrau",
+  "schamotte": "keine",
+  "brand": "1000–1300 °C",
+  "trocken": "5,8 %",
+  "brennen": "1 % (1000 °C), 5,5 % (1200 °C), 6,4 % (1250 °C)",
+  "quelle": [
+   "shop.keramik.at",
+   "https://shop.keramik.at/en/c/ola1-28/a/ola1-18755/Pottery-clay/Sibelco-Clay-stoneware-WM-white-without-chamotte.html"
+  ],
+  "hex": "#eadfc3",
+  "brennen_kurz": "6,4 % (1250 °C)"
+ },
+ "NTN": {
+  "name": "GRES NT-N",
+  "firma": "Vicente Díez",
+  "zettel": "brown red clay",
+  "farbe": "schwarz",
+  "schamotte": "40 %, 0–0,2 mm",
+  "brand": "1260–1280 °C, Rohbrand 980 °C",
+  "trocken": "4 %",
+  "brennen": "10 % (1280 °C)",
+  "quelle": [
+   "Datenblatt",
+   "https://artbendix.net/wp-content/uploads/2023/05/ficha-tecnica-gres-nt-negro.pdf"
+  ],
+  "hex": "#86705f",
+  "brennen_kurz": "10 % (1280 °C)"
+ },
+ "MARTE": {
+  "name": "Marte",
+  "firma": "Sio-2, Cerámica Collet",
+  "zettel": null,
+  "farbe": "rot",
+  "schamotte": "40 %, 0–0,5 mm",
+  "brand": "1100–1260 °C, Rohbrand 1000 °C",
+  "trocken": "6,6 %",
+  "brennen": "3,8 % (1260 °C)",
+  "quelle": [
+   "Packung",
+   null
+  ],
+  "hex": "#a4553a",
+  "brennen_kurz": "3,8 % (1260 °C)"
+ }
+}
