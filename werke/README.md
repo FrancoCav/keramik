@@ -25,6 +25,7 @@ Links gehen direkt auf ein Werk (`#werk-7`), einen Monat (`#2026-11`) oder die T
 | `daten/referenzen.json` | Referenzen |
 | `daten/texte.json` | Titel, Stand und die Angaben zur Messung |
 | `ausschnitte.json` | welches Foto wo geschnitten wird |
+| `modell/` | berechnet die Querschnitte aus Fotos und Gewicht, siehe [modell/README.md](quelle/modell/README.md) |
 
 Danach im Projektordner:
 
@@ -41,6 +42,7 @@ Der Ordner enthält die Fotos unter `Meine_Werke/`. Es genügen die neuen Fotos,
 1. `monate.json`: `{ "id": "2027-01", "name": "Januar", "jahr": 2027, "rohbrand": null }`
 2. `werke.json`: ein Eintrag je Werk, Nummern fortlaufend. Fehlt ein Gewicht oder Datum: `null`. Ist der Ton nicht sicher: `"ton_vermutet": true`
 3. `ausschnitte.json`, unter `werke`: `haupt` ist das quadratische Vorschaubild, `bilder` sind die Ansichten `schraeg`, `seite`, `fuss`, `waage`, `gedreht`, `rohbrand`
+4. Querschnitt berechnen: [modell/README.md](quelle/modell/README.md). Ohne Querschnitt erscheint das Werk mit Bildern und Gewicht
 
 ### Foto nach dem Rohbrand
 
