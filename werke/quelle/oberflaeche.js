@@ -46,7 +46,7 @@ function schnittGross(w) {
 }
 /** Der Schnitt als eigene Ansicht zum Vergrössern: ein Bild mit 18 Bildpunkten je Millimeter und einem Massstab von 1 cm */
 function schnittBild(w) {
-  const m = modelle[w.nr]; if (!m) return []; const mm = 18, l = weite(m, m.links) + 9, b = l + weite(m) + 9, h = hoehe(m) + 9, u = 15;
+  const m = modelle[w.nr]; if (!m) return []; const mm = 18, l = weite(m, m.links) + 13, b = l + weite(m) + 13, h = hoehe(m) + 8, u = 15;
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${Math.round(b * mm)}" height="${Math.round((h + u) * mm)}" viewBox="${-l} ${-h} ${b} ${h + u}"><style>.ton{fill:${tone[w.ton].hex}}</style>${koerper(m)}<path d="M-5 7v1.6H5V7" fill="none" stroke="#a8978b" stroke-width=".3"/><text x="0" y="12.6" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="3.4" fill="#d6c6ba">1 cm</text></svg>`;
   return [{ ansicht: 'schnitt', b: Math.round(b * mm), h: Math.round((h + u) * mm), quelle: 'data:image/svg+xml,' + encodeURIComponent(svg) }];
 }
