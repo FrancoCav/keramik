@@ -23,17 +23,12 @@ class Foto:
     """Ein Foto mit Umriss des Werks. Mit Platte oder Waage ist die Lage der Kamera bekannt (fest)."""
 
     def __init__(self, ordner, q, platte):
-        pfad = Path(ordner) / "Meine_Werke" / q["foto"]
-        bild = Image.open(pfad)
-        f35 = bild.getexif().get_ifd(ExifTags.IFD.Exif).get(41989) or 24
-        bild = np.asarray(ImageOps.exif_transpose(bild).convert("RGB"))[:, :, ::-1]
-        if q.get("dreh"):
-            bild = np.ascontiguousarray(np.rot90(bild, q["dreh"]))
+        bild, f35 = lade(ordner, q)
         self.bild, self.name, self.art = bild, Path(q["foto"]).stem, q["art"]
         h, b = bild.shape[:2]
         f = f35 / 48 * 5600 * max(b, h) / 4032          # Brennweite in Bildpunkten, an den Plattenecken geprüft
         self.K = np.array([[f, 0, b / 2], [0, f, h / 2], [0, 0, 1.0]])
-        self.maske = freistellen(bild, q["rahmen"], CACHE / f"{self.name}_{'_'.join(map(str, q['rahmen']))}.png")
+        self.maske = maske_von(bild, q)
         self.punkte = umriss(self.maske)
         self.fest, self.fehler = "platte" in q or "waage" in q, {}
         if self.fest:
@@ -46,6 +41,18 @@ class Foto:
         p = self.p + self.S @ y
         R = cv2.Rodrigues(p[:3])[0]
         return R, -R.T @ p[3:6] - [0, 0, GLAS if self.art == "waage" else 0]
+
+
+def lade(ordner, q):
+    """Foto aufrecht als BGR, dazu die Brennweite (Kleinbild) aus den Kameradaten."""
+    bild = Image.open(Path(ordner) / "Meine_Werke" / q["foto"])
+    f35 = bild.getexif().get_ifd(ExifTags.IFD.Exif).get(41989) or 24
+    bild = np.asarray(ImageOps.exif_transpose(bild).convert("RGB"))[:, :, ::-1]
+    return np.ascontiguousarray(np.rot90(bild, q.get("dreh", 0))), f35
+
+
+def maske_von(bild, q):
+    return freistellen(bild, q["rahmen"], CACHE / f"{Path(q['foto']).stem}_{'_'.join(map(str, q['rahmen']))}.png")
 
 
 # ------------------------------------------------ Freistellen ------------------------------------------------

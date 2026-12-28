@@ -25,7 +25,7 @@ Links gehen direkt auf ein Werk (`#werk-7`), einen Monat (`#2026-11`) oder die T
 | `daten/referenzen.json` | Referenzen |
 | `daten/texte.json` | Titel, Stand und die Angaben zur Messung |
 | `ausschnitte.json` | welches Foto wo geschnitten wird |
-| `modell/` | berechnet die Querschnitte aus Fotos und Gewicht, siehe [modell/README.md](quelle/modell/README.md) |
+| `modell/` | berechnet die Querschnitte aus den Fotos, siehe [modell/README.md](quelle/modell/README.md) |
 
 Danach im Projektordner:
 
